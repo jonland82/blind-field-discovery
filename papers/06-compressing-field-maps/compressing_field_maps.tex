@@ -1,0 +1,202 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,microtype,graphicx}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\title{Compressing Feature-Sum Models with Paired Queries}
+\author{J. R. Landers}
+\date{November 2026}
+\makeatletter\let\tableinput\@@input\makeatother
+\begin{document}
+\maketitle
+\begin{abstract}
+Models built from many weighted features can be expensive to evaluate. We study how to replace them with shorter expressions by matching predictions at pairs of nearby inputs. Each pair constrains both the local average and the change in predictions. We derive this relationship, its Taylor approximations, and conditions connecting query agreement to approximation error. Experiments cover three scalar benchmarks and three magnetic sensors. At a fixed 64-term budget, paired queries reproduced the original magnetic maps more closely than center-only queries on all sensors. A separate compression study achieved batch speedups of 2.4--3.0 times. Better agreement with the original model did not consistently improve accuracy against measurements.
+\end{abstract}
+
+
+\section{The operational question}
+Consider a trained predictor whose evaluation constructs many nonlinear features and then sums them. A short expression may be cheaper to deploy even if the original predictor was straightforward to train. Our aim is to obtain such an expression while controlling the changes in its predictions over a specified operating domain.
+
+The procedure has three connected choices. A dictionary defines the possible replacement expressions. A query design determines where, and in which directions, those expressions must agree with the trained predictor. Validation determines whether the resulting reduction is acceptable for the application. Taylor information provides a way to connect query design to local behavior.
+
+\textbf{Contributions.} We formulate symmetric queries as a generic compression objective, give a sparse multi-output fitting algorithm, and derive its exact mean-and-change decomposition and directional Taylor approximations. We also state conditions connecting query fidelity to coefficient error and to error between queries. The experiments evaluate these choices in increasing operational detail, from known scalar formulas to runtime and held-out measurements. The contribution is a specified combination and evaluation of established ingredients.
+
+
+\begin{figure}[tbp]
+\centering\includegraphics[width=\linewidth]{query_story.pdf}
+\caption{Why query the neighborhood? These illustrative scalar residuals both vanish at the anchor. Left, a nonzero slope separates the models away from the anchor. Middle, even agreement in value and slope leaves a curvature discrepancy. Orange points show symmetric queries. Right, their mean and difference provide the two complementary constraints in Eq.~\eqref{eq:pair}.}
+\label{fig:queries}
+\end{figure}
+Figure~\ref{fig:queries} introduces the distinction that motivates the method. Agreement at a point can hide disagreement nearby, and matching a slope still leaves finite-step curvature unresolved.
+\section{Models, expressions and deployment}
+Let $\Omega\subseteq\mathbb R^d$ be an admissible input domain and let the trained predictor, or teacher, have $m$ outputs,
+\[
+ f(x)=b+\sum_{j=1}^{M}a_j\phi_j(x),\qquad
+ b,a_j\in\mathbb R^m.
+\]
+The features $\phi_j$ may be kernels, polynomial terms or other evaluable scalar functions. Let $\psi(x)\in\mathbb R^P$ be a declared candidate dictionary. The replacement is
+\[
+ g_W(x)=b+\psi(x)^\top W,\qquad W\in\mathbb R^{P\times m},
+ \qquad \norm{W}_{0,\mathrm{row}}\le K.
+\]
+We use the same symbol for an output vector and its row representation as needed. The row support specifies which terms must be computed. The fixed intercept follows the experiments; a fitted intercept can instead be included as a constant column. Searching subsets of a dictionary is restricted symbolic regression. Discovering arbitrary compositions would require a larger expression search.
+
+If term $j$ costs $c_j$, a deployment budget may impose $\sum_{j\in S}c_j\le B$. Here the implementation uses $|S|\le K$ because its Gaussian terms have comparable costs. Measured latency remains necessary because vectorization, shared intermediates and call overhead affect the cost of a complete expression.
+
+\subsection{A query design for compression}
+Choose anchor positions $x_i$, unit directions $u_i$ and steps $h_i>0$ such that $x_i\pm h_i u_i\in\Omega$. Directions can represent expected changes in inputs, recorded trajectories or specified perturbations. For positive weights $\omega_i$ summing to one, define
+\[
+ \mathcal L_{\mathrm{pair}}(W)=
+ \sum_{i=1}^n\frac{\omega_i}{2}
+ \sum_{\sigma\in\{-1,1\}}
+ \norm{g_W(x_i+\sigma h_i u_i)-f(x_i+\sigma h_i u_i)}^2 .
+\]
+This is an ordinary sparse least-squares problem. Stack
+\[
+ A_{(i,\sigma),j}=\sqrt{\omega_i/2}\,
+       \psi_j(x_i+\sigma h_i u_i),\qquad
+ Y_{(i,\sigma),:}=\sqrt{\omega_i/2}\,
+       [f(x_i+\sigma h_i u_i)-b]^\top .
+\]
+Then $\mathcal L_{\mathrm{pair}}=\norm{AW-Y}_F^2$. The teacher is queried offline. Deployment evaluates only $g_W$.
+
+\subsection{Algorithm}
+Given a trained teacher, admissible query design, dictionary and maximum term count, construct $A,Y$. Initialize support $S=\varnothing$ and residual $R=Y$. At each iteration choose an unused nonzero column by
+\[
+ j^*\in\arg\max_{j\notin S}
+ \frac{\norm{A_{:,j}^{\top}R}_2}{\norm{A_{:,j}}_2},\qquad
+ S\leftarrow S\cup\{j^*\},\qquad
+ W_S\leftarrow\arg\min_U\norm{A_SU-Y}_F^2,\quad R\leftarrow Y-A_SW_S .
+\]
+Zero columns are excluded and ties can be resolved by dictionary order. Solve the refits with QR or singular-value decomposition. This is shared-support orthogonal matching pursuit. The score gives the best one-column reduction with the previously fitted coefficients held fixed. Refitting all active coefficients can reduce the loss further. It gives no guarantee of a globally optimal support.
+
+Retain a path of candidate sizes. On separate validation inputs measure teacher fidelity and, when labels exist, task accuracy. Choose a size meeting declared tolerances, then benchmark its complete inference path and evaluate on untouched observations. The deployed artifact consists of the selected terms, coefficients, intercept and input transformations. Query directions and derivatives are needed only offline.
+
+\section{What symmetric queries constrain}
+Write $r=g-f$ and, for one anchor and direction, $r_\pm=r(x\pm hu)$. The parallelogram identity gives
+\begin{equation}
+ \tfrac12(\norm{r_+}^2+\norm{r_-}^2)
+ =\norm{(r_++r_-)/2}^2+\norm{(r_+-r_-)/2}^2. \label{eq:pair}
+\end{equation}
+The first quantity on the right measures error in the local average. The second measures error in the change between endpoints. At a fixed finite step these quantities also contain curvature and higher derivatives.
+
+\subsection{Taylor approximations and the missing curvature term}
+For a fixed residual with continuous directional derivatives through order four near the segment, put $r_j=D_u^j r(x)$. Taylor expansion gives
+\[
+ \frac{r_++r_-}{2}=r_0+\frac{h^2}{2}r_2+O(h^4),\qquad
+ \frac{r_+-r_-}{2}=hr_1+\frac{h^3}{6}r_3+o(h^4).
+\]
+Consequently
+\begin{align}
+ L_h&=\norm{r_0}^2+h^2\bigl(\norm{r_1}^2+\langle r_0,r_2\rangle\bigr)+O(h^4),\\
+ L_h&=\norm{r_0+\tfrac12h^2r_2}^2+h^2\norm{r_1}^2+O(h^4). \label{eq:corrected}
+\end{align}
+Thus value-and-slope matching generally differs from the pair loss at order $h^2$. Correcting the mean with curvature gives an order-$h^4$ approximation. These statements concern the loss of a fixed smooth residual. Uniform guarantees over a model class require common derivative bounds. They do not order the errors of models selected by different searches.
+
+For any linear differential operator $T$, $Tg=\sum_jw_jT\psi_j$ apart from the known intercept contribution. Hence each approximation remains a linear regression. The corrected loss stacks rows $\psi^\top+h^2D_u^2\psi^\top/2$ and $hD_u\psi^\top$, with the same operators applied to the teacher targets. For a Gaussian $\psi=\exp(-\norm{x-c}^2/(2\ell^2))$ and unit $u$, setting $p=u^\top(c-x)/\ell^2$ gives
+\[
+ D_u\psi=p\psi,\qquad D_u^2\psi=(p^2-\ell^{-2})\psi.
+\]
+Exact pairs require two function rows per anchor. Their appeal increases when derivative computation is expensive or a fixed step is large relative to the local scale.
+
+
+\begin{figure}[tbp]
+\centering\includegraphics[width=.85\linewidth]{taylor_loss.pdf}
+\caption{An analytic example makes the Taylor orders visible. For the illustrative residual $r(t)=1+t+t^2$ at the anchor $t=0$, the exact paired loss is $1+3h^2+h^4$. Value-and-slope matching gives $1+h^2$, with error $2h^2+h^4$. The corrected loss gives $1+3h^2+2h^4$, with error $h^4$. This compares loss approximations for one fixed residual, rather than fitted-model accuracy.}
+\label{fig:taylor}
+\end{figure}
+The example in Figure~\ref{fig:taylor} shows why the correction matters as a local approximation. Exact queries retain all orders of the residual at finite steps.
+\subsection{Coefficient error and identifiability}
+Suppose the centered teacher query matrix admits $Y=AC+E$, where $C$ represents a proposed coefficient matrix and $E$ is approximation error on those same queries. The triangle inequality yields
+\[
+ \left|\norm{AW-Y}_F-\norm{A(W-C)}_F\right|\le\norm{E}_F.
+\]
+If $A$ has full column rank, then
+\[
+ \norm{W-C}_F\le
+ \frac{\norm{AW-Y}_F+\norm{E}_F}{\sigma_{\min}(A)}.
+\]
+For a sparse comparison it suffices that the submatrix on the union of the two supports has a positive smallest singular value. Ill-conditioned or indistinguishable columns allow different expressions to make nearly identical predictions. In a power basis, $C$ can be a finite Taylor coefficient matrix and $E$ its remainder. For an arbitrary dictionary, the same result concerns coefficients in that dictionary.
+
+\subsection{A coverage bound between queries}
+Let the query endpoints form a $\delta$-cover of a deployment domain $D$, and assume $r$ is $L$-Lipschitz on $D$ in Euclidean norms. If $\max_q\norm{r(q)}\le\epsilon$, then for every $x\in D$ choose a query $q$ within $\delta$ to obtain
+\[
+ \sup_{x\in D}\norm{g(x)-f(x)}\le\epsilon+L\delta.
+\]
+If a target function $t$ additionally satisfies $\sup_D\norm{f-t}\le\eta$, then $\sup_D\norm{g-t}\le\eta+\epsilon+L\delta$. These are conditional bounds. Small average fitting loss alone supplies neither a small maximum residual nor domain coverage. A route-based pair improves local constraints without necessarily covering all input directions.
+
+\section{Context in prior work}
+Reduced kernel expansions have long been used for faster inference~\cite{burges}. Symbolic metamodels approximate trained predictors~\cite{symbolic}, and TaylorGP uses local polynomial information in symbolic search~\cite{taylorgp}. Tangent Prop and Sobolev training use derivative information~\cite{tangent,sobolev}; Jacobian matching has an established connection to perturbed inputs~\cite{jacobian}. Our question concerns the choice among these constraints for sparse feature-sum compression, including the finite-step correction and its empirical behavior.
+
+\section{Experiments}
+\textbf{A controlled pilot.} A degree-24 Chebyshev polynomial learns each of three scalar functions from 256 uniform inputs on $[-1,1]$ with independent Gaussian noise of standard deviation 0.01. We search every subset of one to three terms from
+\[
+ 1,x,x^2,x^3,x^4,\sin x,\cos x,e^x,\sin(x^2)\cos x,\sin(x+x^2).
+\]
+For each subset we regress on teacher values, optionally appending teacher slopes at $-0.6,0,0.6$. An independent set of 128 inputs selects the fit by teacher mean squared error plus $10^{-6}|S|$. The table evaluates the selected expression against the noiseless target at 1,024 fresh inputs in a single seeded realization.
+\begin{center}
+\begin{tabular}{lrrrr}\toprule
+&\multicolumn{2}{c}{Selected terms}&\multicolumn{2}{c}{Test RMSE}\\
+Target & Values & + slopes & Values & + slopes\\\midrule
+\tableinput pilot.tex \bottomrule\end{tabular}
+\end{center}
+The targets in order are $x+x^2+x^3$, $\sin(x^2)\cos x-1$, and $\sin x+\sin(x+x^2)$. On Nguyen-6 the derivative constraints removed a cosine term with fitted coefficient $-0.00146$. This recovered the generating support at a small cost in target error. The dictionary supplied the composite terms in advance. The experiment tests selection among those expressions.
+
+
+\subsection{Measured magnetic maps}
+We fit separate maps for each of three Aalto instruments~\cite{aalto}. Inputs are the supplied planar positions and targets are the calibrated, orientation-corrected magnetic channels. Each teacher is a Gaussian kernel ridge model fitted to 192 evenly spaced readings per recording from trials 1 and 2. Its 384 centers have width 0.7\,m and ridge parameter 0.1. The student dictionary crosses every third training center with widths 0.35, 0.7 and 1.4\,m, giving 384 candidates. The intercept is fixed at the teacher mean. Route tangents use within-run coordinate differences, inheriting the nearest moving direction at a stationary sample.
+
+We score vector RMSE $\sqrt{\operatorname{mean}_i\norm{g(x_i)-z_i}^2}$ with $z_i=f(x_i)$ for fidelity or $z_i=y_i$ for sensor accuracy. Group summaries take the root mean square of trial RMSEs, giving each recording equal weight. Trials 4--5 represent stable conditions and trials 6--9 changed conditions. The instruments have different native scales, so comparisons are within instruments.
+
+
+\subsection{Held-out results}
+\textbf{Validation-selected budget.} Trial 3 selected the smallest tested size among 8, 16, 32, 64 and 128 with fidelity RMSE at most one quarter of teacher sensor RMSE and sensor RMSE at most 1.05 times teacher sensor RMSE. If none passed, we report the candidate with best validation fidelity. Matching values and both Cartesian slopes (weighted by 0.2\,m) passed at 128 terms on all instruments. Value-only search and magnitude pruning of teacher terms with refitting both missed the joint criterion. Selected size was 128 except for Trivisio pruning (64).
+\begin{center}\small
+\begin{tabular}{lrrrrrr}\toprule
+ &\multicolumn{3}{c}{Fidelity RMSE}&\multicolumn{2}{c}{Sensor RMSE}&Speedup\\
+Instrument&Values&Slopes&Prune&Values&Slopes&Slopes\\\midrule
+\tableinput compression.tex \bottomrule\end{tabular}
+\end{center}
+On stable trials the slope fit reproduced each teacher more closely, while value-only fitting yielded smaller sensor errors. Both orderings persisted on changed trials. Speedup compares the slope model to the teacher on batches of 128 positions including Gaussian construction, using single-thread numerical libraries and the median of seven timing blocks. For one position the speedup ranged from 1.02 to 1.41. Fewer terms account for the runtime reduction; derivatives are used during fitting only.
+
+\textbf{Fixed budget of 64 terms.} All five methods below used identical deployment budgets. The entries are fidelity RMSE. Axes adds both Cartesian slopes, Travel adds one directional slope, Curve uses the corrected mean and directional slope, and Pair uses exact offset queries. Center uses one row per position, Axes uses three, and each directional method uses two. Offline computation time varies.
+\begin{center}\small
+\begin{tabular}{llrrrrr}\toprule
+Instrument & Runs & Center & Axes & Travel & Curve & Pair\\\midrule
+\tableinput directional.tex \bottomrule\end{tabular}
+\end{center}
+Pairs improved fidelity over center-only fitting in every instrument and run group. Full coordinate slopes were best for Trivisio. The curvature approximation has higher formal order but did not consistently select better terms. Sensor performance again followed a different ordering: on stable Invensense runs, replacing center queries by pairs reduced fidelity error from 3.747 to 3.329 while increasing sensor error from 9.414 to 9.575.
+
+
+\begin{figure}[tbp]
+\centering\includegraphics[width=\linewidth]{experiment_story.pdf}
+\caption{Three operational outcomes on stable trials 4--5. Colors identify instruments throughout. Left, at 64 terms, pairs improve fidelity over center queries on all instruments, while both coordinate slopes are best for Trivisio. Lines connect categorical methods as a reading aid. Middle, the separate validation-selected study shows lower teacher error but higher sensor error for derivative matching relative to value-only fits. The three value-only points coincide at $(1,1)$. Right, 128-term derivative models evaluate faster than their 384-term teachers on batches of 128 positions, including feature construction. Ratios normalize within instruments.}
+\label{fig:results}
+\end{figure}
+Figure~\ref{fig:results} brings the outcomes together. Query choice changes the retained behavior, while the reduction in evaluated terms supplies the runtime benefit.
+\textbf{Why the two scores can disagree.} Writing $e=f-y$ gives
+\[
+  \norm{g-y}^2=\norm{e}^2+\norm{g-f}^2+2\langle e,g-f\rangle .
+\]
+A compact model can partially cancel teacher error. For a deployment replacement fidelity measures preservation of the existing map; for future field prediction the sensor error directly measures the intended outcome.
+
+
+\section{Scope and interpretation}
+The three instruments share a measurement campaign, and the recordings have been examined in earlier repository studies. The comparisons are exploratory. A displaced pair supplies more spatial coverage than a center query. An equal-budget comparison with perpendicular and random directions on an independent survey would distinguish the contribution of route alignment from that of the additional coverage. The fixed step and widths also limit the inference: changing their ratio changes how much curvature the pair can resolve.
+
+The method applies whenever a teacher and candidate terms can be queried on an admissible input domain. For this campaign an ordinary fit to nearby teacher queries improved fidelity over fitting at the centers alone while keeping the deployed term count fixed. Computing two analytic coordinate derivatives remained valuable for one instrument. The experiments provide evidence for treating query placement as a compression parameter and for measuring both fidelity and sensor error. They do not identify a unique physical field equation.
+
+\textbf{Reproduction.} The accompanying experiment retains the seeded scalar pilot, validation paths, individual trial errors and timing measurements. Tables are generated from those outputs. The measured study verifies the pinned public Aalto archive before fitting. The paper can be rebuilt from retained results without downloading the raw recordings.
+
+\begin{thebibliography}{9}\small
+\bibitem{aalto} A. Solin et al. \href{https://doi.org/10.1109/TRO.2018.2830326}{Modeling and Interpolation of the Ambient Magnetic Field by Gaussian Processes}. IEEE Transactions on Robotics, 2018.
+\bibitem{burges} C. Burges and B. Sch\"olkopf. \href{https://proceedings.neurips.cc/paper_files/paper/1996/file/b495ce63ede0f4efc9eec62cb947c162-Paper.pdf}{Improving the Accuracy and Speed of Support Vector Machines}. NIPS, 1996.
+\bibitem{symbolic} A. Alaa and M. van der Schaar. \href{https://papers.nips.cc/paper_files/paper/2019/hash/567b8f5f423af15818a068235807edc0-Abstract.html}{Demystifying Black-box Models with Symbolic Metamodels}. NeurIPS, 2019.
+\bibitem{taylorgp} B. He et al. \href{https://arxiv.org/abs/2205.09751}{Taylor Genetic Programming for Symbolic Regression}. GECCO, 2022.
+\bibitem{tangent} P. Simard et al. \href{https://proceedings.neurips.cc/paper/1991/file/65658fde58ab3c2b6e5132a39fae7cb9-Paper.pdf}{Tangent Prop}. NIPS, 1991.
+\bibitem{sobolev} W. Czarnecki et al. \href{https://arxiv.org/abs/1706.04859}{Sobolev Training for Neural Networks}. NeurIPS, 2017.
+\bibitem{jacobian} S. Srinivas and F. Fleuret. \href{https://proceedings.mlr.press/v80/srinivas18a.html}{Knowledge Transfer with Jacobian Matching}. ICML, 2018.
+\end{thebibliography}
+\end{document}

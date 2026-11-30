@@ -1,6 +1,6 @@
 # Supporting experiments
 
-The [three papers](../papers/README.md) are the main entry point. These directories retain their supporting code, saved results and earlier investigations.
+The [research notes](../papers/README.md) are the main entry point. These directories retain their supporting code, saved results and earlier investigations.
 
 | Directory | Role | Entry point |
 | --- | --- | --- |
@@ -11,3 +11,5 @@ The [three papers](../papers/README.md) are the main entry point. These director
 | [maxwell_control](maxwell_control/README.md) | Earlier synthetic equation discovery and ADVIO route-coverage diagnostic | `python experiments/maxwell_control/run_discovery.py` |
 
 Each experiment keeps code next to its results and tests. Raw input archives are centralized under `data/` and ignored by Git. Results distinguish generated test fixtures, synthetic physical benchmarks and actual measured observations.
+
+[Field-map compression experiments for paper 6](magnetic_mapping/field_compression/README.md).

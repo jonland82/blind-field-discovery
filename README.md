@@ -4,7 +4,7 @@
 
 Research notes by **Jonathan R. Landers** on the path from sampled observations to learned kernels, explicit equations and equivalent mathematical descriptions of fields.
 
-The five notes follow observations into fitted equations, trace those equations back to the individual readings that shape their predictions, and examine what survives a change of mathematical representation. The arc moves from learning a field to comparing descriptions of that field, with Maxwell’s equations and light as a worked example. Visit [the live research site](https://jonland82.github.io/blind-field-discovery/) or open [index.html](index.html) locally. GitHub Pages serves the buildless site from the root of `master`. [Design and asset notes](assets/site/README.md).
+The first five notes follow observations into fitted equations, trace those equations back to the individual readings that shape their predictions, and examine what survives a change of mathematical representation. The arc moves from learning a field to comparing descriptions of that field, with Maxwell’s equations and light as a worked example. Visit [the live research site](https://jonland82.github.io/blind-field-discovery/) or open [index.html](index.html) locally. GitHub Pages serves the buildless site from the root of `master`. [Design and asset notes](assets/site/README.md).
 
 ## The papers
 
@@ -25,6 +25,8 @@ The third note connects the experiments through "Maxwell's Perspective": how obs
 The fourth note returns to the measured field from note II. With the fitting settings fixed, the reconstructed field is exactly both a sum of fitted classical dipole responses and a matrix-weighted sum of the original robot readings. Fitting equivalent sources to magnetic data is an established method. This note derives the per-reading weights for the Gaussian fit and its dipole reconstruction and compares them on the same data. At one held-out query, the reading with the largest difference in vertical weights raises the Gaussian prediction by 0.579 units and lowers the dipole prediction by 0.085 units when increased by one unit. The paper verifies that reversal by refitting both models. [Influence maps](papers/04-measurement-influence/influence_map.pdf) · [Emilia’s 1973 equivalent-source study](https://pubs.geoscienceworld.org/seg/geophysics/article-abstract/38/2/339/71420/Equivalent-Sources-Used-As-An-Analytic-Base-For)
 
 The fifth note develops mathematical equivalence from an invertible change of variables, derives a complex-field reformulation of Maxwell’s equations with sources, and obtains light’s propagation speed and polarization in vacuum. Time and frequency descriptions, square-loop clocks, and continuous threshold forests illustrate how the same waveform can take different mathematical forms. An ideal circuit chain then derives wave behavior from local laws. The paper distinguishes exact reformulation of a theory from encoding one solution or deriving an approximation in a continuum limit. [Read the equivalence chapter on the site](https://jonland82.github.io/blind-field-discovery/#equivalent-descriptions).
+
+**6. Compressing Feature-Sum Models with Paired Queries.** [PDF](papers/06-compressing-field-maps/compressing_field_maps.pdf) | [Source and build instructions](papers/06-compressing-field-maps/README.md) | [Experiments](experiments/magnetic_mapping/field_compression/README.md).
 
 ## Repository map
 
@@ -56,7 +58,7 @@ python -m pip install -r requirements.txt
 python scripts/build_papers.py
 ```
 
-This rebuilds the first four notes’ figures and tables from saved results, verifies their implementation hashes, and compiles each PDF twice. The first two papers are three pages each. The third, fourth, and fifth are four pages each. The PDFs and source assets are included in the repository for direct reading.
+This rebuilds notes 1 through 4 and 6, including their figures and tables from saved results, verifies their implementation hashes, and compiles each PDF twice. The first two papers are three pages each. The third, fourth, and fifth are four pages each. The PDFs and source assets are included in the repository for direct reading.
 
 The fifth note is a standalone mathematical treatment with no generated assets. Build it from its directory with `pdflatex -interaction=nonstopmode -halt-on-error equivalent_descriptions.tex`, twice. The unified draft has its own [build instructions](papers/arxiv-draft-maxwell/README.md).
 

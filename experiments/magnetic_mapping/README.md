@@ -117,3 +117,5 @@ Solin, Kok, Wahlström, Schön, and Särkkä (2018), [Modeling and interpolation
 The pinned data repository has no explicit licence file. Its README requests citation. The local download and derived artifacts retain provenance; no new redistribution licence is asserted. The original ADVIO data has separate terms documented in [the original README](../maxwell_control/README.md).
 
 The optical-pose study uses [FIUMARGDB](https://github.com/LABDSP/FIUMARGDB_marg_signals_and_reference_orientations), published with Sonchan and colleagues (2023), [Benchmarking Dataset of Signals from a Commercial MEMS MARG Sensor](https://doi.org/10.3390/s23083786). The pinned repository's LICENSE is retained with its download. See that study's report for provenance and numerical results.
+
+[Field-map compression experiments for paper 6](field_compression/README.md).
