@@ -1,0 +1,11 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.1.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "fits": 600,
+  "source_sha256": {
+    "diagnose_teacher.py": "25e20d8468de113dbabf39bd1b2301982f5ed580559f214a8003dfc4b6e2e344",
+    "run_research.py": "54a4ccc5819b32dfb855d87e1db5ca4e7c95fdd7ed3f96cb695d6bc2852b7b70",
+    "summarize.py": "ae5bc5ba6da402b06e0d78673e9ce6402530b13f6af3cbfda6a8fd10356ff2af"
+  }
+}

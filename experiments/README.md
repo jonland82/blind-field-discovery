@@ -13,3 +13,5 @@ The [research notes](../papers/README.md) are the main entry point. These direct
 Each experiment keeps code next to its results and tests. Raw input archives are centralized under `data/` and ignored by Git. Results distinguish generated test fixtures, synthetic physical benchmarks and actual measured observations.
 
 [Field-map compression experiments for paper 6](magnetic_mapping/field_compression/README.md).
+
+[Elementary-expression compression](symbolic_compression/README.md) compares generated formula search with value, slope and curvature constraints across 600 scalar fits for paper 6.

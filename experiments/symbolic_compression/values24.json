@@ -1,0 +1,2798 @@
+[
+  {
+    "seed": 0,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      3.3306690738754696e-16,
+      1.0000000000000004,
+      0.9999999999999991
+    ],
+    "rmse": 3.0317126756249876e-16,
+    "teacher_rmse": 1.836234603016383e-15,
+    "fidelity": 1.8487635206016404e-15,
+    "extrap_rmse": 1.3041694933429343e-15,
+    "seconds": 0.8523666999972193,
+    "speedup": 7.750146408932387,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      12.924812806807315,
+      -5.948243634914186,
+      -13.92521761182209
+    ],
+    "rmse": 0.0003685374882743217,
+    "teacher_rmse": 2.3434004043709735e-15,
+    "fidelity": 0.000368537488274662,
+    "extrap_rmse": 0.033070113093010584,
+    "seconds": 0.7662302999997337,
+    "speedup": 5.6077110046113265,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -3.3306690738754696e-16,
+      0.999999999999998,
+      1.0000000000000013
+    ],
+    "rmse": 5.535823198738332e-16,
+    "teacher_rmse": 2.1037483460908217e-15,
+    "fidelity": 2.0785701317935827e-15,
+    "extrap_rmse": 1.5140609257112753e-15,
+    "seconds": 0.7752806999997119,
+    "speedup": 4.300965020321813,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      -8.881784197001252e-16,
+      0.999999999999999,
+      1.0000000000000022
+    ],
+    "rmse": 1.5678243033095743e-15,
+    "teacher_rmse": 2.7530265192110877e-15,
+    "fidelity": 2.258127336202399e-15,
+    "extrap_rmse": 1.4504884301943695e-15,
+    "seconds": 0.8359711999983119,
+    "speedup": 5.612168320494174,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      9.43689570931383e-16,
+      -1.5543122344752192e-15,
+      1.0000000000000004
+    ],
+    "rmse": 9.799801863964492e-16,
+    "teacher_rmse": 1.9916310973702606e-15,
+    "fidelity": 1.7046062423509995e-15,
+    "extrap_rmse": 1.1344732911602598e-15,
+    "seconds": 0.8329484999994747,
+    "speedup": 2.7268784126094063,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      3.9116775467849845,
+      -0.9569807351625014,
+      -3.9116244340299864
+    ],
+    "rmse": 5.4087901245474855e-05,
+    "teacher_rmse": 6.372807610918954e-16,
+    "fidelity": 5.40879012455318e-05,
+    "extrap_rmse": 0.0016106723160537446,
+    "seconds": 0.7760702000014135,
+    "speedup": 6.742047272297903,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "(cos(x)*square(x))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.6204427985200877,
+      -0.7661086957244816,
+      0.3774043739904719
+    ],
+    "rmse": 0.00139400409522304,
+    "teacher_rmse": 1.7967494579717447e-05,
+    "fidelity": 0.0013879753709651662,
+    "extrap_rmse": 0.05227151986280692,
+    "seconds": 0.7448651000013342,
+    "speedup": 3.3432656024302454,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      1.9575102370939474e-13,
+      -15.121189808437698,
+      21.48417504054202,
+      -0.8608566460670207
+    ],
+    "rmse": 0.05543407832583454,
+    "teacher_rmse": 1.5715984636124768e-11,
+    "fidelity": 0.055434078323777974,
+    "extrap_rmse": 1.2684169102874485,
+    "seconds": 0.7325841999991098,
+    "speedup": 2.457161375435146,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      3.3306690738754696e-16,
+      1.0000000000000007,
+      1.0000000000000013
+    ],
+    "rmse": 1.2685721856531023e-15,
+    "teacher_rmse": 1.7324772649561186e-15,
+    "fidelity": 1.5242586772160415e-15,
+    "extrap_rmse": 3.3345710725128477e-15,
+    "seconds": 0.6609902999989572,
+    "speedup": 7.033346173230731,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      12.924812806807232,
+      -5.948243634914143,
+      -13.925217611822008
+    ],
+    "rmse": 0.0003685374882741269,
+    "teacher_rmse": 1.1278128679498404e-15,
+    "fidelity": 0.00036853748827439477,
+    "extrap_rmse": 0.03307011309300499,
+    "seconds": 0.7136856000033731,
+    "speedup": 5.809386940058062,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -1.6653345369377348e-16,
+      0.9999999999999976,
+      1.000000000000003
+    ],
+    "rmse": 7.524270412678476e-16,
+    "teacher_rmse": 1.307512150893788e-15,
+    "fidelity": 1.0839903470821242e-15,
+    "extrap_rmse": 1.842527081605418e-15,
+    "seconds": 0.6864390000009735,
+    "speedup": 4.371922241448159,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      1.3322676295501878e-15,
+      1.0000000000000002,
+      1.0000000000000016
+    ],
+    "rmse": 2.159053582421876e-15,
+    "teacher_rmse": 2.779354788337276e-15,
+    "fidelity": 2.172992971123127e-15,
+    "extrap_rmse": 3.8343863108159885e-15,
+    "seconds": 0.6946924000003492,
+    "speedup": 5.355345038068175,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      4.996003610813204e-16,
+      -2.4424906541753444e-15,
+      1.0000000000000027
+    ],
+    "rmse": 1.013307094819531e-15,
+    "teacher_rmse": 1.1866565305242033e-15,
+    "fidelity": 1.2896598173451379e-15,
+    "extrap_rmse": 3.1861333577910547e-15,
+    "seconds": 0.6940912000027311,
+    "speedup": 3.9876167292876357,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      3.911677546785027,
+      -0.9569807351625202,
+      -3.911624434030028
+    ],
+    "rmse": 5.408790124541948e-05,
+    "teacher_rmse": 7.573541240595121e-16,
+    "fidelity": 5.408790124556083e-05,
+    "extrap_rmse": 0.0016106723160533422,
+    "seconds": 0.6891708999974071,
+    "speedup": 5.86002373748811,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "(cos(x)*square(x))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.6204404645972726,
+      -0.7661034833210449,
+      0.37740742500392055
+    ],
+    "rmse": 0.0013940350151674977,
+    "teacher_rmse": 2.971868453018617e-06,
+    "fidelity": 0.0013937924717131798,
+    "extrap_rmse": 0.05227186213917744,
+    "seconds": 0.6452762000008079,
+    "speedup": 3.356039466998796,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      3.5979822804962017e-13,
+      -15.121189808422724,
+      21.48417504052315,
+      -0.8608566460697298
+    ],
+    "rmse": 0.05543407832592282,
+    "teacher_rmse": 2.401933473054452e-12,
+    "fidelity": 0.055434078325891006,
+    "extrap_rmse": 1.2684169102937417,
+    "seconds": 0.723803199998656,
+    "speedup": 2.686391894419036,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      6.106226635438361e-16,
+      1.000000000000001,
+      1.0000000000000007
+    ],
+    "rmse": 1.2009379631241185e-15,
+    "teacher_rmse": 2.1591279312142455e-15,
+    "fidelity": 2.0987722919577796e-15,
+    "extrap_rmse": 2.705142183245245e-15,
+    "seconds": 0.6686115999982576,
+    "speedup": 7.003913253863534,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      12.924812806807346,
+      -5.948243634914198,
+      -13.92521761182212
+    ],
+    "rmse": 0.00036853748827422015,
+    "teacher_rmse": 1.4983768898408521e-15,
+    "fidelity": 0.000368537488274031,
+    "extrap_rmse": 0.03307011309300944,
+    "seconds": 0.6842063000003691,
+    "speedup": 5.651960787707592,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -5.551115123125783e-17,
+      0.9999999999999991,
+      1.0000000000000027
+    ],
+    "rmse": 1.0138753840582974e-15,
+    "teacher_rmse": 2.60552862972973e-15,
+    "fidelity": 2.440282263642312e-15,
+    "extrap_rmse": 1.1317061546430977e-15,
+    "seconds": 0.6856759999973292,
+    "speedup": 4.2790647393648875,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      1.1102230246251565e-15,
+      0.9999999999999992,
+      1.0000000000000013
+    ],
+    "rmse": 8.628982423143427e-16,
+    "teacher_rmse": 2.605734218850857e-15,
+    "fidelity": 2.636619586787622e-15,
+    "extrap_rmse": 1.8342550969719602e-15,
+    "seconds": 0.6861339999995835,
+    "speedup": 5.507512507197003,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      5.551115123125783e-17,
+      1.5543122344752192e-15,
+      1.0
+    ],
+    "rmse": 9.047503357128513e-16,
+    "teacher_rmse": 1.8156799913675227e-15,
+    "fidelity": 1.7154249507903391e-15,
+    "extrap_rmse": 1.792404271840018e-15,
+    "seconds": 0.6891035999979067,
+    "speedup": 4.064858749327509,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      3.9116775467849956,
+      -0.9569807351625065,
+      -3.9116244340299966
+    ],
+    "rmse": 5.4087901245471466e-05,
+    "teacher_rmse": 6.360993840729441e-16,
+    "fidelity": 5.408790124547887e-05,
+    "extrap_rmse": 0.0016106723160536386,
+    "seconds": 0.6699845999974059,
+    "speedup": 6.078456592520018,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "(cos(x)*square(x))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.6204422954778084,
+      -0.7661055148061601,
+      0.37740458897493895
+    ],
+    "rmse": 0.0013940834516701333,
+    "teacher_rmse": 5.780494985349124e-06,
+    "fidelity": 0.0013922781672089195,
+    "extrap_rmse": 0.05227250006670699,
+    "seconds": 0.6387967000009667,
+    "speedup": 3.450969405371553,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      1.589489978196881e-13,
+      -15.121189808430351,
+      21.484175040532733,
+      -0.860856646070905
+    ],
+    "rmse": 0.055434078325934145,
+    "teacher_rmse": 5.527435570195451e-12,
+    "fidelity": 0.0554340783254022,
+    "extrap_rmse": 1.2684169102954073,
+    "seconds": 0.6450218999998469,
+    "speedup": 2.481004064180106,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      5.551115123125783e-17,
+      1.0000000000000009,
+      1.0000000000000002
+    ],
+    "rmse": 5.888059643848876e-16,
+    "teacher_rmse": 1.6194037377827804e-15,
+    "fidelity": 1.6199004209590287e-15,
+    "extrap_rmse": 1.3910611591888596e-15,
+    "seconds": 0.6472451000008732,
+    "speedup": 7.1664062669642075,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      12.924812806807271,
+      -5.94824363491416,
+      -13.925217611822047
+    ],
+    "rmse": 0.0003685374882740258,
+    "teacher_rmse": 1.3654873467577319e-15,
+    "fidelity": 0.0003685374882743572,
+    "extrap_rmse": 0.03307011309300436,
+    "seconds": 0.6442768999986583,
+    "speedup": 5.926442001788057,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -4.163336342344337e-16,
+      1.0000000000000007,
+      1.0000000000000022
+    ],
+    "rmse": 1.3471794717539711e-15,
+    "teacher_rmse": 1.5133921315523482e-15,
+    "fidelity": 1.3508011955315906e-15,
+    "extrap_rmse": 1.2927664013817299e-15,
+    "seconds": 0.6432098999976006,
+    "speedup": 4.166515206805086,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      1.7763568394002505e-15,
+      0.9999999999999998,
+      0.9999999999999977
+    ],
+    "rmse": 1.0518520278459306e-15,
+    "teacher_rmse": 2.1223636096873864e-15,
+    "fidelity": 2.085512322743456e-15,
+    "extrap_rmse": 1.684468482479511e-15,
+    "seconds": 0.6486877999996068,
+    "speedup": 5.711948140011169,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      -5.551115123125783e-17,
+      5.551115123125783e-16,
+      0.9999999999999998
+    ],
+    "rmse": 1.8943605554488888e-16,
+    "teacher_rmse": 1.411752150661113e-15,
+    "fidelity": 1.4275056240256582e-15,
+    "extrap_rmse": 3.7457689238459294e-16,
+    "seconds": 0.6879579000014928,
+    "speedup": 4.145695351419114,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      3.911677546784981,
+      -0.9569807351625003,
+      -3.911624434029982
+    ],
+    "rmse": 5.4087901245525636e-05,
+    "teacher_rmse": 5.315091918856907e-16,
+    "fidelity": 5.40879012455722e-05,
+    "extrap_rmse": 0.0016106723160539958,
+    "seconds": 0.6406366999981401,
+    "speedup": 5.8850952389654045,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "(cos(x)*square(x))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.6204410877788796,
+      -0.7661054489327503,
+      0.37740817500289925
+    ],
+    "rmse": 0.0013940066382195576,
+    "teacher_rmse": 2.9578503649084357e-06,
+    "fidelity": 0.001393998583183809,
+    "extrap_rmse": 0.05227151793885158,
+    "seconds": 0.6365480000022217,
+    "speedup": 3.345555545300348,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      -8.423685250225465e-14,
+      -15.12118980842899,
+      21.48417504053016,
+      -0.8608566460686473
+    ],
+    "rmse": 0.055434078325889036,
+    "teacher_rmse": 2.2242769100973813e-12,
+    "fidelity": 0.055434078325826426,
+    "extrap_rmse": 1.2684169102912632,
+    "seconds": 0.6475406999998086,
+    "speedup": 2.401605341975944,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      -1.1657341758564144e-15,
+      1.0000000000000013,
+      1.000000000000001
+    ],
+    "rmse": 1.4347899502431555e-15,
+    "teacher_rmse": 3.772755407418414e-15,
+    "fidelity": 3.510179494414552e-15,
+    "extrap_rmse": 3.147066158429683e-15,
+    "seconds": 0.6459643999987748,
+    "speedup": 7.118457212952916,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      12.924812806807209,
+      -5.9482436349141325,
+      -13.925217611821983
+    ],
+    "rmse": 0.000368537488274062,
+    "teacher_rmse": 2.1379049846248834e-15,
+    "fidelity": 0.00036853748827392287,
+    "extrap_rmse": 0.033070113093003985,
+    "seconds": 0.6425132000003941,
+    "speedup": 5.765585238896372,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -4.163336342344337e-16,
+      1.0000000000000022,
+      0.9999999999999996
+    ],
+    "rmse": 1.1164702735152696e-15,
+    "teacher_rmse": 3.1505650058266623e-15,
+    "fidelity": 2.937190888694428e-15,
+    "extrap_rmse": 1.9974991844367493e-15,
+    "seconds": 0.6436756000002788,
+    "speedup": 4.344009484879636,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      -6.217248937900877e-15,
+      1.0000000000000047,
+      1.0000000000000007
+    ],
+    "rmse": 3.166150355473883e-15,
+    "teacher_rmse": 7.155061017236106e-15,
+    "fidelity": 6.5139865527747715e-15,
+    "extrap_rmse": 7.007380866099724e-15,
+    "seconds": 0.6567681000015,
+    "speedup": 5.570000009591035,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      6.661338147750939e-16,
+      -3.885780586188048e-15,
+      1.0000000000000029
+    ],
+    "rmse": 9.58681366017848e-16,
+    "teacher_rmse": 1.243104358361987e-15,
+    "fidelity": 1.2065442947984045e-15,
+    "extrap_rmse": 2.977736074685068e-15,
+    "seconds": 0.6501482999992731,
+    "speedup": 4.068428187838705,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      3.911677546785106,
+      -0.9569807351625584,
+      -3.9116244340301085
+    ],
+    "rmse": 5.4087901245596367e-05,
+    "teacher_rmse": 1.629021318059822e-15,
+    "fidelity": 5.408790124580385e-05,
+    "extrap_rmse": 0.0016106723160572822,
+    "seconds": 0.6440704999986337,
+    "speedup": 5.817751130419185,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "(cos(x)*square(x))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.6204400730647817,
+      -0.7661019698307159,
+      0.37740868716841913
+    ],
+    "rmse": 0.0013940627751712093,
+    "teacher_rmse": 3.3678397692765227e-06,
+    "fidelity": 0.0013935085213473794,
+    "extrap_rmse": 0.05227220110893984,
+    "seconds": 0.6615476999977545,
+    "speedup": 3.378138088910744,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.0,
+    "degree": 24,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      -1.0662107908586806e-14,
+      -15.121189808427065,
+      21.484175040529454,
+      -0.8608566460711219
+    ],
+    "rmse": 0.05543407832594323,
+    "teacher_rmse": 2.92105188501803e-12,
+    "fidelity": 0.05543407832567589,
+    "extrap_rmse": 1.2684169102960128,
+    "seconds": 0.6953161999990698,
+    "speedup": 2.509693167803382,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "x",
+      "square(x)",
+      "(cos((x+x))*x)",
+      "(sin(square((x+x)))*x)"
+    ],
+    "weights": [
+      -0.002212528431731031,
+      1.6596679673132437,
+      1.0060664589709059,
+      -0.6500655530183442,
+      -0.06827178409334632
+    ],
+    "rmse": 0.0035933646465303964,
+    "teacher_rmse": 0.013876097560851288,
+    "fidelity": 0.01283187852440657,
+    "extrap_rmse": 0.22759225592393914,
+    "seconds": 0.6476241999989725,
+    "speedup": 2.7095316983979383,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "cos(x)",
+      "sin(square((x+x)))"
+    ],
+    "weights": [
+      0.19696826086788122,
+      -1.1960809003578985,
+      0.08478574794957558
+    ],
+    "rmse": 0.005267829969686053,
+    "teacher_rmse": 0.011564352675428036,
+    "fidelity": 0.009851872906336219,
+    "extrap_rmse": 0.25829904240395846,
+    "seconds": 0.6351886999982526,
+    "speedup": 4.168719515071204,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -0.0006781304014679967,
+      0.9970588571176455,
+      1.0018042549900705
+    ],
+    "rmse": 0.0008825989996906987,
+    "teacher_rmse": 0.0033716070637661985,
+    "fidelity": 0.003206059259909658,
+    "extrap_rmse": 0.002210101280393721,
+    "seconds": 0.6448870000021998,
+    "speedup": 4.447944197341604,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(square(square(exp(x))))",
+      "(exp(x)+square(x))"
+    ],
+    "weights": [
+      0.003507816096880001,
+      6.979978867805287e-06,
+      0.9968132009011719
+    ],
+    "rmse": 0.0020435109014191074,
+    "teacher_rmse": 0.005845270788218839,
+    "fidelity": 0.005358419766413854,
+    "extrap_rmse": 0.047375699208181056,
+    "seconds": 0.640944099999615,
+    "speedup": 3.2655178652699055,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "(exp(x)*sin(x))"
+    ],
+    "weights": [
+      -0.0037340119560814178,
+      -1.9858142201912068,
+      1.0014971579162888
+    ],
+    "rmse": 0.0030817645115210606,
+    "teacher_rmse": 0.006677837037967191,
+    "fidelity": 0.006512164947794241,
+    "extrap_rmse": 0.03537103423175085,
+    "seconds": 0.6474664999986999,
+    "speedup": 4.0339437151710555,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "cos(x)",
+      "sin(square((x+x)))"
+    ],
+    "weights": [
+      1.8585347396909815,
+      -1.8601428103079074,
+      0.015170995517167666
+    ],
+    "rmse": 0.0020599399944821683,
+    "teacher_rmse": 0.01168746519512893,
+    "fidelity": 0.01135788414780203,
+    "extrap_rmse": 0.04118916774954893,
+    "seconds": 0.6372115999984089,
+    "speedup": 4.129387465856913,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "(cos(x)*square(x))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.6187040448737424,
+      -0.7577574760224495,
+      0.37936546523567805
+    ],
+    "rmse": 0.0020298602423148115,
+    "teacher_rmse": 0.008337394773336736,
+    "fidelity": 0.007496159768266261,
+    "extrap_rmse": 0.05451842232136154,
+    "seconds": 0.7448749999966822,
+    "speedup": 3.422663219501817,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      -0.00044227380483118957,
+      -15.139633817260545,
+      21.50789280614371,
+      -0.8576706929351813
+    ],
+    "rmse": 0.05534732065171845,
+    "teacher_rmse": 0.008231322182352206,
+    "fidelity": 0.05577409271339031,
+    "extrap_rmse": 1.260924716935715,
+    "seconds": 0.6691986000005272,
+    "speedup": 2.5104073533274938,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      0.0002526075617610979,
+      0.9996064396281509,
+      0.9972472585405655
+    ],
+    "rmse": 0.0016421701370420319,
+    "teacher_rmse": 0.002126589257276444,
+    "fidelity": 0.0022114955737400493,
+    "extrap_rmse": 0.005556706776652414,
+    "seconds": 0.7355134999997972,
+    "speedup": 7.229623804766441,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      13.050135607460366,
+      -6.003119985559052,
+      -14.05228708575758
+    ],
+    "rmse": 0.001345636359001439,
+    "teacher_rmse": 0.0037304435080341655,
+    "fidelity": 0.003787427721421037,
+    "extrap_rmse": 0.03278686167168785,
+    "seconds": 0.6954359999981534,
+    "speedup": 5.945393645456479,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      0.0016112648514735872,
+      1.0037146062388045,
+      0.9956925384938395
+    ],
+    "rmse": 0.00101163793293265,
+    "teacher_rmse": 0.0030073750182385587,
+    "fidelity": 0.0028608259983744014,
+    "extrap_rmse": 0.002347445660329942,
+    "seconds": 0.6467273000016576,
+    "speedup": 4.342168117412066,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "exp(x)"
+    ],
+    "weights": [
+      -0.0005769056091191604,
+      1.0040305942332275,
+      1.0002883763913926
+    ],
+    "rmse": 0.001680957854982941,
+    "teacher_rmse": 0.0034505084981209357,
+    "fidelity": 0.0034034449958351876,
+    "extrap_rmse": 0.005104266787001096,
+    "seconds": 0.6431047000005492,
+    "speedup": 5.575682388742027,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      -0.0021066670558307354,
+      0.007359053033921148,
+      0.9929096973700957
+    ],
+    "rmse": 0.0022235996377398784,
+    "teacher_rmse": 0.0033915892596049083,
+    "fidelity": 0.003177710649121172,
+    "extrap_rmse": 0.007336999154365582,
+    "seconds": 0.6436857999979111,
+    "speedup": 4.334482736703417,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "exp(square(square(x)))"
+    ],
+    "weights": [
+      0.07382779519588545,
+      0.9554128710914738,
+      -0.07122391209930991
+    ],
+    "rmse": 0.002721224084201206,
+    "teacher_rmse": 0.003590161410887891,
+    "fidelity": 0.0030590968979012003,
+    "extrap_rmse": 0.1750772681004015,
+    "seconds": 0.6360161000011431,
+    "speedup": 4.735076626010059,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(square(cos(x)))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.15900050454093567,
+      0.5042708533591945,
+      0.33362171347617314
+    ],
+    "rmse": 0.0023194544443062735,
+    "teacher_rmse": 0.0033471371601294228,
+    "fidelity": 0.0030240162233640625,
+    "extrap_rmse": 0.014272821270740843,
+    "seconds": 0.6486794000011287,
+    "speedup": 3.467142026426127,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      -0.0008408487272880607,
+      -15.115495619349865,
+      21.47747884213145,
+      -0.8660338642955527
+    ],
+    "rmse": 0.055586323821156365,
+    "teacher_rmse": 0.0028438102638318934,
+    "fidelity": 0.055444890518150956,
+    "extrap_rmse": 1.278685757323921,
+    "seconds": 0.6395002999997814,
+    "speedup": 2.461041651173053,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      0.0018559964612472335,
+      1.0016650998684486,
+      0.995249603768704
+    ],
+    "rmse": 0.0017547106329223632,
+    "teacher_rmse": 0.004671095617480246,
+    "fidelity": 0.0043649600069078035,
+    "extrap_rmse": 0.006660475725974508,
+    "seconds": 0.6424506000003021,
+    "speedup": 7.166144196649747,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      13.291586686576329,
+      -6.124662844134067,
+      -14.290967426705114
+    ],
+    "rmse": 0.0023044178804008542,
+    "teacher_rmse": 0.0032998196048579682,
+    "fidelity": 0.0037127688119321595,
+    "extrap_rmse": 0.04787020325422766,
+    "seconds": 0.6446703000001435,
+    "speedup": 5.9363666528012455,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -7.489915449981899e-05,
+      1.0039701414182347,
+      0.9960462325996031
+    ],
+    "rmse": 0.001261731637010355,
+    "teacher_rmse": 0.003817134263590747,
+    "fidelity": 0.0036152382468757835,
+    "extrap_rmse": 0.0031226137398835713,
+    "seconds": 0.6454092999993009,
+    "speedup": 4.325047342816491,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "exp(x)"
+    ],
+    "weights": [
+      0.0015649466863860706,
+      1.0024787177439693,
+      0.9981503182064863
+    ],
+    "rmse": 0.0012804683192893704,
+    "teacher_rmse": 0.0032507292860778046,
+    "fidelity": 0.003362000134786487,
+    "extrap_rmse": 0.0030113087930305105,
+    "seconds": 0.6471080000010261,
+    "speedup": 5.486882245285049,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      8.813822287107032e-05,
+      4.998064402994551e-05,
+      1.000840252365982
+    ],
+    "rmse": 0.0006822686688757759,
+    "teacher_rmse": 0.003422071322962102,
+    "fidelity": 0.003542437033660931,
+    "extrap_rmse": 0.001666726796762436,
+    "seconds": 0.6934763000026578,
+    "speedup": 4.150080795720628,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      4.1381306478080235,
+      -1.0624484637762848,
+      -4.137884031671369
+    ],
+    "rmse": 0.0011433965836235506,
+    "teacher_rmse": 0.003308783399924032,
+    "fidelity": 0.0032239570717330214,
+    "extrap_rmse": 0.007074567693564141,
+    "seconds": 0.6767497000000731,
+    "speedup": 5.994065212778577,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(square(cos(x)))",
+      "square(square(square(exp(neg(square(x))))))"
+    ],
+    "weights": [
+      0.16387182705691133,
+      0.4825768439154879,
+      0.35056797764204284
+    ],
+    "rmse": 0.0018960532422612065,
+    "teacher_rmse": 0.004134793352026409,
+    "fidelity": 0.004071359587849626,
+    "extrap_rmse": 0.01808135104476069,
+    "seconds": 0.6415267000011227,
+    "speedup": 3.073481893685363,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      -0.0003015413049270328,
+      -15.131131481385832,
+      21.498605736767864,
+      -0.8604809806297123
+    ],
+    "rmse": 0.055406026626138555,
+    "teacher_rmse": 0.004752166711221522,
+    "fidelity": 0.056284181292764725,
+    "extrap_rmse": 1.26682723698136,
+    "seconds": 0.6688829000013357,
+    "speedup": 2.4690071296302345,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      -0.001667079752948497,
+      0.9983745592762401,
+      1.0044751817628632
+    ],
+    "rmse": 0.001629847428477105,
+    "teacher_rmse": 0.0033778335865424333,
+    "fidelity": 0.003214925989985738,
+    "extrap_rmse": 0.00627805047221064,
+    "seconds": 0.6510525000012422,
+    "speedup": 7.187250956980466,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(square(x))"
+    ],
+    "weights": [
+      -2.2780866505242834,
+      1.0450333018487694,
+      1.274997711422005
+    ],
+    "rmse": 0.0018144394476314297,
+    "teacher_rmse": 0.0030284276797144204,
+    "fidelity": 0.0023225389644741085,
+    "extrap_rmse": 0.02410082758385468,
+    "seconds": 0.6354790000004868,
+    "speedup": 5.532817328276475,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -0.0007137094995925686,
+      0.9996202599332933,
+      1.0005667718010633
+    ],
+    "rmse": 0.000596505480480903,
+    "teacher_rmse": 0.0026639976561576967,
+    "fidelity": 0.0026659842427040293,
+    "extrap_rmse": 0.0005314291689274649,
+    "seconds": 0.6368877000022621,
+    "speedup": 4.348679430439377,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "exp(x)"
+    ],
+    "weights": [
+      -0.0008920180977385339,
+      1.0051486891589967,
+      0.998896408247289
+    ],
+    "rmse": 0.001603078064143687,
+    "teacher_rmse": 0.003399682866640376,
+    "fidelity": 0.0032406567556385836,
+    "extrap_rmse": 0.004135972930838551,
+    "seconds": 0.6405759999979637,
+    "speedup": 5.679286613300007,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      0.0023139495764772366,
+      -0.0057866991111434896,
+      1.0054806089847714
+    ],
+    "rmse": 0.0017632696358075217,
+    "teacher_rmse": 0.003967227536619991,
+    "fidelity": 0.003546982740746873,
+    "extrap_rmse": 0.005004380157883384,
+    "seconds": 0.6457358999978169,
+    "speedup": 4.108114420854197,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      4.0109063468230435,
+      -1.0035995134887101,
+      -4.011162338776592
+    ],
+    "rmse": 0.0003410837554486069,
+    "teacher_rmse": 0.003179205473607958,
+    "fidelity": 0.003204368481074283,
+    "extrap_rmse": 0.004628774131154118,
+    "seconds": 0.6369332000031136,
+    "speedup": 5.733093782946156,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(square(cos(x)))",
+      "square(square(square(exp(neg(square(x))))))"
+    ],
+    "weights": [
+      0.16092482239464134,
+      0.4902776870770752,
+      0.3463097994053936
+    ],
+    "rmse": 0.0019173707996863966,
+    "teacher_rmse": 0.0036790905795334727,
+    "fidelity": 0.004273298144005438,
+    "extrap_rmse": 0.015634467504715185,
+    "seconds": 0.6466147999999521,
+    "speedup": 3.0809906311270474,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      0.0007570253284353175,
+      -15.141674593839802,
+      21.513356147730242,
+      -0.8584552829721817
+    ],
+    "rmse": 0.05535827366743678,
+    "teacher_rmse": 0.0035344111428723896,
+    "fidelity": 0.05539250387422845,
+    "extrap_rmse": 1.2620782976450884,
+    "seconds": 0.6502717000003031,
+    "speedup": 2.430797679559514,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      0.0009990603975766899,
+      0.9998541969066761,
+      0.997925198559726
+    ],
+    "rmse": 0.0011068508989716898,
+    "teacher_rmse": 0.0033115803295012897,
+    "fidelity": 0.0032699378741865653,
+    "extrap_rmse": 0.0036222421019993906,
+    "seconds": 0.6578664000007848,
+    "speedup": 7.328599550383136,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      12.856857115956608,
+      -5.913524580217985,
+      -13.857707108749903
+    ],
+    "rmse": 0.0010833718151245333,
+    "teacher_rmse": 0.0036201975712740857,
+    "fidelity": 0.0034808633731030496,
+    "extrap_rmse": 0.028363263916390765,
+    "seconds": 0.6445792999984405,
+    "speedup": 5.9951203390482615,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      0.0008332989322159257,
+      1.0026526409452998,
+      0.9984961476402983
+    ],
+    "rmse": 0.0009390437484875251,
+    "teacher_rmse": 0.0030776436712665026,
+    "fidelity": 0.003042431011100112,
+    "extrap_rmse": 0.002034626638897335,
+    "seconds": 0.6588775999989593,
+    "speedup": 4.478963610319428,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      -0.0014880163649537703,
+      1.0000266588844042,
+      1.0039740281229854
+    ],
+    "rmse": 0.00119859103609905,
+    "teacher_rmse": 0.0028655580300799613,
+    "fidelity": 0.002813466869656423,
+    "extrap_rmse": 0.0036703971993913907,
+    "seconds": 0.6560171999990416,
+    "speedup": 5.43019527707434,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      0.0010558310153781503,
+      -0.002973522579864163,
+      1.0016388714972244
+    ],
+    "rmse": 0.0009258472787902191,
+    "teacher_rmse": 0.0032807614890463027,
+    "fidelity": 0.0031736673526270697,
+    "extrap_rmse": 0.001311379146008503,
+    "seconds": 0.653395500001352,
+    "speedup": 4.1719630442682165,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      3.5538992796338564,
+      -0.7925421408594264,
+      -3.552088104577
+    ],
+    "rmse": 0.0014434754053289334,
+    "teacher_rmse": 0.0030313229993698724,
+    "fidelity": 0.00261614193063052,
+    "extrap_rmse": 0.00513208619188481,
+    "seconds": 0.6444597000008798,
+    "speedup": 5.841416731099366,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "square(square(square(square(cos(x)))))",
+      "(cos(square(x))+square(x))"
+    ],
+    "weights": [
+      1.4159654786560936,
+      0.372438212092889,
+      -0.789859901713805
+    ],
+    "rmse": 0.0020490027384432365,
+    "teacher_rmse": 0.004894589732295661,
+    "fidelity": 0.0051882538165450316,
+    "extrap_rmse": 0.019326581676593905,
+    "seconds": 0.6492238999999245,
+    "speedup": 3.1036225699542865,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 24,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      -4.586930549841939e-05,
+      -15.116406523264374,
+      21.475221700493158,
+      -0.8573728220214807
+    ],
+    "rmse": 0.05538027687820733,
+    "teacher_rmse": 0.00584023771768095,
+    "fidelity": 0.05639251952577748,
+    "extrap_rmse": 1.2623292733190432,
+    "seconds": 0.6542800999995961,
+    "speedup": 2.459351753155908,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      -0.0015483447896714186,
+      0.9989688128689636,
+      1.0034384279185473
+    ],
+    "rmse": 0.001358447555990236,
+    "teacher_rmse": 0.0030726500763400286,
+    "fidelity": 0.002674101252953254,
+    "extrap_rmse": 0.004849212510542754,
+    "seconds": 0.6404772999994748,
+    "speedup": 4.074766347818003,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      12.838959023004742,
+      -5.9092986136574925,
+      -13.838996525505433
+    ],
+    "rmse": 0.0006642668984589864,
+    "teacher_rmse": 0.0016020893500572517,
+    "fidelity": 0.0016078107395547095,
+    "extrap_rmse": 0.032055699000090775,
+    "seconds": 0.6501650999998674,
+    "speedup": 3.410494835435407,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -0.0004905961057067587,
+      0.996845196459198,
+      1.002885041549339
+    ],
+    "rmse": 0.0006900925176166844,
+    "teacher_rmse": 0.002271548091828552,
+    "fidelity": 0.0020556411083765907,
+    "extrap_rmse": 0.002256596891292951,
+    "seconds": 0.6299391000029573,
+    "speedup": 2.4534969399509503,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      0.0021100197104013674,
+      0.998852720180513,
+      0.9970662171993329
+    ],
+    "rmse": 0.0013072433577851947,
+    "teacher_rmse": 0.002564467724324558,
+    "fidelity": 0.002455408606701446,
+    "extrap_rmse": 0.0039631536282941976,
+    "seconds": 0.6441553000004205,
+    "speedup": 3.4295175161280285,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(x)",
+      "(exp(x)*sin(x))"
+    ],
+    "weights": [
+      -0.003667623368034001,
+      -1.9840077081112708,
+      1.0000396133885205
+    ],
+    "rmse": 0.002799336122857953,
+    "teacher_rmse": 0.0036550548671462606,
+    "fidelity": 0.0027850240015877773,
+    "extrap_rmse": 0.034775079698513726,
+    "seconds": 0.659110900000087,
+    "speedup": 2.3006696325234586,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      4.200498504888143,
+      -1.0962384735049822,
+      -4.202052538434655
+    ],
+    "rmse": 0.0025169274462195543,
+    "teacher_rmse": 0.0033211396924795714,
+    "fidelity": 0.001865717498312459,
+    "extrap_rmse": 0.015156949523397299,
+    "seconds": 0.6998831000018981,
+    "speedup": 3.3960217133610606,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "(cos(x)*square(x))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.6191564648603147,
+      -0.7604848509803596,
+      0.37856649486098426
+    ],
+    "rmse": 0.0017054770147415218,
+    "teacher_rmse": 0.004349101300710054,
+    "fidelity": 0.003569729745363688,
+    "extrap_rmse": 0.05368174357241674,
+    "seconds": 0.6784764000003634,
+    "speedup": 1.9326691795423019,
+    "candidates": 2004
+  },
+  {
+    "seed": 0,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      -0.00037863055164695156,
+      -15.126936178290475,
+      21.49087633344403,
+      -0.8589154568135615
+    ],
+    "rmse": 0.055386867388023696,
+    "teacher_rmse": 0.0023793233485651464,
+    "fidelity": 0.05575754249254505,
+    "extrap_rmse": 1.2643193207264107,
+    "seconds": 0.6754285999995773,
+    "speedup": 1.4435596030150701,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      4.374649664412589e-05,
+      0.9987385125762404,
+      0.9994568465684253
+    ],
+    "rmse": 0.0009457058481216802,
+    "teacher_rmse": 0.0012423077618212424,
+    "fidelity": 0.0009908548153914388,
+    "extrap_rmse": 0.002311087084813194,
+    "seconds": 0.6833335000010266,
+    "speedup": 4.005035983405477,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      13.105912939837447,
+      -6.033007686651033,
+      -14.107495696869462
+    ],
+    "rmse": 0.0009212104218930089,
+    "teacher_rmse": 0.0015973653220109421,
+    "fidelity": 0.0015641381552868525,
+    "extrap_rmse": 0.03820019965064087,
+    "seconds": 0.6707644999987679,
+    "speedup": 3.374623292939013,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      0.0013889979911501926,
+      1.0040361886039424,
+      0.9954369454821868
+    ],
+    "rmse": 0.0009123961213907986,
+    "teacher_rmse": 0.0021128473980656023,
+    "fidelity": 0.0018935568972805264,
+    "extrap_rmse": 0.002609738938922096,
+    "seconds": 0.6527630000018689,
+    "speedup": 2.42446043648749,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      0.0012531944334879253,
+      0.9990007321949979,
+      1.001250191018306
+    ],
+    "rmse": 0.0008358462188077264,
+    "teacher_rmse": 0.001909299018411102,
+    "fidelity": 0.001746580792290589,
+    "extrap_rmse": 0.0017962829908865978,
+    "seconds": 0.6491954000011901,
+    "speedup": 3.134993860351395,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      -0.001839489214038148,
+      0.0037081039599113907,
+      0.9958394577185684
+    ],
+    "rmse": 0.0015046653743870189,
+    "teacher_rmse": 0.0018746198155844304,
+    "fidelity": 0.001306038473106262,
+    "extrap_rmse": 0.004092651662523431,
+    "seconds": 0.642760200000339,
+    "speedup": 2.2803845212853733,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "cos(x)",
+      "sin(square(x))"
+    ],
+    "weights": [
+      0.8390687946002254,
+      -0.8370562750388806,
+      0.5380533424879784
+    ],
+    "rmse": 0.001969162753737059,
+    "teacher_rmse": 0.0027370283201182473,
+    "fidelity": 0.0019450097957787677,
+    "extrap_rmse": 0.03511357906729852,
+    "seconds": 0.6474525000012363,
+    "speedup": 2.606914211140445,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(square(cos(x)))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.1593281471358874,
+      0.502999989198553,
+      0.33448493181971034
+    ],
+    "rmse": 0.002236564499715477,
+    "teacher_rmse": 0.001969358884995626,
+    "fidelity": 0.0018088842908338945,
+    "extrap_rmse": 0.014528092692907963,
+    "seconds": 0.6371627999978955,
+    "speedup": 1.9495274042031638,
+    "candidates": 2004
+  },
+  {
+    "seed": 1,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      -0.000518443477806512,
+      -15.121901855339289,
+      21.485320682804655,
+      -0.8642792703833567
+    ],
+    "rmse": 0.05551899317875768,
+    "teacher_rmse": 0.002346138594231639,
+    "fidelity": 0.055451169080130425,
+    "extrap_rmse": 1.2748708166423917,
+    "seconds": 0.6359000999982527,
+    "speedup": 1.3986422302370047,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      0.0020672919897791187,
+      1.0018435963871744,
+      0.9955045288733573
+    ],
+    "rmse": 0.0016837147782361073,
+    "teacher_rmse": 0.0028341111463309576,
+    "fidelity": 0.0022862358493335854,
+    "extrap_rmse": 0.005879340346880219,
+    "seconds": 0.6518520999998145,
+    "speedup": 4.15555558635326,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(x)",
+      "cos(x)",
+      "x"
+    ],
+    "weights": [
+      13.03139243108221,
+      -6.001449241486556,
+      -14.03043727290595,
+      0.001810837094857473
+    ],
+    "rmse": 0.0017956837047539064,
+    "teacher_rmse": 0.002415209911710913,
+    "fidelity": 0.0022107663367848833,
+    "extrap_rmse": 0.03920622433255957,
+    "seconds": 0.6392152999978862,
+    "speedup": 2.8282687587022566,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -0.0005149454683984755,
+      1.0019643849576685,
+      0.9982103633274737
+    ],
+    "rmse": 0.0010082904233259672,
+    "teacher_rmse": 0.002224052141496629,
+    "fidelity": 0.001957717475148782,
+    "extrap_rmse": 0.0018244675883916756,
+    "seconds": 0.639803000001848,
+    "speedup": 2.3761904820062925,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      0.0002871715196546276,
+      0.999673095557469,
+      1.0001324654082977
+    ],
+    "rmse": 0.00021571137868676797,
+    "teacher_rmse": 0.0021872265621121533,
+    "fidelity": 0.0022083562753017595,
+    "extrap_rmse": 0.0004652301989041077,
+    "seconds": 0.642739499999152,
+    "speedup": 3.1380183513746487,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      -7.197193652219713e-06,
+      -0.0007911521507384389,
+      1.0006521165854094
+    ],
+    "rmse": 0.00029743565677115507,
+    "teacher_rmse": 0.0013221502331865888,
+    "fidelity": 0.0013394250292657775,
+    "extrap_rmse": 0.0008357266366950274,
+    "seconds": 0.6408824999998615,
+    "speedup": 2.2233853086261908,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      4.218467752989592,
+      -1.1009522908261586,
+      -4.218712934342337
+    ],
+    "rmse": 0.001077570240815858,
+    "teacher_rmse": 0.0020713187615268125,
+    "fidelity": 0.0020734354597656125,
+    "extrap_rmse": 0.010539266607777577,
+    "seconds": 0.6299381999997422,
+    "speedup": 3.3552415012966414,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(square(cos(x)))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.16247126257091193,
+      0.493675512069245,
+      0.3396384595924079
+    ],
+    "rmse": 0.0021109903105650915,
+    "teacher_rmse": 0.0033795370300200456,
+    "fidelity": 0.0029414110439178933,
+    "extrap_rmse": 0.017090674705439783,
+    "seconds": 0.6250177000001713,
+    "speedup": 1.9105303309056798,
+    "candidates": 2004
+  },
+  {
+    "seed": 2,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      -4.9890467651608475e-06,
+      -15.128452513421529,
+      21.494921950364443,
+      -0.8602431679955134
+    ],
+    "rmse": 0.05540526559967241,
+    "teacher_rmse": 0.0018485682535951307,
+    "fidelity": 0.055817324222461336,
+    "extrap_rmse": 1.2665962215830497,
+    "seconds": 0.6378906999998435,
+    "speedup": 1.3477958530613328,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      -0.0012927064582197167,
+      1.0004317179196098,
+      1.0019179713539383
+    ],
+    "rmse": 0.0012949885169801132,
+    "teacher_rmse": 0.0025320178401893613,
+    "fidelity": 0.0022152578601487417,
+    "extrap_rmse": 0.003509410562133518,
+    "seconds": 0.6386985999997705,
+    "speedup": 3.9931972707909216,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(x)",
+      "cos(square(x))"
+    ],
+    "weights": [
+      -2.2642828254188156,
+      1.0402490597715537,
+      1.2617584630866268
+    ],
+    "rmse": 0.0015631240466900784,
+    "teacher_rmse": 0.0023399563654861173,
+    "fidelity": 0.0014069695117807338,
+    "extrap_rmse": 0.028003512221871623,
+    "seconds": 0.6233300999992935,
+    "speedup": 3.117703666229748,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      -0.0006216872291857078,
+      0.9982537547309398,
+      1.0020556166140695
+    ],
+    "rmse": 0.0004036033327099109,
+    "teacher_rmse": 0.0016221964617954808,
+    "fidelity": 0.0016200167909923855,
+    "extrap_rmse": 0.0011148194018010741,
+    "seconds": 0.6470499999995809,
+    "speedup": 2.4172021783166917,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      -0.0014913201843309576,
+      0.9995435040617293,
+      1.0033071406877638
+    ],
+    "rmse": 0.0013320590718276953,
+    "teacher_rmse": 0.0024639029324507993,
+    "fidelity": 0.00202835441692265,
+    "extrap_rmse": 0.002095464605776618,
+    "seconds": 0.6337481000009575,
+    "speedup": 3.2530278463165314,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      0.0022884146665961835,
+      -0.007394418206018827,
+      1.0071615968145669
+    ],
+    "rmse": 0.002239809151724197,
+    "teacher_rmse": 0.0031736260199754303,
+    "fidelity": 0.0027821738779087064,
+    "extrap_rmse": 0.007279748977209328,
+    "seconds": 0.6355892999999924,
+    "speedup": 2.3209617256859523,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      3.99856038926682,
+      -0.9980561908713621,
+      -3.998509282271292
+    ],
+    "rmse": 0.00035387022631027125,
+    "teacher_rmse": 0.0022491675628997323,
+    "fidelity": 0.0022903296963918355,
+    "extrap_rmse": 0.004467830143170351,
+    "seconds": 0.6449577999992471,
+    "speedup": 3.3466666346524536,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(square(square(square(cos(x)))))",
+      "(cos(square(x))+square(x))"
+    ],
+    "weights": [
+      1.391555519055614,
+      0.3797579694022408,
+      -0.7715039219096883
+    ],
+    "rmse": 0.0014393926061811908,
+    "teacher_rmse": 0.0025060714638457035,
+    "fidelity": 0.002890385478226022,
+    "extrap_rmse": 0.022989290834721128,
+    "seconds": 0.6405156000000716,
+    "speedup": 1.8237109520968284,
+    "candidates": 2004
+  },
+  {
+    "seed": 3,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      0.000820090544229073,
+      -15.132701002971832,
+      21.501110636735532,
+      -0.8576080301075591
+    ],
+    "rmse": 0.05535803195113062,
+    "teacher_rmse": 0.0021946014806997613,
+    "fidelity": 0.055204753643269676,
+    "extrap_rmse": 1.2612018218478789,
+    "seconds": 0.6428842999994231,
+    "speedup": 1.3454172341158803,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-1",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "x",
+      "((square(x)+x)*x)"
+    ],
+    "weights": [
+      0.0007467102283458815,
+      1.0007582809760236,
+      0.9983338869430403
+    ],
+    "rmse": 0.0006062501358255693,
+    "teacher_rmse": 0.0018725737387190631,
+    "fidelity": 0.00185425430780782,
+    "extrap_rmse": 0.002127830731704829,
+    "seconds": 0.6582206999992195,
+    "speedup": 4.087130319846096,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-5",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      13.051535380765294,
+      -6.004105920116904,
+      -14.052923495013559
+    ],
+    "rmse": 0.0013157873076383361,
+    "teacher_rmse": 0.002462755083506337,
+    "fidelity": 0.002091018659045155,
+    "extrap_rmse": 0.0329588365520924,
+    "seconds": 0.6361627999976918,
+    "speedup": 3.183370907999292,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-6",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "sin(x)",
+      "sin((square(x)+x))"
+    ],
+    "weights": [
+      0.0007336211614951405,
+      1.001851675152598,
+      0.9992291999000875
+    ],
+    "rmse": 0.0008633397906151241,
+    "teacher_rmse": 0.001855373865945657,
+    "fidelity": 0.001715241481174613,
+    "extrap_rmse": 0.0015371570762104086,
+    "seconds": 0.6576361000006727,
+    "speedup": 2.722398249975251,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "exp_polynomial",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "exp(x)",
+      "square(x)"
+    ],
+    "weights": [
+      -0.00024127486670844078,
+      0.9992754016107972,
+      1.0012805701515621
+    ],
+    "rmse": 0.0008530750790663409,
+    "teacher_rmse": 0.0017794016960894186,
+    "fidelity": 0.0016103582686306252,
+    "extrap_rmse": 0.0010257602467948733,
+    "seconds": 0.6615777000006346,
+    "speedup": 3.5021725462854896,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "damped_sine",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "x",
+      "(exp(neg(x))*sin(x))"
+    ],
+    "weights": [
+      0.0008250550332092321,
+      0.00020333063515498573,
+      0.9989996749490293
+    ],
+    "rmse": 0.0013237521401795948,
+    "teacher_rmse": 0.002802144004774681,
+    "fidelity": 0.002560516862034611,
+    "extrap_rmse": 0.0024617329411292855,
+    "seconds": 0.6443799000007857,
+    "speedup": 2.6061659743586247,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "sine_product",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "square(x)",
+      "cos(x)"
+    ],
+    "weights": [
+      3.4601129490732534,
+      -0.748665155426906,
+      -3.4580433603174594
+    ],
+    "rmse": 0.001656696192881392,
+    "teacher_rmse": 0.0025396893343337034,
+    "fidelity": 0.001808134020579451,
+    "extrap_rmse": 0.007752624884952779,
+    "seconds": 0.6384492999968643,
+    "speedup": 3.3359761861057744,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "rational_outside_grammar",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "(cos(x)*square(x))",
+      "square(square(square(square(cos(x)))))"
+    ],
+    "weights": [
+      0.6203581786671443,
+      -0.7677511859880813,
+      0.3786001239626788
+    ],
+    "rmse": 0.0015068479371598623,
+    "teacher_rmse": 0.0014970255603956426,
+    "fidelity": 0.00170873128687636,
+    "extrap_rmse": 0.051479980932688206,
+    "seconds": 0.6392874000011943,
+    "speedup": 1.8600447249019207,
+    "candidates": 2004
+  },
+  {
+    "seed": 4,
+    "task": "oscillatory_outside_budget",
+    "method": "values24",
+    "noise": 0.01,
+    "degree": 12,
+    "terms": [
+      "(square(square(cos(square(x))))*x)",
+      "(square(exp(neg(square(x))))*x)",
+      "(square(square(x))*x)"
+    ],
+    "weights": [
+      -0.0007760622560845882,
+      -15.121816106237517,
+      21.48223710140833,
+      -0.85797525040393
+    ],
+    "rmse": 0.0553871760057596,
+    "teacher_rmse": 0.0020694784454889704,
+    "fidelity": 0.055844687355041646,
+    "extrap_rmse": 1.263056218731109,
+    "seconds": 0.6560845999993035,
+    "speedup": 1.3821168787329858,
+    "candidates": 2004
+  }
+]

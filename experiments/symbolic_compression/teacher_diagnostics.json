@@ -1,0 +1,1082 @@
+[
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 0,
+    "task": "Nguyen-1",
+    "value_error": 1.204745948373488e-15,
+    "scaled_slope_error": 1.999971908559023e-09,
+    "scaled_curvature_error": 2.9917355502818704e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 0,
+    "task": "Nguyen-5",
+    "value_error": 8.777258338035564e-16,
+    "scaled_slope_error": 2.0962201023274423e-09,
+    "scaled_curvature_error": 3.0374732759940503e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 0,
+    "task": "Nguyen-6",
+    "value_error": 1.1789999280243876e-15,
+    "scaled_slope_error": 3.168393152261224e-09,
+    "scaled_curvature_error": 4.815836497564256e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 0,
+    "task": "exp_polynomial",
+    "value_error": 1.876430353989552e-15,
+    "scaled_slope_error": 4.270832673068664e-10,
+    "scaled_curvature_error": 4.752259953375876e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 0,
+    "task": "damped_sine",
+    "value_error": 1.4434349253949832e-15,
+    "scaled_slope_error": 5.19143967337803e-10,
+    "scaled_curvature_error": 3.13277095489426e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 0,
+    "task": "sine_product",
+    "value_error": 5.031616330434446e-16,
+    "scaled_slope_error": 6.15115809166106e-10,
+    "scaled_curvature_error": 1.2390146575464932e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 0,
+    "task": "rational_outside_grammar",
+    "value_error": 2.1957726350086535e-06,
+    "scaled_slope_error": 1.4831663270772206e-05,
+    "scaled_curvature_error": 5.919430171914613e-05
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 0,
+    "task": "oscillatory_outside_budget",
+    "value_error": 1.2075088677365912e-12,
+    "scaled_slope_error": 8.115431166617273e-08,
+    "scaled_curvature_error": 2.8205498303089015e-08
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 1,
+    "task": "Nguyen-1",
+    "value_error": 1.2870424282437085e-15,
+    "scaled_slope_error": 1.999971972066031e-09,
+    "scaled_curvature_error": 2.991714781561585e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 1,
+    "task": "Nguyen-5",
+    "value_error": 8.905228121230505e-16,
+    "scaled_slope_error": 2.0962203611308113e-09,
+    "scaled_curvature_error": 3.0374827350315416e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 1,
+    "task": "Nguyen-6",
+    "value_error": 1.0126256014319607e-15,
+    "scaled_slope_error": 3.1683933823568107e-09,
+    "scaled_curvature_error": 4.815865117120189e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 1,
+    "task": "exp_polynomial",
+    "value_error": 1.831478793772129e-15,
+    "scaled_slope_error": 4.2708335009052894e-10,
+    "scaled_curvature_error": 4.752273262166263e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 1,
+    "task": "damped_sine",
+    "value_error": 1.3398330086963969e-15,
+    "scaled_slope_error": 5.191439061803359e-10,
+    "scaled_curvature_error": 3.132767028618778e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 1,
+    "task": "sine_product",
+    "value_error": 5.559075181047133e-16,
+    "scaled_slope_error": 6.151156306358542e-10,
+    "scaled_curvature_error": 1.2389959156846226e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 1,
+    "task": "rational_outside_grammar",
+    "value_error": 2.652413325132641e-06,
+    "scaled_slope_error": 1.728538076672627e-05,
+    "scaled_curvature_error": 6.254846323499343e-05
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 1,
+    "task": "oscillatory_outside_budget",
+    "value_error": 1.8631860908233524e-12,
+    "scaled_slope_error": 8.11536617441712e-08,
+    "scaled_curvature_error": 2.8204622196210992e-08
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 2,
+    "task": "Nguyen-1",
+    "value_error": 2.557606572342253e-15,
+    "scaled_slope_error": 1.9999719178409386e-09,
+    "scaled_curvature_error": 2.9917473852565983e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 2,
+    "task": "Nguyen-5",
+    "value_error": 1.3719520895920593e-15,
+    "scaled_slope_error": 2.0962199667915733e-09,
+    "scaled_curvature_error": 3.0374738303304174e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 2,
+    "task": "Nguyen-6",
+    "value_error": 2.7208541871152746e-15,
+    "scaled_slope_error": 3.168392733683059e-09,
+    "scaled_curvature_error": 4.81588151587662e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 2,
+    "task": "exp_polynomial",
+    "value_error": 2.2512060026297985e-15,
+    "scaled_slope_error": 4.270844562409627e-10,
+    "scaled_curvature_error": 4.752275848442556e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 2,
+    "task": "damped_sine",
+    "value_error": 1.6129171922350393e-15,
+    "scaled_slope_error": 5.191436700178733e-10,
+    "scaled_curvature_error": 3.1327818416170333e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 2,
+    "task": "sine_product",
+    "value_error": 5.510371567344845e-16,
+    "scaled_slope_error": 6.151155489428051e-10,
+    "scaled_curvature_error": 1.2390095256004402e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 2,
+    "task": "rational_outside_grammar",
+    "value_error": 2.470582607549904e-06,
+    "scaled_slope_error": 1.5921744453140794e-05,
+    "scaled_curvature_error": 5.7242680576318566e-05
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 2,
+    "task": "oscillatory_outside_budget",
+    "value_error": 1.4925893319421945e-12,
+    "scaled_slope_error": 8.1154245485252e-08,
+    "scaled_curvature_error": 2.8205160789029238e-08
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 3,
+    "task": "Nguyen-1",
+    "value_error": 1.6944584256713841e-15,
+    "scaled_slope_error": 1.9999718367266726e-09,
+    "scaled_curvature_error": 2.991730991080407e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 3,
+    "task": "Nguyen-5",
+    "value_error": 1.2049171751093114e-15,
+    "scaled_slope_error": 2.0962202088433053e-09,
+    "scaled_curvature_error": 3.0374767720306295e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 3,
+    "task": "Nguyen-6",
+    "value_error": 1.6156709270513773e-15,
+    "scaled_slope_error": 3.168393499660071e-09,
+    "scaled_curvature_error": 4.815871917333862e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 3,
+    "task": "exp_polynomial",
+    "value_error": 2.2295962020636243e-15,
+    "scaled_slope_error": 4.270831495493392e-10,
+    "scaled_curvature_error": 4.752260835577934e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 3,
+    "task": "damped_sine",
+    "value_error": 1.5467016005050088e-15,
+    "scaled_slope_error": 5.191438253438378e-10,
+    "scaled_curvature_error": 3.132775303403355e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 3,
+    "task": "sine_product",
+    "value_error": 6.216816999464811e-16,
+    "scaled_slope_error": 6.151159025750777e-10,
+    "scaled_curvature_error": 1.2390255625372587e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 3,
+    "task": "rational_outside_grammar",
+    "value_error": 2.8291531888755356e-06,
+    "scaled_slope_error": 1.7285233303900028e-05,
+    "scaled_curvature_error": 6.0650397714668284e-05
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 3,
+    "task": "oscillatory_outside_budget",
+    "value_error": 1.824527145481454e-12,
+    "scaled_slope_error": 8.115426869999224e-08,
+    "scaled_curvature_error": 2.820498549400958e-08
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 4,
+    "task": "Nguyen-1",
+    "value_error": 3.4219593878714097e-15,
+    "scaled_slope_error": 1.999971641357334e-09,
+    "scaled_curvature_error": 2.991727190465565e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 4,
+    "task": "Nguyen-5",
+    "value_error": 1.982844411129739e-15,
+    "scaled_slope_error": 2.096220245604491e-09,
+    "scaled_curvature_error": 3.0374851622158417e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 4,
+    "task": "Nguyen-6",
+    "value_error": 3.188576390693574e-15,
+    "scaled_slope_error": 3.1683933743441507e-09,
+    "scaled_curvature_error": 4.8158554231944e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 4,
+    "task": "exp_polynomial",
+    "value_error": 6.841360534612298e-15,
+    "scaled_slope_error": 4.270836701052347e-10,
+    "scaled_curvature_error": 4.752271243603706e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 4,
+    "task": "damped_sine",
+    "value_error": 1.223548222299416e-15,
+    "scaled_slope_error": 5.191438495810693e-10,
+    "scaled_curvature_error": 3.132789893720572e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 4,
+    "task": "sine_product",
+    "value_error": 1.5638456909939824e-15,
+    "scaled_slope_error": 6.151157528605774e-10,
+    "scaled_curvature_error": 1.2390245331385421e-10
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 4,
+    "task": "rational_outside_grammar",
+    "value_error": 2.563711464004973e-06,
+    "scaled_slope_error": 1.646697208872861e-05,
+    "scaled_curvature_error": 5.822042937358877e-05
+  },
+  {
+    "noise": 0.0,
+    "degree": 24,
+    "seed": 4,
+    "task": "oscillatory_outside_budget",
+    "value_error": 1.609470553105537e-12,
+    "scaled_slope_error": 8.11542588605339e-08,
+    "scaled_curvature_error": 2.8205157411249607e-08
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 0,
+    "task": "Nguyen-1",
+    "value_error": 0.0034395341459922185,
+    "scaled_slope_error": 0.016716377176833244,
+    "scaled_curvature_error": 0.06605497626984114
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 0,
+    "task": "Nguyen-5",
+    "value_error": 0.002855068365773728,
+    "scaled_slope_error": 0.013408211469334514,
+    "scaled_curvature_error": 0.06452754724330212
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 0,
+    "task": "Nguyen-6",
+    "value_error": 0.002136284495936966,
+    "scaled_slope_error": 0.009246824818546152,
+    "scaled_curvature_error": 0.029848401425032225
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 0,
+    "task": "exp_polynomial",
+    "value_error": 0.003981611903948713,
+    "scaled_slope_error": 0.01592552155485129,
+    "scaled_curvature_error": 0.056945493172883915
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 0,
+    "task": "damped_sine",
+    "value_error": 0.0032151901857950726,
+    "scaled_slope_error": 0.01343215744642492,
+    "scaled_curvature_error": 0.03811961887024665
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 0,
+    "task": "sine_product",
+    "value_error": 0.003907596029595719,
+    "scaled_slope_error": 0.016894817637419478,
+    "scaled_curvature_error": 0.07834195329931579
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 0,
+    "task": "rational_outside_grammar",
+    "value_error": 0.0023296851643021207,
+    "scaled_slope_error": 0.009921684560446668,
+    "scaled_curvature_error": 0.03363843096031204
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 0,
+    "task": "oscillatory_outside_budget",
+    "value_error": 0.0033058145873301,
+    "scaled_slope_error": 0.01326660983179169,
+    "scaled_curvature_error": 0.038093600859423
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 1,
+    "task": "Nguyen-1",
+    "value_error": 0.0016877069121089333,
+    "scaled_slope_error": 0.006980796689947682,
+    "scaled_curvature_error": 0.022674605827555015
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 1,
+    "task": "Nguyen-5",
+    "value_error": 0.003607854073253896,
+    "scaled_slope_error": 0.017820268674736767,
+    "scaled_curvature_error": 0.05686393990981223
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 1,
+    "task": "Nguyen-6",
+    "value_error": 0.002296299808107504,
+    "scaled_slope_error": 0.008386809985123202,
+    "scaled_curvature_error": 0.0235105973169916
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 1,
+    "task": "exp_polynomial",
+    "value_error": 0.002329050306522284,
+    "scaled_slope_error": 0.011513031931288347,
+    "scaled_curvature_error": 0.0390376114765477
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 1,
+    "task": "damped_sine",
+    "value_error": 0.003222100102167868,
+    "scaled_slope_error": 0.013919751460744425,
+    "scaled_curvature_error": 0.04032357500857727
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 1,
+    "task": "sine_product",
+    "value_error": 0.003510203976679896,
+    "scaled_slope_error": 0.010406346172700231,
+    "scaled_curvature_error": 0.021317993717812823
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 1,
+    "task": "rational_outside_grammar",
+    "value_error": 0.0030727003721857282,
+    "scaled_slope_error": 0.011897823306645763,
+    "scaled_curvature_error": 0.028585306830564948
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 1,
+    "task": "oscillatory_outside_budget",
+    "value_error": 0.0021737412940215544,
+    "scaled_slope_error": 0.00709221517856771,
+    "scaled_curvature_error": 0.019314557715687273
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 2,
+    "task": "Nguyen-1",
+    "value_error": 0.0027071807608285378,
+    "scaled_slope_error": 0.01027486361643254,
+    "scaled_curvature_error": 0.026999466961053816
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 2,
+    "task": "Nguyen-5",
+    "value_error": 0.0024595552178917784,
+    "scaled_slope_error": 0.011677547242465705,
+    "scaled_curvature_error": 0.0453031552039279
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 2,
+    "task": "Nguyen-6",
+    "value_error": 0.002132812875232965,
+    "scaled_slope_error": 0.007355039630227987,
+    "scaled_curvature_error": 0.025437809784273544
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 2,
+    "task": "exp_polynomial",
+    "value_error": 0.002165288988167166,
+    "scaled_slope_error": 0.010028094117734624,
+    "scaled_curvature_error": 0.03950280620406757
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 2,
+    "task": "damped_sine",
+    "value_error": 0.0018691142259912733,
+    "scaled_slope_error": 0.009345448010983137,
+    "scaled_curvature_error": 0.0313576385386461
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 2,
+    "task": "sine_product",
+    "value_error": 0.0028617019614173085,
+    "scaled_slope_error": 0.010963666080473111,
+    "scaled_curvature_error": 0.02964571274967688
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 2,
+    "task": "rational_outside_grammar",
+    "value_error": 0.0030914680299748017,
+    "scaled_slope_error": 0.010605707534312135,
+    "scaled_curvature_error": 0.03131990508045638
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 2,
+    "task": "oscillatory_outside_budget",
+    "value_error": 0.0026396045752374348,
+    "scaled_slope_error": 0.012449877738611864,
+    "scaled_curvature_error": 0.03735823838252138
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 3,
+    "task": "Nguyen-1",
+    "value_error": 0.0032365171264611674,
+    "scaled_slope_error": 0.012952445523849486,
+    "scaled_curvature_error": 0.039691250471372924
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 3,
+    "task": "Nguyen-5",
+    "value_error": 0.002708755177357739,
+    "scaled_slope_error": 0.007310354924069505,
+    "scaled_curvature_error": 0.019725677263916275
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 3,
+    "task": "Nguyen-6",
+    "value_error": 0.002422256931465692,
+    "scaled_slope_error": 0.012687972413381668,
+    "scaled_curvature_error": 0.039336491368727806
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 3,
+    "task": "exp_polynomial",
+    "value_error": 0.0032056657534683597,
+    "scaled_slope_error": 0.011636378904844933,
+    "scaled_curvature_error": 0.03447476872549533
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 3,
+    "task": "damped_sine",
+    "value_error": 0.0032982317599866777,
+    "scaled_slope_error": 0.01621938209836588,
+    "scaled_curvature_error": 0.046656305376651365
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 3,
+    "task": "sine_product",
+    "value_error": 0.0029826347057880153,
+    "scaled_slope_error": 0.010354915528051836,
+    "scaled_curvature_error": 0.024910735023057122
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 3,
+    "task": "rational_outside_grammar",
+    "value_error": 0.003416406648903485,
+    "scaled_slope_error": 0.014335596711521861,
+    "scaled_curvature_error": 0.04022654570519975
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 3,
+    "task": "oscillatory_outside_budget",
+    "value_error": 0.0029567969853082966,
+    "scaled_slope_error": 0.010594772058000279,
+    "scaled_curvature_error": 0.031193784341754138
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 4,
+    "task": "Nguyen-1",
+    "value_error": 0.002385026050415747,
+    "scaled_slope_error": 0.009738449819925325,
+    "scaled_curvature_error": 0.03476715543408726
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 4,
+    "task": "Nguyen-5",
+    "value_error": 0.003058347313468552,
+    "scaled_slope_error": 0.014684195944112311,
+    "scaled_curvature_error": 0.04615977005745352
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 4,
+    "task": "Nguyen-6",
+    "value_error": 0.00242269156921066,
+    "scaled_slope_error": 0.009908665442751282,
+    "scaled_curvature_error": 0.02441318253713595
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 4,
+    "task": "exp_polynomial",
+    "value_error": 0.002395769800857007,
+    "scaled_slope_error": 0.011227120924845006,
+    "scaled_curvature_error": 0.038514658601042695
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 4,
+    "task": "damped_sine",
+    "value_error": 0.002957216163333695,
+    "scaled_slope_error": 0.012765038967409123,
+    "scaled_curvature_error": 0.037732470967281495
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 4,
+    "task": "sine_product",
+    "value_error": 0.0021149483004875014,
+    "scaled_slope_error": 0.006285211630978892,
+    "scaled_curvature_error": 0.019003939712870746
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 4,
+    "task": "rational_outside_grammar",
+    "value_error": 0.0026992532422533888,
+    "scaled_slope_error": 0.013240395607324543,
+    "scaled_curvature_error": 0.05476171085077905
+  },
+  {
+    "noise": 0.01,
+    "degree": 24,
+    "seed": 4,
+    "task": "oscillatory_outside_budget",
+    "value_error": 0.003500298852251823,
+    "scaled_slope_error": 0.0166712436749383,
+    "scaled_curvature_error": 0.060632911377211
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 0,
+    "task": "Nguyen-1",
+    "value_error": 0.0020015579110181448,
+    "scaled_slope_error": 0.0041418211680596135,
+    "scaled_curvature_error": 0.005947051125636647
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 0,
+    "task": "Nguyen-5",
+    "value_error": 0.0016283476248846887,
+    "scaled_slope_error": 0.00397326952180202,
+    "scaled_curvature_error": 0.007695481122186417
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 0,
+    "task": "Nguyen-6",
+    "value_error": 0.0013788327803748478,
+    "scaled_slope_error": 0.0027377146409200315,
+    "scaled_curvature_error": 0.004542550301177762
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 0,
+    "task": "exp_polynomial",
+    "value_error": 0.002392301071088056,
+    "scaled_slope_error": 0.004266385674155414,
+    "scaled_curvature_error": 0.0055916936583501305
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 0,
+    "task": "damped_sine",
+    "value_error": 0.0024596785688857244,
+    "scaled_slope_error": 0.005552067422845649,
+    "scaled_curvature_error": 0.009111777300934472
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 0,
+    "task": "sine_product",
+    "value_error": 0.002215461482423863,
+    "scaled_slope_error": 0.003881893828523281,
+    "scaled_curvature_error": 0.006311562816273514
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 0,
+    "task": "rational_outside_grammar",
+    "value_error": 0.001631313074894062,
+    "scaled_slope_error": 0.0037363159984312518,
+    "scaled_curvature_error": 0.008100640164797676
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 0,
+    "task": "oscillatory_outside_budget",
+    "value_error": 0.0017929840577203475,
+    "scaled_slope_error": 0.005430102594793338,
+    "scaled_curvature_error": 0.010145675961282926
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 1,
+    "task": "Nguyen-1",
+    "value_error": 0.0010479279237358614,
+    "scaled_slope_error": 0.001711127595708023,
+    "scaled_curvature_error": 0.0023492263703106075
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 1,
+    "task": "Nguyen-5",
+    "value_error": 0.0015182513448561876,
+    "scaled_slope_error": 0.002404891833209768,
+    "scaled_curvature_error": 0.0028680783858553013
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 1,
+    "task": "Nguyen-6",
+    "value_error": 0.001676733064669976,
+    "scaled_slope_error": 0.002929245225913386,
+    "scaled_curvature_error": 0.0028496136632385374
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 1,
+    "task": "exp_polynomial",
+    "value_error": 0.001596715085484917,
+    "scaled_slope_error": 0.003465890222888668,
+    "scaled_curvature_error": 0.004624264292411328
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 1,
+    "task": "damped_sine",
+    "value_error": 0.0014336783734492729,
+    "scaled_slope_error": 0.0030940192361867407,
+    "scaled_curvature_error": 0.0034961639170915998
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 1,
+    "task": "sine_product",
+    "value_error": 0.0027054942853258187,
+    "scaled_slope_error": 0.005642346238958788,
+    "scaled_curvature_error": 0.009455240041374501
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 1,
+    "task": "rational_outside_grammar",
+    "value_error": 0.001879775918489536,
+    "scaled_slope_error": 0.004156845768355472,
+    "scaled_curvature_error": 0.006476825473103958
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 1,
+    "task": "oscillatory_outside_budget",
+    "value_error": 0.0021790421804777672,
+    "scaled_slope_error": 0.004931621588489911,
+    "scaled_curvature_error": 0.008581573062664499
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 2,
+    "task": "Nguyen-1",
+    "value_error": 0.0020731554390313604,
+    "scaled_slope_error": 0.003971786725159738,
+    "scaled_curvature_error": 0.005245241987353112
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 2,
+    "task": "Nguyen-5",
+    "value_error": 0.002058824227198922,
+    "scaled_slope_error": 0.0047898961097465696,
+    "scaled_curvature_error": 0.008108169056590757
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 2,
+    "task": "Nguyen-6",
+    "value_error": 0.001955312285518568,
+    "scaled_slope_error": 0.0034551238154162897,
+    "scaled_curvature_error": 0.005214648776298632
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 2,
+    "task": "exp_polynomial",
+    "value_error": 0.001618035203764519,
+    "scaled_slope_error": 0.0027224631923255076,
+    "scaled_curvature_error": 0.002983033787778023
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 2,
+    "task": "damped_sine",
+    "value_error": 0.0010652174279486486,
+    "scaled_slope_error": 0.0025875321539457216,
+    "scaled_curvature_error": 0.004127229373816153
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 2,
+    "task": "sine_product",
+    "value_error": 0.001804612648393831,
+    "scaled_slope_error": 0.0045843794411218166,
+    "scaled_curvature_error": 0.0062003162012350685
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 2,
+    "task": "rational_outside_grammar",
+    "value_error": 0.002679459307660041,
+    "scaled_slope_error": 0.006618314278733588,
+    "scaled_curvature_error": 0.010420585948229866
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 2,
+    "task": "oscillatory_outside_budget",
+    "value_error": 0.001711320531652269,
+    "scaled_slope_error": 0.004805726802417962,
+    "scaled_curvature_error": 0.011138403293795143
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 3,
+    "task": "Nguyen-1",
+    "value_error": 0.002525886403784218,
+    "scaled_slope_error": 0.004429680450063619,
+    "scaled_curvature_error": 0.005550901016978311
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 3,
+    "task": "Nguyen-5",
+    "value_error": 0.0021977532773016393,
+    "scaled_slope_error": 0.003964754371335643,
+    "scaled_curvature_error": 0.004498613443563127
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 3,
+    "task": "Nguyen-6",
+    "value_error": 0.001230871166803267,
+    "scaled_slope_error": 0.002432296621198694,
+    "scaled_curvature_error": 0.003572173081114092
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 3,
+    "task": "exp_polynomial",
+    "value_error": 0.0022204052527552637,
+    "scaled_slope_error": 0.004430056392189931,
+    "scaled_curvature_error": 0.0053361832298222285
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 3,
+    "task": "damped_sine",
+    "value_error": 0.002222721407903838,
+    "scaled_slope_error": 0.006749805807404923,
+    "scaled_curvature_error": 0.011417516553088052
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 3,
+    "task": "sine_product",
+    "value_error": 0.0022409626566156347,
+    "scaled_slope_error": 0.004852117470532741,
+    "scaled_curvature_error": 0.007500751439427518
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 3,
+    "task": "rational_outside_grammar",
+    "value_error": 0.0019956476239679434,
+    "scaled_slope_error": 0.005764789928354903,
+    "scaled_curvature_error": 0.01193971886810174
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 3,
+    "task": "oscillatory_outside_budget",
+    "value_error": 0.0018560479829749133,
+    "scaled_slope_error": 0.0043254705378978865,
+    "scaled_curvature_error": 0.008357512236834083
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 4,
+    "task": "Nguyen-1",
+    "value_error": 0.0017022103391368035,
+    "scaled_slope_error": 0.003359914077824764,
+    "scaled_curvature_error": 0.0035920547142174906
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 4,
+    "task": "Nguyen-5",
+    "value_error": 0.0017524590518614607,
+    "scaled_slope_error": 0.003245646139518141,
+    "scaled_curvature_error": 0.004902073710940925
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 4,
+    "task": "Nguyen-6",
+    "value_error": 0.0014441508526026813,
+    "scaled_slope_error": 0.002514422758958012,
+    "scaled_curvature_error": 0.0049584113057338786
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 4,
+    "task": "exp_polynomial",
+    "value_error": 0.0017005209327106677,
+    "scaled_slope_error": 0.002778407090078196,
+    "scaled_curvature_error": 0.0030809973821225604
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 4,
+    "task": "damped_sine",
+    "value_error": 0.0024012584306329883,
+    "scaled_slope_error": 0.005480135440503453,
+    "scaled_curvature_error": 0.006328829871114118
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 4,
+    "task": "sine_product",
+    "value_error": 0.0021765834105856355,
+    "scaled_slope_error": 0.0033294694704170806,
+    "scaled_curvature_error": 0.004576743727196013
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 4,
+    "task": "rational_outside_grammar",
+    "value_error": 0.0013703513066624909,
+    "scaled_slope_error": 0.003443624291642971,
+    "scaled_curvature_error": 0.007840170511034566
+  },
+  {
+    "noise": 0.01,
+    "degree": 12,
+    "seed": 4,
+    "task": "oscillatory_outside_budget",
+    "value_error": 0.0020625638275694443,
+    "scaled_slope_error": 0.005141755870566733,
+    "scaled_curvature_error": 0.009227288388527669
+  }
+]

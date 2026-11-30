@@ -1,7 +1,9 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb,booktabs,microtype,graphicx}
+\usepackage{amsmath,amssymb,booktabs,microtype,graphicx,amsthm}
 \usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
 \newcommand{\norm}[1]{\left\lVert#1\right\rVert}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
@@ -12,17 +14,16 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Models built from many weighted features can be expensive to evaluate. We study how to replace them with shorter expressions by matching predictions at pairs of nearby inputs. Each pair constrains both the local average and the change in predictions. We derive this relationship, its Taylor approximations, and conditions connecting query agreement to approximation error. Experiments cover three scalar benchmarks and three magnetic sensors. At a fixed 64-term budget, paired queries reproduced the original magnetic maps more closely than center-only queries on all sensors. A separate compression study achieved batch speedups of 2.4--3.0 times. Better agreement with the original model did not consistently improve accuracy against measurements.
+Models built from many weighted features can be expensive to evaluate. We compress them by searching for shorter expressions and choosing which teacher predictions or derivatives to preserve. Theory connects nearby query pairs to local means, directional changes and curvature, and gives a conditional threshold for recovering the true expression family despite teacher error. Across 600 scalar fits, elementary-expression search recovered several generating forms and produced useful speedups. Taylor constraints generally increased prediction error for noisy teachers, with a smaller disadvantage after smoothing. Experiments on three magnetic sensors show that nearby queries improve fidelity at a fixed term budget, while better teacher fidelity can worsen sensor accuracy. The results support validating expression cost, teacher agreement and task accuracy separately.
 \end{abstract}
 
 
 \section{The operational question}
-Consider a trained predictor whose evaluation constructs many nonlinear features and then sums them. A short expression may be cheaper to deploy even if the original predictor was straightforward to train. Our aim is to obtain such an expression while controlling the changes in its predictions over a specified operating domain.
+Consider a trained predictor whose evaluation constructs many nonlinear features and then sums them. A short expression may be cheaper to deploy even if the original predictor was straightforward to train. Our aim is to obtain such an expression while controlling the changes in its predictions over a specified operating domain. A recent robotics example is Acero and Li's distillation of neural locomotion policies into boosting models and symbolic expressions~\cite{acero2024}. Their use of policy-generated observations also illustrates why the inputs used for distillation are an operational choice.
 
 The procedure has three connected choices. A dictionary defines the possible replacement expressions. A query design determines where, and in which directions, those expressions must agree with the trained predictor. Validation determines whether the resulting reduction is acceptable for the application. Taylor information provides a way to connect query design to local behavior.
 
-\textbf{Contributions.} We formulate symmetric queries as a generic compression objective, give a sparse multi-output fitting algorithm, and derive its exact mean-and-change decomposition and directional Taylor approximations. We also state conditions connecting query fidelity to coefficient error and to error between queries. The experiments evaluate these choices in increasing operational detail, from known scalar formulas to runtime and held-out measurements. The contribution is a specified combination and evaluation of established ingredients.
-
+\textbf{Contributions.} We give an operational framework combining expression generation, teacher queries, sparse fitting and deployment validation. An exact paired-query identity explains the associated Taylor losses. A deterministic recovery threshold compares teacher error with candidate-family separation, including the extra separation induced by shared coefficients. Coefficient and coverage bounds state what fitting agreement can establish. A 600-fit comparison tests whether derivative information improves elementary-expression search at a shared search budget. It reveals a dependence on teacher smoothness. Measured magnetic maps then test the runtime and accuracy consequences in an application. The contribution is the combined formulation and experimental comparison of established ingredients.
 
 \begin{figure}[tbp]
 \centering\includegraphics[width=\linewidth]{query_story.pdf}
@@ -41,9 +42,9 @@ The features $\phi_j$ may be kernels, polynomial terms or other evaluable scalar
  g_W(x)=b+\psi(x)^\top W,\qquad W\in\mathbb R^{P\times m},
  \qquad \norm{W}_{0,\mathrm{row}}\le K.
 \]
-We use the same symbol for an output vector and its row representation as needed. The row support specifies which terms must be computed. The fixed intercept follows the experiments; a fitted intercept can instead be included as a constant column. Searching subsets of a dictionary is restricted symbolic regression. Discovering arbitrary compositions would require a larger expression search.
+We use the same symbol for an output vector and its row representation as needed. The row support specifies which terms must be computed. The magnetic experiments keep the teacher intercept fixed. The scalar experiments fit an intercept by including a constant column. A dictionary may contain given basis functions or expressions generated recursively from elementary operators. Selecting subsets of the resulting dictionary searches over those available compositions. Recent alternatives learn expression proposals. SymFormer jointly predicts symbols and constants, then refines constants numerically~\cite{symformer2024}. LaSR evolves a library of textual concepts to guide symbolic search~\cite{lasr2024}. Our generated pool makes the candidate set explicit and common across query designs.
 
-If term $j$ costs $c_j$, a deployment budget may impose $\sum_{j\in S}c_j\le B$. Here the implementation uses $|S|\le K$ because its Gaussian terms have comparable costs. Measured latency remains necessary because vectorization, shared intermediates and call overhead affect the cost of a complete expression.
+If term $j$ costs $c_j$, a deployment budget may impose $\sum_{j\in S}c_j\le B$. The magnetic implementation uses $|S|\le K$ because its Gaussian terms have comparable costs. The scalar implementation also penalizes the number of expression-tree nodes. Measured latency remains necessary because vectorization, shared intermediates and call overhead affect the cost of a complete expression. Fong and Motani evaluate accuracy--length tradeoffs using exhaustively obtained Pareto-optimal fronts~\cite{pareto2025}. We additionally measure runtime because node count and deployed evaluation cost need not rank expressions identically.
 
 \subsection{A query design for compression}
 Choose anchor positions $x_i$, unit directions $u_i$ and steps $h_i>0$ such that $x_i\pm h_i u_i\in\Omega$. Directions can represent expected changes in inputs, recorded trajectories or specified perturbations. For positive weights $\omega_i$ summing to one, define
@@ -62,6 +63,15 @@ This is an ordinary sparse least-squares problem. Stack
 \]
 Then $\mathcal L_{\mathrm{pair}}=\norm{AW-Y}_F^2$. The teacher is queried offline. Deployment evaluates only $g_W$.
 
+
+\subsection{A common fitting formalism}
+For query operators $T_\alpha$, form $A_{\alpha j}=T_\alpha\psi_j$ and $Y_\alpha=T_\alpha(f-b)$, including any row scaling in $T_\alpha$. Operators may evaluate values, nearby offsets, or scaled derivatives. The same sparse least-squares machinery then fits each design. For scalar Taylor matching at an anchor, the rows through second order are
+\[
+ T_0q=q(x),\qquad T_1q=hq'(x),\qquad
+ T_2q=\frac{h^2}{2}q''(x).
+\]
+Matching all three separately differs from the corrected paired loss, which combines $T_0$ and $T_2$ in one row. We test both constructions in the corresponding experiments.
+
 \subsection{Algorithm}
 Given a trained teacher, admissible query design, dictionary and maximum term count, construct $A,Y$. Initialize support $S=\varnothing$ and residual $R=Y$. At each iteration choose an unused nonzero column by
 \[
@@ -70,7 +80,7 @@ Given a trained teacher, admissible query design, dictionary and maximum term co
  S\leftarrow S\cup\{j^*\},\qquad
  W_S\leftarrow\arg\min_U\norm{A_SU-Y}_F^2,\quad R\leftarrow Y-A_SW_S .
 \]
-Zero columns are excluded and ties can be resolved by dictionary order. Solve the refits with QR or singular-value decomposition. This is shared-support orthogonal matching pursuit. The score gives the best one-column reduction with the previously fitted coefficients held fixed. Refitting all active coefficients can reduce the loss further. It gives no guarantee of a globally optimal support.
+Zero columns are excluded and ties can be resolved by dictionary order. Solve the refits with QR or singular-value decomposition. This is shared-support orthogonal matching pursuit. The scalar search additionally divides the score by $1+0.15c_j$, where $c_j$ counts nodes, and examines small supports exhaustively as described below. The unweighted score gives the best one-column reduction with the previously fitted coefficients held fixed. Refitting all active coefficients can reduce the loss further. It gives no guarantee of a globally optimal support.
 
 Retain a path of candidate sizes. On separate validation inputs measure teacher fidelity and, when labels exist, task accuracy. Choose a size meeting declared tolerances, then benchmark its complete inference path and evaluate on untouched observations. The deployed artifact consists of the selected terms, coefficients, intercept and input transformations. Query directions and derivatives are needed only offline.
 
@@ -120,6 +130,68 @@ If $A$ has full column rank, then
 \]
 For a sparse comparison it suffices that the submatrix on the union of the two supports has a positive smallest singular value. Ill-conditioned or indistinguishable columns allow different expressions to make nearly identical predictions. In a power basis, $C$ can be a finite Taylor coefficient matrix and $E$ its remainder. For an arbitrary dictionary, the same result concerns coefficients in that dictionary.
 
+
+\subsection{Why teacher derivative reliability matters}
+Suppose a target function is $t$ and the fitted teacher has error $e=f-t$. For a fixed selected support with full-column-rank query matrix $A_S$, let $Y_t$ denote target queries and $E_T$ the stacked teacher errors under the chosen operators. Least-squares coefficients satisfy
+\[
+ \widehat W_f=A_S^\dagger(Y_t+E_T),\qquad
+ \widehat W_f-\widehat W_t=A_S^\dagger E_T,\qquad
+ \norm{\widehat W_f-\widehat W_t}_F
+ \le\frac{\norm{E_T}_F}{\sigma_{\min}(A_S)}.
+\]
+The equalities compare fits on the same support. Adaptive support selection introduces further sensitivity. Value-and-derivative fitting stacks $e$, $he'$ and $h^2e''/2$. A small value error alone does not bound the derivative components. For example, $e(x)=\epsilon\sin(kx)$ has value amplitude $\epsilon$ and derivative amplitude $\epsilon k$. Extra derivative rows may improve discrimination between candidate expressions while transferring a larger teacher error. Smoothing can reduce the latter, and the experiments measure both effects.
+
+
+\subsection{A recovery threshold for derivative guidance}
+The preceding error-transfer bound concerns coefficients on a fixed support. Formula selection also requires separation from other supports. We state the scalar-output case; vector outputs follow by stacking channels and using Frobenius norms.
+
+Let $T_0$ collect normalized value queries and $T_1$ collect normalized directional derivatives, including any step scaling. Suppose
+\[
+ y_b=T_bf=t_b+e_b,\qquad t_b=T_bt,\qquad
+ \norm{e_b}\le\eta_b,\quad b=0,1.
+\]
+Choose an additional derivative weight $\lambda\ge0$. For a finite candidate collection, let $A_{bS}$ be the design for family $S$. Assume one family $S_*$ represents $t_0$ and $t_1$ with the same coefficient vector. The joint clean distance and uncertainty are
+\begin{align*}
+ D_\lambda(S)^2&=\min_\beta\{
+ \norm{A_{0S}\beta-t_0}^2+
+ \lambda\norm{A_{1S}\beta-t_1}^2\},\\
+ \eta_\lambda^2&=\eta_0^2+\lambda\eta_1^2.
+\end{align*}
+Equivalent families cannot be distinguished. Incorrect families must be separated from the target's joint query vector.
+
+\begin{theorem}[Derivative-reliability certificate]\label{thm:recovery}
+A global minimizer of the joint teacher loss selects a true family if $D_\lambda(S)>2\eta_\lambda$ for every incorrect family $S$. A sufficient blockwise condition is
+\begin{equation}
+ \boxed{(d_0(S)^2-4\eta_0^2)+
+       \lambda(d_1(S)^2-4\eta_1^2)>0
+       \quad\text{for every incorrect }S,} \label{eq:threshold}
+\end{equation}
+where $d_b(S)=\min_\beta\norm{A_{bS}\beta-t_b}$ fits each block separately.
+\end{theorem}
+The proof in Appendix~\ref{app:threshold} compares the true-family residual, at most $\eta_\lambda$, with each wrong-family residual, at least $D_\lambda-\eta_\lambda$. The result assumes exhaustive or otherwise globally optimal support selection. It does not guarantee successful greedy search or identify indistinguishable supports.
+
+Equation~\eqref{eq:threshold} makes the role of reliability explicit. If $d_1(S)>2\eta_1$, derivatives improve this sufficient margin against that family and can overcome a negative value margin. If the derivative contribution is negative, it instead imposes an upper limit on admissible $\lambda$. Across all rivals, the valid interval is the intersection of these linear inequalities and may be empty. Failure of the certificate leaves actual recovery unresolved.
+
+\subsection{Why joint coefficients can separate formulas}
+The blockwise condition discards a further source of separation. Let $\beta_b$ be separate least-squares fits, and write $G_b=A_b^\top A_b$ for one family.
+\begin{proposition}[Coefficient compatibility]\label{prop:compatibility}
+If $G_0$ is positive definite, allowing $G_1$ to be singular, then
+\begin{align}
+ D_\lambda^2&=d_0^2+\lambda d_1^2+
+  (\beta_0-\beta_1)^\top Q_\lambda(\beta_0-\beta_1),\\
+ Q_\lambda&=G_0-G_0(G_0+\lambda G_1)^{-1}G_0\succeq0.
+\end{align}
+\end{proposition}
+The proof completes the quadratic in the common coefficients. A wrong expression can fit values and slopes separately yet require different coefficients. The nonnegative compatibility term measures the resulting joint mismatch. Using the full $D_\lambda$ can therefore certify cases missed by Eq.~\eqref{eq:threshold}.
+
+These are conditional certificates. Their error bounds and target-dependent separations are available in controlled experiments. On unknown targets, they require independent calibration or prior bounds. They supply no automatic deployment weight from teacher predictions alone. The arguments specialize standard least-squares and perturbation reasoning; priority for the resulting criterion is unestablished. Figure~\ref{fig:threshold} illustrates the sharp fixed-formula counterpart proved in the appendix.
+
+\begin{figure}[tbp]
+\centering\includegraphics[width=\linewidth]{thresholds.pdf}
+\caption{Derivative weight can restore or reverse formula selection. In two constructed one-anchor examples the true formula is $t=0$ and its fixed rival is $q(x)=1+2x$. Positive rival-minus-target loss favors the target. Teacher errors $(e_0,e_1)=(0.75,0.1)$ give margin $-0.5+3.6\lambda$, crossing at $5/36$. Errors $(0.1,1.5)$ give margin $0.8-2\lambda$, crossing at $0.4$. These are exact analytic examples; the coefficients are fixed here. Theorem~\ref{thm:recovery} handles refitted coefficients.}
+\label{fig:threshold}
+\end{figure}
+
 \subsection{A coverage bound between queries}
 Let the query endpoints form a $\delta$-cover of a deployment domain $D$, and assume $r$ is $L$-Lipschitz on $D$ in Euclidean norms. If $\max_q\norm{r(q)}\le\epsilon$, then for every $x\in D$ choose a query $q$ within $\delta$ to obtain
 \[
@@ -130,20 +202,53 @@ If a target function $t$ additionally satisfies $\sup_D\norm{f-t}\le\eta$, then 
 \section{Context in prior work}
 Reduced kernel expansions have long been used for faster inference~\cite{burges}. Symbolic metamodels approximate trained predictors~\cite{symbolic}, and TaylorGP uses local polynomial information in symbolic search~\cite{taylorgp}. Tangent Prop and Sobolev training use derivative information~\cite{tangent,sobolev}; Jacobian matching has an established connection to perturbed inputs~\cite{jacobian}. Our question concerns the choice among these constraints for sparse feature-sum compression, including the finite-step correction and its empirical behavior.
 
-\section{Experiments}
-\textbf{A controlled pilot.} A degree-24 Chebyshev polynomial learns each of three scalar functions from 256 uniform inputs on $[-1,1]$ with independent Gaussian noise of standard deviation 0.01. We search every subset of one to three terms from
-\[
- 1,x,x^2,x^3,x^4,\sin x,\cos x,e^x,\sin(x^2)\cos x,\sin(x+x^2).
-\]
-For each subset we regress on teacher values, optionally appending teacher slopes at $-0.6,0,0.6$. An independent set of 128 inputs selects the fit by teacher mean squared error plus $10^{-6}|S|$. The table evaluates the selected expression against the noiseless target at 1,024 fresh inputs in a single seeded realization.
-\begin{center}
-\begin{tabular}{lrrrr}\toprule
-&\multicolumn{2}{c}{Selected terms}&\multicolumn{2}{c}{Test RMSE}\\
-Target & Values & + slopes & Values & + slopes\\\midrule
-\tableinput pilot.tex \bottomrule\end{tabular}
-\end{center}
-The targets in order are $x+x^2+x^3$, $\sin(x^2)\cos x-1$, and $\sin x+\sin(x+x^2)$. On Nguyen-6 the derivative constraints removed a cosine term with fitted coefficient $-0.00146$. This recovered the generating support at a small cost in target error. The dictionary supplied the composite terms in advance. The experiment tests selection among those expressions.
+Recent expression-search methods also make the role of prior structure explicit. Sym-Q uses offline reinforcement learning to construct expressions and permits experts to supply partial expression trees~\cite{symq2025}. Its separation of expression-skeleton recovery from numerical fit is relevant here: a low teacher error can be achieved by several structures. Our experiments evaluate a simpler generated grammar and do not establish a performance comparison with these learned search systems.
 
+
+Recent preprints further narrow the context. Fisher et al.\ analyze generalization in high-dimensional random-feature Sobolev training and find that gradient data need not help~\cite{fisher2025}. Wang et al.\ use value-and-derivative signatures to measure term independence and guide symbolic search~\cite{wang2026}. Behmer et al.\ distill a Gaussian-process emulator into equations and test derivative-faithfulness and a Sobolev loss~\cite{behmer2026}. Our finite-candidate certificate and teacher-error experiments address a narrower selection question.
+
+\section{Experiments}
+
+\subsection{Elementary-expression search}
+An initial three-function pilot used a dictionary containing the true composite terms. The following study replaces it with a generated grammar. Candidate trees use $x$, negation, square, sine, cosine, exponential, addition and multiplication. At most one transcendental operator occurs on a root-to-leaf path. We enumerate generated trees through six nodes and sample at most 1,000 seven-node trees with a fixed target-independent seed. The resulting pool has 2,030 expressions and retains algebraic duplicates. No target formula is supplied to the search.
+
+The six in-grammar targets are $x+x^2+x^3$, $\sin(x^2)\cos x-1$, $\sin x+\sin(x+x^2)$, $e^x+x^2$, $e^{-x}\sin x$, and $x\sin x$. Two additional cases, $(1+4x^2)^{-1}$ and $\sin(7x)+0.2x$, probe the grammar and size limits.
+
+For each of five seeds we sample 256 uniform training inputs on $[-1,1]$ and fit a Chebyshev teacher. Three settings use degree 24 without noise, degree 24 with Gaussian noise standard deviation 0.01, and degree 12 with the same noise level. Twelve anchors span $[-0.9,0.9]$. The methods fit 12 center values, 24 symmetric offsets at step 0.05, 36 center-plus-offset values, 12 values plus 12 slopes, or 12 values plus 12 slopes and 12 curvatures. Derivative rows use scale $h=0.2$. Thus offset spacing and derivative weighting differ. The comparisons match row counts rather than claiming equivalent perturbations or equal computation cost.
+
+All methods share the candidate pool and search procedure. A complexity-weighted greedy path adds up to five terms. An exhaustive scan of two-term supports retains the best 40 under training error plus a node penalty and extends each by one greedy term. A common set of 192 independently sampled teacher-value queries selects the final expression using mean squared fidelity error plus $10^{-6}$ times node count, including the intercept. Search has no access to the noiseless target. Evaluation uses 1,001 held-out in-domain inputs and a separate extrapolation grid out to $|x|=1.25$. The design yields 600 fits. This task-specific evaluation follows the rationale of SRBench++, which evaluates noise sensitivity, extrapolation, feature selection and expert interpretation as distinct properties~\cite{srbench2025}. The present suite isolates teacher-query choices within one search implementation.
+
+\textbf{Compact expressions are recoverable.} With noiseless teachers, value-based search recovered numerically equivalent expressions for the polynomial, Nguyen-6, exponential-polynomial and damped-sine targets in all five seeds, with in-domain RMSE below $4\times10^{-15}$. On two other in-grammar targets, the complexity penalty favored simpler approximations. Under noisy degree-24 teachers, 24-value compression selected a median of two nonlinear terms, improved target RMSE over the teacher in 35 of 40 cases and achieved a median $4.34\times$ evaluation speedup on batches of 1,001 inputs. Timing includes recursive value evaluation of the complete selected expression. A representative 36-value Nguyen-6 fit was
+\[
+ g(x)=0.00079+1.00191\sin x+0.99886\sin(x+x^2).
+\]
+Its target RMSE was 0.00077 versus 0.00308 for its teacher, with $4.43\times$ speedup. Numerical coefficient recovery is conditional on the grammar and observed domain.
+
+\textbf{Taylor constraints depend on teacher quality.} The table reports median per-case target-RMSE ratios relative to the row-count-matched value baseline. A win means strictly smaller RMSE in that task and seed. Near numerical precision, differences in the noiseless cases are too small to support a useful ranking, so the table reports noisy settings.
+\begin{center}\small
+\begin{tabular}{llrr}\toprule
+Teacher & Constraints & Error ratio & Wins / 40\\\midrule
+\tableinput symbolic_comparison.tex \bottomrule
+\end{tabular}
+\end{center}
+Smoothing reduced the derivative disadvantage but did not create a consistent advantage. The oscillatory task was an exception: with degree-24 noisy teachers, curvature reduced median RMSE from 0.05577 for 36 values to 0.01860.
+
+The teacher-error terms in Theorem~\ref{thm:recovery} give a mechanism for the observed ranking. The main search experiment does not evaluate the certificate across its full grammar. Separate exhaustive checks in Appendix~\ref{app:checks} verify its implementation using known targets.
+
+\textbf{Derivative diagnostics.} Post-search errors against the known targets were evaluated on 201 inputs in $[-0.9,0.9]$. Target derivatives were approximated by central differences with step $10^{-4}$. Median errors, scaled exactly as the fitting rows, were
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Noisy teacher & Values & Scaled slopes & Scaled curvatures\\\midrule
+\tableinput teacher_errors.tex \bottomrule
+\end{tabular}
+\end{center}
+These diagnostics support the error-transfer explanation above. They use target information only after search. Figure~\ref{fig:symbolic} connects successful compression to the observed limitation of derivative guidance.
+
+\begin{figure}[tbp]
+\centering\includegraphics[width=\linewidth]{symbolic_story.pdf}
+\caption{Elementary-expression compression across five seeds. Left, on four representative targets, 24-value fits to noisy degree-24 teachers reduce median target RMSE. Middle, median paired error ratios show the Taylor disadvantage shrinking for smoother teachers. Baselines use the same number of fitting rows. Right, scaled teacher derivative errors exceed value errors, particularly at degree 24. All panels concern the scalar study.}
+\label{fig:symbolic}
+\end{figure}
 
 \subsection{Measured magnetic maps}
 We fit separate maps for each of three Aalto instruments~\cite{aalto}. Inputs are the supplied planar positions and targets are the calibrated, orientation-corrected magnetic channels. Each teacher is a Gaussian kernel ridge model fitted to 192 evenly spaced readings per recording from trials 1 and 2. Its 384 centers have width 0.7\,m and ridge parameter 0.1. The student dictionary crosses every third training center with widths 0.35, 0.7 and 1.4\,m, giving 384 candidates. The intercept is fixed at the teacher mean. Route tangents use within-run coordinate differences, inheriting the nearest moving direction at a stationary sample.
@@ -176,6 +281,24 @@ Pairs improved fidelity over center-only fitting in every instrument and run gro
 \label{fig:results}
 \end{figure}
 Figure~\ref{fig:results} brings the outcomes together. Query choice changes the retained behavior, while the reduction in evaluated terms supplies the runtime benefit.
+
+\subsection{An explicit compressed field map}
+The 64-term paired-query Invensense fit illustrates what the deployed expression contains. Let $x,y$ be the supplied planar coordinates in metres. Its first two terms, rounded here to five decimal places, give
+\begin{align*}
+ \widehat{\mathbf B}(x,y)
+ ={}&\begin{pmatrix}-20.71669\\-2.20839\\-41.89197\end{pmatrix}\\
+ &+\begin{pmatrix}-31.02654\\-2.83915\\55.19434\end{pmatrix}
+ \exp\!\left[-\frac{(x+0.43942)^2+(y-0.13351)^2}{0.245}\right]\\
+ &+\begin{pmatrix}6.80728\\-22.45997\\0.54535\end{pmatrix}
+ \exp\!\left[-\frac{(x+0.38303)^2+(y+2.19450)^2}{0.245}\right]
+ \\
+ &+\sum_{j=3}^{64}\mathbf w_j
+ \exp\!\left[-\frac{\|(x,y)-\mathbf c_j\|^2}{2\ell_j^2}\right].
+\end{align*}
+The outputs are the three magnetic channels in the instrument's native units. Both displayed terms have width $\ell=0.35$\,m, so $2\ell^2=0.245$\,m$^2$. Each Gaussian contributes a spatially varying vector, and the selected terms sum with the fitted background vector. The complete expression evaluates 64 Gaussian terms, compared with 384 in its teacher. Reconstructing it gives teacher-fidelity RMSEs of 3.86274 and 2.69244 on trials 4 and 5, respectively, reproducing the pooled value 3.329 in the table.
+
+The retained file \texttt{invensense\_pair64\_formula.json} in the supporting experiment records all centers, widths and vector coefficients at full saved precision. It is a fitted field representation within the Gaussian dictionary. Its centers and coefficients describe the predictor and carry no source-identification claim.
+
 \textbf{Why the two scores can disagree.} Writing $e=f-y$ gives
 \[
   \norm{g-y}^2=\norm{e}^2+\norm{g-f}^2+2\langle e,g-f\rangle .
@@ -184,13 +307,64 @@ A compact model can partially cancel teacher error. For a deployment replacement
 
 
 \section{Scope and interpretation}
-The three instruments share a measurement campaign, and the recordings have been examined in earlier repository studies. The comparisons are exploratory. A displaced pair supplies more spatial coverage than a center query. An equal-budget comparison with perpendicular and random directions on an independent survey would distinguish the contribution of route alignment from that of the additional coverage. The fixed step and widths also limit the inference: changing their ratio changes how much curvature the pair can resolve.
+The three instruments share a measurement campaign, and the recordings have been examined in earlier repository studies. The comparisons are exploratory. Scalar grammar restrictions, complexity weights and the broadened small-support search were chosen after diagnostic runs. The suite supplies no untouched confirmatory benchmark and no comparison against a state-of-the-art symbolic regressor. SRBench++ provides a broader reference for such evaluation~\cite{srbench2025}, while the Pareto-front analysis of Fong and Motani motivates reporting attainable accuracy--complexity tradeoffs~\cite{pareto2025}. It is one-dimensional. All compression methods use extra validation queries, and derivative computation costs are not equated with value-query costs. Extrapolation outputs are retained for diagnosis, while the recovery claims here concern the in-domain grid. A displaced pair supplies more spatial coverage than a center query. An equal-budget comparison with perpendicular and random directions on an independent survey would distinguish the contribution of route alignment from that of the additional coverage. The fixed step and widths also limit the inference: changing their ratio changes how much curvature the pair can resolve.
 
-The method applies whenever a teacher and candidate terms can be queried on an admissible input domain. For this campaign an ordinary fit to nearby teacher queries improved fidelity over fitting at the centers alone while keeping the deployed term count fixed. Computing two analytic coordinate derivatives remained valuable for one instrument. The experiments provide evidence for treating query placement as a compression parameter and for measuring both fidelity and sensor error. They do not identify a unique physical field equation.
+The method applies whenever a teacher and candidate terms can be queried on an admissible input domain. For this campaign an ordinary fit to nearby teacher queries improved fidelity over fitting at the centers alone while keeping the deployed term count fixed. Computing two analytic coordinate derivatives remained valuable for one instrument. The experiments provide evidence for treating query placement as a compression parameter and for measuring both fidelity and sensor error. The recovery threshold explains a conditional tradeoff between separation and teacher reliability, while the derivative diagnostics show why that tradeoff matters. The certificate checks use target-aware error bounds and weight sweeps, so they do not establish a practical adaptive weighting rule. They do not identify a unique physical field equation.
 
-\textbf{Reproduction.} The accompanying experiment retains the seeded scalar pilot, validation paths, individual trial errors and timing measurements. Tables are generated from those outputs. The measured study verifies the pinned public Aalto archive before fitting. The paper can be rebuilt from retained results without downloading the raw recordings.
+\textbf{Reproduction.} The accompanying experiments retain the initial scalar pilot, the 600-fit elementary search, teacher diagnostics, magnetic validation paths, individual trial errors and timing measurements. Tables are generated from those outputs. The measured study verifies the pinned public Aalto archive before fitting. The paper can be rebuilt from retained results without downloading the raw recordings.
 
-\begin{thebibliography}{9}\small
+
+\appendix
+\section{Recovery guarantees and certificate checks}\label{app:threshold}
+\subsection{Proof of Theorem~\ref{thm:recovery}}
+Stack each design as $A_{\lambda S}=(A_{0S}^\top,\sqrt\lambda A_{1S}^\top)^\top$, and stack target and teacher query vectors in the same way. The stacked perturbation has norm at most $\eta_\lambda$. The true family attains teacher residual at most $\eta_\lambda$ by using its true coefficients. The distance of the teacher vector to an incorrect subspace is at least $D_\lambda(S)-\eta_\lambda$ by the reverse triangle inequality. If $D_\lambda(S)>2\eta_\lambda$, that residual is strictly larger than the true-family residual. Finally,
+\[
+ D_\lambda(S)^2\ge d_0(S)^2+\lambda d_1(S)^2
+\]
+because minimizing a sum over common coefficients is at least the sum of separate minima. Equation~\eqref{eq:threshold} implies the joint-distance condition. This proves both claims.
+
+\subsection{Proof of Proposition~\ref{prop:compatibility}}
+Orthogonality of the separate least-squares residuals to their designs gives
+\begin{align*}
+ &\norm{A_0\beta-t_0}^2+\lambda\norm{A_1\beta-t_1}^2\\
+ &\qquad=d_0^2+\lambda d_1^2+
+ (\beta-\beta_0)^\top G_0(\beta-\beta_0)
+ +\lambda(\beta-\beta_1)^\top G_1(\beta-\beta_1).
+\end{align*}
+The minimizer of the last two terms solves
+\[
+ (G_0+\lambda G_1)\beta=G_0\beta_0+\lambda G_1\beta_1.
+\]
+Substitution gives $(\beta_0-\beta_1)^\top Q_\lambda(\beta_0-\beta_1)$. It is nonnegative as the minimum of nonnegative terms. Alternative choices of $\beta_1$ differ by an element of $\ker G_1$, which $Q_\lambda$ annihilates. For multiple outputs, sum this quadratic form over coefficient columns.
+
+\subsection{A sharp fixed-formula counterpart}
+For a finite set of fixed formulas containing $t$, define, for each rival $q$,
+\[
+ v_b=T_b(q-t),\qquad d_b=\norm{v_b},\qquad
+ m_b=d_b^2-2\eta_b d_b.
+\]
+The target is the unique minimizer for every perturbation in the independent Euclidean error balls if and only if $m_0+\lambda m_1>0$ for every rival. Indeed, direct expansion gives
+\[
+ L_\lambda(q)-L_\lambda(t)
+ =d_0^2+\lambda d_1^2
+ -2\langle e_0,v_0\rangle-2\lambda\langle e_1,v_1\rangle.
+\]
+Cauchy--Schwarz gives the stated lower bound, attained for an individual rival by errors aligned with $v_b$ when $v_b\ne0$. A nonpositive bound therefore permits a tie or reversal. The constants differ from the refitted-family certificate because this comparison uses fixed formula coefficients. The examples in Figure~\ref{fig:threshold} realize both transitions with smooth affine teachers.
+
+\subsection{Controlled and learned-teacher checks}\label{app:checks}
+For controlled checks, take target $\sin x$ on 12 anchors in $[-0.9,0.9]$. Candidate features are $\sin x$, $x$, $\sin(2x)$, $e^x$ and $x^2$, each with a fitted intercept and amplitude. Divide query rows by $\sqrt{12}$ and scale slopes by 0.2. Teachers have form $\sin x+a\sin(kx+\theta)$ with $k\in\{0.25,1,3,10,30\}$, $a\in\{0.002,0.005,0.01,0.02,0.05,0.1\}$, and 20 phases sampled with a fixed seed per setting. For each of the 600 teachers test $\lambda=0$ and 50 logarithmically spaced positive weights from $10^{-4}$ to $10^3$.
+
+A second check uses 40 learned Nguyen-6 teachers, combining 64 readings and degree 12 or 256 readings and degree 24, noise levels $0,0.001,0.01,0.05$, and five seeds. Enumerate all 28 two-term supports from $\sin x$, $\sin(x+x^2)$, $x$, $x^2$, $x^3$, $e^x$, $\cos x$, and $\sin(2x)$, each with a fitted intercept. Use the same anchors and weight grid.
+
+\begin{center}\small
+\begin{tabular}{lrrr}\toprule
+Check & Selections & Certified & Certified errors\\\midrule
+\tableinput threshold_summary.tex \bottomrule
+\end{tabular}
+\end{center}
+The first two rows apply two certificates to the same 30,600 selections. With coefficient compatibility, a total of 18,038 selections were certified across the two experiments, with no failures. The controlled cases also gave 12,193 correct selections outside the simpler blockwise certificate. Some positive weight restored a certificate for 109 teachers lacking a value-only certificate, corrected a value-only mistake for 21 teachers, and reversed an initially correct selection for 33 teachers. These counts describe existence on a target-aware sweep, not a data-driven tuning policy. The code checks the coefficient identity for every controlled family and weight. Both error bounds and separations use known targets; these experiments check implementation of the deterministic statements rather than infer a statistical guarantee for unknown targets.
+
+\begin{thebibliography}{99}\small
 \bibitem{aalto} A. Solin et al. \href{https://doi.org/10.1109/TRO.2018.2830326}{Modeling and Interpolation of the Ambient Magnetic Field by Gaussian Processes}. IEEE Transactions on Robotics, 2018.
 \bibitem{burges} C. Burges and B. Sch\"olkopf. \href{https://proceedings.neurips.cc/paper_files/paper/1996/file/b495ce63ede0f4efc9eec62cb947c162-Paper.pdf}{Improving the Accuracy and Speed of Support Vector Machines}. NIPS, 1996.
 \bibitem{symbolic} A. Alaa and M. van der Schaar. \href{https://papers.nips.cc/paper_files/paper/2019/hash/567b8f5f423af15818a068235807edc0-Abstract.html}{Demystifying Black-box Models with Symbolic Metamodels}. NeurIPS, 2019.
@@ -198,5 +372,16 @@ The method applies whenever a teacher and candidate terms can be queried on an a
 \bibitem{tangent} P. Simard et al. \href{https://proceedings.neurips.cc/paper/1991/file/65658fde58ab3c2b6e5132a39fae7cb9-Paper.pdf}{Tangent Prop}. NIPS, 1991.
 \bibitem{sobolev} W. Czarnecki et al. \href{https://arxiv.org/abs/1706.04859}{Sobolev Training for Neural Networks}. NeurIPS, 2017.
 \bibitem{jacobian} S. Srinivas and F. Fleuret. \href{https://proceedings.mlr.press/v80/srinivas18a.html}{Knowledge Transfer with Jacobian Matching}. ICML, 2018.
+
+\bibitem{acero2024} F. Acero and Z. Li. \href{https://discovery.ucl.ac.uk/id/eprint/10210063/}{Distilling Reinforcement Learning Policies for Interpretable Robot Locomotion: Gradient Boosting Machines and Symbolic Regression}. IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2024.
+\bibitem{symformer2024} M. Vastl, J. Kulh\'anek, J. Kubal\'ik, E. Derner and R. Babu\v{s}ka. \href{https://doi.org/10.1109/ACCESS.2024.3374649}{SymFormer: End-to-End Symbolic Regression Using Transformer-Based Architecture}. IEEE Access, vol.~12, pp.~37840--37849, 2024.
+\bibitem{lasr2024} A. Grayeli, A. Sehgal, O. Costilla-Reyes, M. Cranmer and S. Chaudhuri. \href{https://papers.nips.cc/paper_files/paper/2024/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf}{Symbolic Regression with a Learned Concept Library}. Advances in Neural Information Processing Systems, vol.~37, pp.~44678--44709, 2024.
+\bibitem{pareto2025} K. S. Fong and M. Motani. \href{https://proceedings.mlr.press/v267/fong25b.html}{Pareto-Optimal Fronts for Benchmarking Symbolic Regression Algorithms}. International Conference on Machine Learning, PMLR vol.~267, pp.~17392--17410, 2025.
+\bibitem{symq2025} Y. Tian, W. Zhou, M. Viscione, H. Dong, D. S. Kammer and O. Fink. \href{https://doi.org/10.1038/s41467-025-59288-y}{Interactive Symbolic Regression with Co-design Mechanism through Offline Reinforcement Learning}. Nature Communications, vol.~16, article~3930, 2025.
+\bibitem{srbench2025} F. O. de Fran\c{c}a et al. \href{https://doi.org/10.1109/TEVC.2024.3423681}{SRBench++: Principled Benchmarking of Symbolic Regression With Domain-Expert Interpretation}. IEEE Transactions on Evolutionary Computation, vol.~29, no.~4, pp.~1127--1137, 2025 (published online 2024).
+
+\bibitem{fisher2025} K. E. Fisher, M. T. C. Li, Y. Marzouk and T. Schorlepp. \href{https://arxiv.org/abs/2511.03050}{Precise Asymptotic Analysis of Sobolev Training for Random Feature Models}. Preprint, 2025.
+\bibitem{wang2026} B. Wang et al. \href{https://arxiv.org/abs/2609.32597}{Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression}. Preprint, 2026.
+\bibitem{behmer2026} A. Behmer, M.-F. Ho, C. Avestruz, Y. Yang and S. Bird. \href{https://arxiv.org/abs/2611.31450}{Symbolic Regression Diagnostics of 1D Lyman Alpha Forest Emulator}. Preprint, 2026.
 \end{thebibliography}
 \end{document}

@@ -68,6 +68,16 @@ def run(sensor):
         targets = rows(method, x, tangent, x, LENGTH) @ teacher.weights
         idx, weights = compress(matrix, targets)
         seconds = perf_counter() - start
+        if sensor == "invensense" and method == "nearby":
+            formula = dict(sensor=sensor, method="64-term paired-query compression",
+                coordinates="supplied planar position in metres",
+                output="three supplied magnetic channels in native units",
+                intercept=teacher.mean.tolist(),
+                terms=[dict(center=c.tolist(), width=float(width), coefficient=coef.tolist())
+                       for c, width, coef in zip(centers[idx], widths[idx], weights)])
+            destination = HERE/"field_compression"/"invensense_pair64_formula.json"
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_text(json.dumps(formula, indent=2)+"\n")
         trials = {}
         for i, (rec, ref) in enumerate(zip(recordings[3:], references), 4):
             pred = basis(rec.x, centers[idx], widths[idx]) @ weights + teacher.mean

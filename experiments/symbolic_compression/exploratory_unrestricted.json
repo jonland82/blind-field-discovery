@@ -1,0 +1,3980 @@
+[
+  {
+    "seed": 0,
+    "task": "Nguyen-1",
+    "method": "values12",
+    "terms": [
+      "(square(square(square(x)))+x)",
+      "sin(cos(square(exp(square(x)))))",
+      "(sin(cos((x+x)))*x)"
+    ],
+    "weights": [
+      0.18642402455810403,
+      1.6393493645847252,
+      -0.28633895112403573,
+      -0.7622195774552725
+    ],
+    "rmse": 0.09808698158355635,
+    "teacher_rmse": 0.013876097560851288,
+    "fidelity": 0.099022274173661,
+    "extrap_rmse": 4.259126389142369,
+    "seconds": 0.005030899999837857,
+    "speedup": 0.4260157805117443,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-1",
+    "method": "values36",
+    "terms": [
+      "(square(neg(square(sin(x))))+x)",
+      "(sin(cos((x+x)))*x)",
+      "sin(sin(square(exp(cos(x)))))",
+      "square(sin(square(square(square(x)))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.11315684425219737,
+      1.6363824090165928,
+      -0.7659592220920699,
+      -0.11940539247646882,
+      0.1665424632521445,
+      0.014148769934660885
+    ],
+    "rmse": 0.013523148416546421,
+    "teacher_rmse": 0.013876097560851288,
+    "fidelity": 0.016952296857419898,
+    "extrap_rmse": 0.2700390230323252,
+    "seconds": 0.002457399998093024,
+    "speedup": 0.23163270604947292,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-1",
+    "method": "taylor1",
+    "terms": [
+      "((exp(x)*x)+x)",
+      "(sin(cos((x+x)))*x)",
+      "cos(square((exp(neg(x))+x)))",
+      "sin(square(exp(cos(x))))"
+    ],
+    "weights": [
+      0.09071246821279799,
+      0.7148879528112451,
+      -0.5016776935325221,
+      -0.13151206271733204,
+      -0.018573171626791986
+    ],
+    "rmse": 0.006652314061715617,
+    "teacher_rmse": 0.013876097560851288,
+    "fidelity": 0.013483903288360992,
+    "extrap_rmse": 0.06755815187686884,
+    "seconds": 0.0023986999985936563,
+    "speedup": 0.3322843954971359,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-1",
+    "method": "taylor2",
+    "terms": [
+      "((exp(x)*x)+x)",
+      "(sin(cos((x+x)))*x)",
+      "sin(neg((exp(exp(x))*x)))",
+      "cos(exp(sin(square(square(cos(x))))))"
+    ],
+    "weights": [
+      0.0913855484817952,
+      0.7031752024552199,
+      -0.4280530222047489,
+      0.012359656527628722,
+      0.13445881951866762
+    ],
+    "rmse": 0.013295780003860225,
+    "teacher_rmse": 0.013876097560851288,
+    "fidelity": 0.01682884187472286,
+    "extrap_rmse": 0.16171934642094618,
+    "seconds": 0.0040916999969340395,
+    "speedup": 0.28409573527255033,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-5",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.7614711444368708,
+      0.2393141058483357,
+      -0.04492570467056526,
+      0.01711733299539374
+    ],
+    "rmse": 0.04165304866972231,
+    "teacher_rmse": 0.011564352675428036,
+    "fidelity": 0.04796616364229086,
+    "extrap_rmse": 0.28461641066971144,
+    "seconds": 0.0037255999995977618,
+    "speedup": 0.2842550067126914,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-5",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(square(cos(sin(x))))))",
+      "square(square(square(square(x))))"
+    ],
+    "weights": [
+      -0.8070316560446301,
+      -0.2524707398090779,
+      -0.060005170866744305,
+      0.02831812347654259,
+      0.06888068508097252
+    ],
+    "rmse": 0.005684461446396935,
+    "teacher_rmse": 0.011564352675428036,
+    "fidelity": 0.013894788622148374,
+    "extrap_rmse": 0.733687872086903,
+    "seconds": 0.0029030000005150214,
+    "speedup": 0.23726704984522612,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-5",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(sin(square(square(cos(x))))))"
+    ],
+    "weights": [
+      -0.712578564044902,
+      0.4161065027793176
+    ],
+    "rmse": 0.005884020302908675,
+    "teacher_rmse": 0.011564352675428036,
+    "fidelity": 0.011020714221129237,
+    "extrap_rmse": 0.10783790043421437,
+    "seconds": 0.00398480000148993,
+    "speedup": 0.7527342252241126,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-5",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(sin(square(square(cos(x))))))"
+    ],
+    "weights": [
+      -0.7150370256490568,
+      0.4012251309999021
+    ],
+    "rmse": 0.006466324862518945,
+    "teacher_rmse": 0.011564352675428036,
+    "fidelity": 0.011743214608150964,
+    "extrap_rmse": 0.09891041409216002,
+    "seconds": 0.008761900000536116,
+    "speedup": 0.7971242409338012,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-6",
+    "method": "values12",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)"
+    ],
+    "weights": [
+      0.13450494311456065,
+      1.7589429717135474,
+      0.05535701415550474
+    ],
+    "rmse": 0.02393271480489738,
+    "teacher_rmse": 0.0033716070637661985,
+    "fidelity": 0.024902074772663915,
+    "extrap_rmse": 0.253960332059515,
+    "seconds": 0.002705999999307096,
+    "speedup": 0.4184912036127676,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-6",
+    "method": "values36",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "square(square(cos(exp(square(x)))))",
+      "sin(exp(exp(square(x))))",
+      "(square(neg(square(square(x))))*x)"
+    ],
+    "weights": [
+      0.12370343950195195,
+      1.7693119318442805,
+      0.05611703500764236,
+      0.19595938989345915,
+      0.013809117975243876,
+      -0.0564420921308582
+    ],
+    "rmse": 0.01312730204228644,
+    "teacher_rmse": 0.0033716070637661985,
+    "fidelity": 0.011852014636182675,
+    "extrap_rmse": 0.10295154946514146,
+    "seconds": 0.0026034000002255198,
+    "speedup": 0.23427051211771147,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-6",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "cos(exp(square(exp(neg(sin(x))))))",
+      "sin(sin(square(neg((x+x)))))",
+      "cos(exp(exp(sin(x))))"
+    ],
+    "weights": [
+      0.16401820834129377,
+      1.7570050146597662,
+      0.05570369252206561,
+      -0.0003426386223026259,
+      -0.06324082140948396,
+      0.017341684679024146
+    ],
+    "rmse": 0.007523432607294915,
+    "teacher_rmse": 0.0033716070637661985,
+    "fidelity": 0.009135938813890314,
+    "extrap_rmse": 0.2641968194260147,
+    "seconds": 0.0026735999999800697,
+    "speedup": 0.2009997874630252,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "Nguyen-6",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "cos(cos(square(exp(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "(cos(exp(square(x)))*square(x))",
+      "sin(square(exp(neg(x))))"
+    ],
+    "weights": [
+      0.12471513590349609,
+      1.7542935016693195,
+      3.1794825153636785e-05,
+      0.04492130010072827,
+      -0.09648792018697479,
+      0.021224022649579156
+    ],
+    "rmse": 0.011562917517991052,
+    "teacher_rmse": 0.0033716070637661985,
+    "fidelity": 0.011802937456116344,
+    "extrap_rmse": 0.2544836913838789,
+    "seconds": 0.0042358999999123625,
+    "speedup": 0.20385388988682915,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "exp_polynomial",
+    "method": "values12",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(square(x)))+x)",
+      "sin(square((exp(sin(x))*x)))",
+      "cos(exp(exp(sin(exp(x)))))"
+    ],
+    "weights": [
+      1.5063367253016735,
+      1.062860509630119,
+      0.11360713953658015,
+      -0.06826776154423653,
+      -0.008319979317702923
+    ],
+    "rmse": 0.015004140807867215,
+    "teacher_rmse": 0.005845270788218839,
+    "fidelity": 0.017114959848154032,
+    "extrap_rmse": 0.3319912056336136,
+    "seconds": 0.0021914999997534323,
+    "speedup": 0.2856991005587943,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "exp_polynomial",
+    "method": "values36",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(square(x)))+x)",
+      "sin(square((exp(sin(x))*x)))",
+      "square(square(cos(exp(square(x)))))",
+      "(sin(sin(exp(exp(x))))+x)"
+    ],
+    "weights": [
+      1.4967573247854826,
+      1.0618155749529492,
+      0.11680413118028718,
+      -0.061213493172155325,
+      0.10366644225405473,
+      0.008123538753787912
+    ],
+    "rmse": 0.006504622070509062,
+    "teacher_rmse": 0.005845270788218839,
+    "fidelity": 0.00949263659771437,
+    "extrap_rmse": 0.3103558413833171,
+    "seconds": 0.0029107000009389594,
+    "speedup": 0.2471907155751659,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "exp_polynomial",
+    "method": "taylor1",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "sin((square(neg(exp(x)))+x))",
+      "(cos(exp(square(x)))+x)",
+      "(sin(sin(exp(exp(x))))+x)"
+    ],
+    "weights": [
+      1.4874895178728977,
+      1.0786241246536077,
+      0.05586291970085274,
+      0.07456265700185742,
+      0.02309327991157908
+    ],
+    "rmse": 0.008592977392926401,
+    "teacher_rmse": 0.005845270788218839,
+    "fidelity": 0.01191912282721368,
+    "extrap_rmse": 0.3202991491759081,
+    "seconds": 0.0024397999986831564,
+    "speedup": 0.3123537341958139,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "exp_polynomial",
+    "method": "taylor2",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(exp(sin(square(exp(x))))*x)",
+      "(cos((x+x))*neg(x))",
+      "exp(sin(cos(square(square(exp(x))))))",
+      "(sin(square(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      1.5165926189004038,
+      1.0052773537277337,
+      0.1335020217623852,
+      0.15424868179229234,
+      -0.0007873202052777839,
+      -0.053246092393828416
+    ],
+    "rmse": 0.018352094006224947,
+    "teacher_rmse": 0.005845270788218839,
+    "fidelity": 0.017416562544439403,
+    "extrap_rmse": 0.32316043878481693,
+    "seconds": 0.003429200001846766,
+    "speedup": 0.23463364516360719,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "damped_sine",
+    "method": "values12",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "(sin(cos((x+x)))*x)",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.19686130360201706,
+      -1.192704439585708,
+      -0.1804504972400528,
+      -0.21924372495764632,
+      0.04363415646157077,
+      -0.01669779661459919
+    ],
+    "rmse": 0.03550343277401387,
+    "teacher_rmse": 0.006677837037967191,
+    "fidelity": 0.03744245075592356,
+    "extrap_rmse": 0.3268173737320095,
+    "seconds": 0.0027865000010933727,
+    "speedup": 0.18846187097803496,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "damped_sine",
+    "method": "values36",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "sin(cos(square(exp(neg(x)))))",
+      "(neg(sin(square(exp(x))))*x)",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.10162622204108088,
+      -1.256235604803369,
+      -0.16611312164276376,
+      -0.09226114121646094,
+      -0.03238456855336541,
+      0.010950415969244943
+    ],
+    "rmse": 0.01240668555403742,
+    "teacher_rmse": 0.006677837037967191,
+    "fidelity": 0.013771266753525708,
+    "extrap_rmse": 0.22236733589579208,
+    "seconds": 0.00251149999894551,
+    "speedup": 0.21705475586425033,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "damped_sine",
+    "method": "taylor1",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos(square(exp(neg(x))))",
+      "sin(sin(sin(sin(square(exp(x))))))",
+      "sin(exp(exp(neg(x))))"
+    ],
+    "weights": [
+      -0.11511083925577323,
+      -1.261086175276519,
+      -0.14777232939136764,
+      -0.0660899743328103,
+      0.029815235226118897,
+      -0.014347178544109202
+    ],
+    "rmse": 0.01250115527174986,
+    "teacher_rmse": 0.006677837037967191,
+    "fidelity": 0.013722284050284849,
+    "extrap_rmse": 0.2207947521520406,
+    "seconds": 0.0024510000002919696,
+    "speedup": 0.2245168846992494,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "damped_sine",
+    "method": "taylor2",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "exp(cos(sin(exp(exp(neg(x))))))",
+      "cos(square(exp(cos(x))))",
+      "(sin(cos((x+x)))*x)"
+    ],
+    "weights": [
+      -0.12375644056677841,
+      -1.192419333063036,
+      -0.14859523010035966,
+      -0.016428220645405715,
+      0.04560449059506315,
+      -0.13558620486743272
+    ],
+    "rmse": 0.016421931148181204,
+    "teacher_rmse": 0.006677837037967191,
+    "fidelity": 0.017711221355156685,
+    "extrap_rmse": 0.17586626071335298,
+    "seconds": 0.003457999999227468,
+    "speedup": 0.19263097949037114,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "sine_product",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "cos(square(exp(square(x))))",
+      "sin(sin(sin(exp(exp(cos(x))))))"
+    ],
+    "weights": [
+      0.3127506654714702,
+      0.4331172534682418,
+      0.13033980189761477,
+      -0.042341350623746825
+    ],
+    "rmse": 0.08105115408996165,
+    "teacher_rmse": 0.01168746519512893,
+    "fidelity": 0.08541674552562516,
+    "extrap_rmse": 0.9073532003125961,
+    "seconds": 0.0021696000003430527,
+    "speedup": 0.28143530214829,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "sine_product",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "square(square(square(square(x))))",
+      "cos(exp(exp(cos(x))))",
+      "sin(exp(exp(cos(x))))",
+      "(cos(exp(exp(neg(x))))*x)"
+    ],
+    "weights": [
+      0.22141610342594292,
+      -0.369585408767873,
+      0.5168220180279948,
+      0.014900090085774923,
+      -0.011130231580533587,
+      -0.010175964452294245
+    ],
+    "rmse": 0.014028158787832232,
+    "teacher_rmse": 0.01168746519512893,
+    "fidelity": 0.011895362246404575,
+    "extrap_rmse": 6.377641466707043,
+    "seconds": 0.0023089000023901463,
+    "speedup": 0.2383253035049794,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "sine_product",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(square(x)))",
+      "sin(square(exp(cos(x))))",
+      "cos(square(exp(square((x*x)))))"
+    ],
+    "weights": [
+      0.3531219605821057,
+      -0.5529716588950272,
+      -0.060761943594816466,
+      0.014159417752128528
+    ],
+    "rmse": 0.008603154358351526,
+    "teacher_rmse": 0.01168746519512893,
+    "fidelity": 0.014517677593415027,
+    "extrap_rmse": 0.39666803718614896,
+    "seconds": 0.0024171000004571397,
+    "speedup": 0.405968976660337,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "sine_product",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(square(x)))",
+      "square(cos(exp(exp(square(x)))))",
+      "sin(sin(square(exp(cos(x)))))",
+      "cos(square(square(exp(neg(sin(x))))))",
+      "exp(exp(cos(square(exp(cos(x))))))"
+    ],
+    "weights": [
+      0.34977057148051616,
+      -0.5581576878355223,
+      -0.0048017703085168366,
+      -0.0629013830344658,
+      0.004200536044986607,
+      0.0014233931906867075
+    ],
+    "rmse": 0.009322048177942832,
+    "teacher_rmse": 0.01168746519512893,
+    "fidelity": 0.015141777508173566,
+    "extrap_rmse": 0.3920412605662975,
+    "seconds": 0.003357900000992231,
+    "speedup": 0.20672366595914352,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "rational_outside_grammar",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))"
+    ],
+    "weights": [
+      0.5129587365910467,
+      -0.3813959922127912,
+      0.13948016041179215
+    ],
+    "rmse": 0.07456838046548338,
+    "teacher_rmse": 0.008337394773336736,
+    "fidelity": 0.07121865239198168,
+    "extrap_rmse": 0.4601874593761054,
+    "seconds": 0.0029097000006004237,
+    "speedup": 0.3561053438745663,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "rational_outside_grammar",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos((square(exp(x))+x))",
+      "square(square(square(square(x))))",
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(sin(exp(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      0.678752654623576,
+      -0.36497381735013407,
+      -0.06339038149437293,
+      -0.16628472716591636,
+      -0.0196606046027353,
+      0.023160205384202746
+    ],
+    "rmse": 0.012290897712656351,
+    "teacher_rmse": 0.008337394773336736,
+    "fidelity": 0.016783135929514886,
+    "extrap_rmse": 2.2292400334087716,
+    "seconds": 0.0023801999996067025,
+    "speedup": 0.19864032569276485,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "rational_outside_grammar",
+    "method": "taylor1",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos(exp(square(sin(exp(x)))))",
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(cos(square(exp(neg(x)))))"
+    ],
+    "weights": [
+      0.6139729593476317,
+      -0.3428280560406584,
+      -0.150377883429622,
+      0.06082546767409555,
+      -0.028027469132670707
+    ],
+    "rmse": 0.007777749582446011,
+    "teacher_rmse": 0.008337394773336736,
+    "fidelity": 0.010547349620040967,
+    "extrap_rmse": 0.049518426171652224,
+    "seconds": 0.0025825999982771464,
+    "speedup": 0.23906410312436333,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "rational_outside_grammar",
+    "method": "taylor2",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos(square(exp(x)))",
+      "sin(exp(exp(cos(exp(x)))))",
+      "cos(square(exp(cos(x))))"
+    ],
+    "weights": [
+      0.6503985893573406,
+      -0.35066203773435045,
+      -0.044670153625257454,
+      -0.02528401037483028,
+      0.04167397136738788
+    ],
+    "rmse": 0.015400961756656147,
+    "teacher_rmse": 0.008337394773336736,
+    "fidelity": 0.015720636711159613,
+    "extrap_rmse": 0.08272200259267071,
+    "seconds": 0.003489300001092488,
+    "speedup": 0.25738172262746367,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "oscillatory_outside_budget",
+    "method": "values12",
+    "terms": [
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "sin(sin(exp(exp(x))))",
+      "cos(exp(exp(sin(exp(x)))))",
+      "cos(square(exp(square(x))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.15986795636870127,
+      -0.952697879517109,
+      -0.5579329063922135,
+      0.29420590917479666,
+      -0.3163508006782837,
+      0.16989443230309842
+    ],
+    "rmse": 0.35308373631125445,
+    "teacher_rmse": 0.008231322182352206,
+    "fidelity": 0.3510154628137801,
+    "extrap_rmse": 1.4063975723339788,
+    "seconds": 0.002101300000504125,
+    "speedup": 0.20185117611088407,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "oscillatory_outside_budget",
+    "method": "values36",
+    "terms": [
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(square(neg(square(square(x))))*x)",
+      "cos(exp(exp(cos(x))))",
+      "sin(square(exp(cos(neg(exp(x))))))",
+      "sin(exp(exp(square(x))))"
+    ],
+    "weights": [
+      0.0016119135619892717,
+      -1.1286851814330074,
+      1.8546236212043674,
+      0.3755361040179887,
+      0.23808204487282608,
+      -0.2668674783175518
+    ],
+    "rmse": 0.16865380050152012,
+    "teacher_rmse": 0.008231322182352206,
+    "fidelity": 0.1696610731363565,
+    "extrap_rmse": 6.064965918274694,
+    "seconds": 0.002699100001336774,
+    "speedup": 0.21631462210575622,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "oscillatory_outside_budget",
+    "method": "taylor1",
+    "terms": [
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(sin((exp(cos(x))*x)))",
+      "(sin(exp(exp(cos(x))))*x)",
+      "cos(exp(exp(sin(exp(x)))))",
+      "cos((exp(exp(sin(x)))+x))"
+    ],
+    "weights": [
+      -0.020004582243425686,
+      2.5216946860631277,
+      0.8318258393386717,
+      0.4294657857524322,
+      0.07602950550473911,
+      -0.12898862669337618
+    ],
+    "rmse": 0.09409390350489052,
+    "teacher_rmse": 0.008231322182352206,
+    "fidelity": 0.09455838420517407,
+    "extrap_rmse": 1.3241955347564107,
+    "seconds": 0.002660400001332164,
+    "speedup": 0.18401027051508254,
+    "candidates": 2807
+  },
+  {
+    "seed": 0,
+    "task": "oscillatory_outside_budget",
+    "method": "taylor2",
+    "terms": [
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(sin((exp(cos(x))*x)))",
+      "(sin(exp(exp(cos(x))))*x)",
+      "cos(exp(exp(sin(exp(x)))))",
+      "cos(exp(square(exp(neg(sin(x))))))"
+    ],
+    "weights": [
+      -0.008585189030937856,
+      2.4301457406161937,
+      0.8489329232547437,
+      0.3572072303763638,
+      0.06378670573657277,
+      -9.752737404448072e-05
+    ],
+    "rmse": 0.11024856767068925,
+    "teacher_rmse": 0.008231322182352206,
+    "fidelity": 0.11099137447742387,
+    "extrap_rmse": 1.286437496813888,
+    "seconds": 0.0035384000002522953,
+    "speedup": 0.18611716409464665,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-1",
+    "method": "values12",
+    "terms": [
+      "(square(square(square(x)))+x)",
+      "sin(cos(square(exp(square(x)))))",
+      "(sin(cos((x+x)))*x)"
+    ],
+    "weights": [
+      0.1870295257201839,
+      1.6338567084486053,
+      -0.2859593586868071,
+      -0.7602161774256718
+    ],
+    "rmse": 0.09729636180440586,
+    "teacher_rmse": 0.002126589257276444,
+    "fidelity": 0.09701056793884832,
+    "extrap_rmse": 4.242501643191494,
+    "seconds": 0.006542899998748908,
+    "speedup": 0.4221468357125994,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-1",
+    "method": "values36",
+    "terms": [
+      "(square(neg(square(sin(x))))+x)",
+      "(sin(cos((x+x)))*x)",
+      "sin(sin(square(exp(cos(x)))))",
+      "cos(exp(exp(cos(x))))",
+      "square(square(square(square(x))))"
+    ],
+    "weights": [
+      0.1145939050632937,
+      1.633493882229922,
+      -0.7670593946220281,
+      -0.119443738887089,
+      0.015250367451877415,
+      0.11649407587814749
+    ],
+    "rmse": 0.013217627977364928,
+    "teacher_rmse": 0.002126589257276444,
+    "fidelity": 0.013467982265796275,
+    "extrap_rmse": 1.5090262067912037,
+    "seconds": 0.0025225000026694033,
+    "speedup": 0.24587741679514108,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-1",
+    "method": "taylor1",
+    "terms": [
+      "((exp(x)*x)+x)",
+      "(sin(cos((x+x)))*x)",
+      "cos(square((exp(neg(x))+x)))",
+      "sin(square(exp(cos(x))))"
+    ],
+    "weights": [
+      0.09069035847147301,
+      0.7146568684488235,
+      -0.5282625293610915,
+      -0.13020103376473466,
+      -0.018608777834156872
+    ],
+    "rmse": 0.006210667736111844,
+    "teacher_rmse": 0.002126589257276444,
+    "fidelity": 0.006441667333100413,
+    "extrap_rmse": 0.05106016872580517,
+    "seconds": 0.0025105999993684236,
+    "speedup": 0.33062371531150225,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-1",
+    "method": "taylor2",
+    "terms": [
+      "((exp(x)*x)+x)",
+      "(sin(cos((x+x)))*x)",
+      "cos(square(exp(square(sin(x)))))",
+      "sin(cos(square(exp(square(x)))))",
+      "cos((exp(exp(sin(x)))+x))"
+    ],
+    "weights": [
+      0.05968761918863172,
+      0.7029639587664944,
+      -0.49938094642350445,
+      -0.10020778579918427,
+      0.02095283370430106,
+      0.012655818930710225
+    ],
+    "rmse": 0.008134649111861824,
+    "teacher_rmse": 0.002126589257276444,
+    "fidelity": 0.00854393415197795,
+    "extrap_rmse": 0.1832999502070718,
+    "seconds": 0.0038434999987657648,
+    "speedup": 0.23277872023207744,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-5",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.7604468390398631,
+      0.24159580162615135,
+      -0.047353168484331666,
+      0.01657902115621751
+    ],
+    "rmse": 0.04132008389911636,
+    "teacher_rmse": 0.0037304435080341655,
+    "fidelity": 0.041905869151725034,
+    "extrap_rmse": 0.28383496638891836,
+    "seconds": 0.0024790999996184837,
+    "speedup": 0.2733980944343351,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-5",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(square(cos(sin(x))))))",
+      "square(square(square(square(x))))"
+    ],
+    "weights": [
+      -0.8067182292621691,
+      -0.2555810024977165,
+      -0.060785950012971365,
+      0.028125336579343397,
+      0.06419583371364387
+    ],
+    "rmse": 0.005735390034229767,
+    "teacher_rmse": 0.0037304435080341655,
+    "fidelity": 0.006227432525471236,
+    "extrap_rmse": 0.6685520763949098,
+    "seconds": 0.002400699999270728,
+    "speedup": 0.24992387944481398,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-5",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(sin(square(square(cos(x))))))"
+    ],
+    "weights": [
+      -0.7128371176201942,
+      0.4122539236111943
+    ],
+    "rmse": 0.005408146739590751,
+    "teacher_rmse": 0.0037304435080341655,
+    "fidelity": 0.006262187417314637,
+    "extrap_rmse": 0.10584299662473567,
+    "seconds": 0.0025352000011480413,
+    "speedup": 0.7867102014460459,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-5",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(sin(square(square(cos(x))))))"
+    ],
+    "weights": [
+      -0.714195496880564,
+      0.40403148614995943
+    ],
+    "rmse": 0.005875093248662392,
+    "teacher_rmse": 0.0037304435080341655,
+    "fidelity": 0.00703275351159849,
+    "extrap_rmse": 0.10090895288919212,
+    "seconds": 0.0034427999999024905,
+    "speedup": 0.7847578921988703,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-6",
+    "method": "values12",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)"
+    ],
+    "weights": [
+      0.13480957667726845,
+      1.7581404448487747,
+      0.05441209000454237
+    ],
+    "rmse": 0.02388390437742975,
+    "teacher_rmse": 0.0030073750182385587,
+    "fidelity": 0.02267370920247137,
+    "extrap_rmse": 0.25292797737318407,
+    "seconds": 0.002035299999988638,
+    "speedup": 0.4632580386678934,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-6",
+    "method": "values36",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "square(square(cos(exp(square(x)))))"
+    ],
+    "weights": [
+      0.12526766126238356,
+      1.7580450248976318,
+      0.05134404242594487,
+      0.19138873145965773
+    ],
+    "rmse": 0.015998030346395856,
+    "teacher_rmse": 0.0030073750182385587,
+    "fidelity": 0.016226224395250354,
+    "extrap_rmse": 0.26220995650276296,
+    "seconds": 0.002419000000372762,
+    "speedup": 0.3255135230762957,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-6",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "cos(exp(square(exp(neg(sin(x))))))",
+      "sin(sin(square(neg((x+x)))))"
+    ],
+    "weights": [
+      0.14884906962313665,
+      1.7599941079476398,
+      0.0512619884350562,
+      -0.0004019182323423587,
+      -0.033621876331562585
+    ],
+    "rmse": 0.0136430400550895,
+    "teacher_rmse": 0.0030073750182385587,
+    "fidelity": 0.01285300610587386,
+    "extrap_rmse": 0.25224700312130377,
+    "seconds": 0.002446300000883639,
+    "speedup": 0.24720191218304438,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "Nguyen-6",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "cos(sin(exp(exp(neg(x)))))",
+      "sin(sin(square(neg((x+x)))))"
+    ],
+    "weights": [
+      0.1396135152400846,
+      1.7626804932223936,
+      0.048152169327281266,
+      0.01544523597295145,
+      -0.034811598834395246
+    ],
+    "rmse": 0.013423477811119015,
+    "teacher_rmse": 0.0030073750182385587,
+    "fidelity": 0.012436825988667664,
+    "extrap_rmse": 0.25113971451403266,
+    "seconds": 0.003432900000916561,
+    "speedup": 0.25158810931532816,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "exp_polynomial",
+    "method": "values12",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(square(x)))+x)",
+      "cos(square(square(neg(exp(square(x))))))",
+      "(sin(cos((x+x)))*x)",
+      "(sin(square(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      1.4962109312443366,
+      1.0725322827826174,
+      0.11886940051406798,
+      0.031114109220144695,
+      -0.05342007486440432,
+      0.02739021293346832
+    ],
+    "rmse": 0.02952513963807886,
+    "teacher_rmse": 0.0034505084981209357,
+    "fidelity": 0.03029571556500816,
+    "extrap_rmse": 0.2759545995592886,
+    "seconds": 0.0019737000002351124,
+    "speedup": 0.23390403636703247,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "exp_polynomial",
+    "method": "values36",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(square(x)))+x)",
+      "sin(square((exp(sin(x))*x)))",
+      "square(square(cos(exp(square(x)))))"
+    ],
+    "weights": [
+      1.498487350635656,
+      1.0655487504861179,
+      0.11536766360170927,
+      -0.05357648178969191,
+      0.1204863833700129
+    ],
+    "rmse": 0.008676088527616586,
+    "teacher_rmse": 0.0034505084981209357,
+    "fidelity": 0.008833596498907798,
+    "extrap_rmse": 0.30751949293510555,
+    "seconds": 0.0022686999982397538,
+    "speedup": 0.308008608390666,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "exp_polynomial",
+    "method": "taylor1",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(sin(square(x))))+x)",
+      "sin(square((exp(sin(x))*x)))"
+    ],
+    "weights": [
+      1.5031773214743258,
+      1.063652325709414,
+      0.11532572811175086,
+      -0.07099896343079187
+    ],
+    "rmse": 0.011029819287313461,
+    "teacher_rmse": 0.0034505084981209357,
+    "fidelity": 0.012007959682352666,
+    "extrap_rmse": 0.35083173064278517,
+    "seconds": 0.0023935000026540365,
+    "speedup": 0.3804161885568237,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "exp_polynomial",
+    "method": "taylor2",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(exp(sin(square(exp(x))))*x)",
+      "sin(square(exp(neg(sin(x)))))",
+      "cos(square(square(exp(x))))",
+      "sin(sin(exp(exp(cos(x)))))"
+    ],
+    "weights": [
+      1.4928410613239307,
+      1.0619238830824727,
+      0.07996421727919593,
+      0.06373383627768175,
+      -0.0007163411759446031,
+      0.00938410965754886
+    ],
+    "rmse": 0.014620168356934185,
+    "teacher_rmse": 0.0034505084981209357,
+    "fidelity": 0.013866834387480154,
+    "extrap_rmse": 0.3352047697101027,
+    "seconds": 0.0033953999991354067,
+    "speedup": 0.23550265906281337,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "damped_sine",
+    "method": "values12",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "(sin(cos((x+x)))*x)",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.19690701861843257,
+      -1.1946709462073506,
+      -0.18184153607034273,
+      -0.2212744429998878,
+      0.0434989550814509,
+      -0.01695151350906986
+    ],
+    "rmse": 0.03524036797277709,
+    "teacher_rmse": 0.0033915892596049083,
+    "fidelity": 0.0356426053616854,
+    "extrap_rmse": 0.3257505541683184,
+    "seconds": 0.0020581000026140828,
+    "speedup": 0.19293373880696613,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "damped_sine",
+    "method": "values36",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "sin(cos(square(exp(neg(x)))))",
+      "cos(exp(exp(cos(x))))",
+      "(neg(sin(square(exp(x))))*x)"
+    ],
+    "weights": [
+      -0.10222109384278444,
+      -1.2533530807205415,
+      -0.16770355442171,
+      -0.0892953239326041,
+      0.012535133258218981,
+      -0.025056952550685185
+    ],
+    "rmse": 0.012797244152392513,
+    "teacher_rmse": 0.0033915892596049083,
+    "fidelity": 0.012862391781888945,
+    "extrap_rmse": 0.22385161796342534,
+    "seconds": 0.0023199999995995313,
+    "speedup": 0.2209824245310174,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "damped_sine",
+    "method": "taylor1",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "(sin(cos((x+x)))*x)",
+      "cos(square(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.16009626627888218,
+      -1.2125684416601943,
+      -0.13808860788403332,
+      -0.2137902907767415,
+      0.05436875104089317
+    ],
+    "rmse": 0.0135377546991742,
+    "teacher_rmse": 0.0033915892596049083,
+    "fidelity": 0.014038324206914792,
+    "extrap_rmse": 0.13194879070912888,
+    "seconds": 0.002464099998178426,
+    "speedup": 0.2735736157015543,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "damped_sine",
+    "method": "taylor2",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "(sin(cos((x+x)))*x)",
+      "cos(square(exp(cos(x))))",
+      "square(sin(square(exp(x))))"
+    ],
+    "weights": [
+      -0.1709393990499444,
+      -1.2059132359347924,
+      -0.13255972049835368,
+      -0.21571256255483262,
+      0.05705437672618664,
+      0.020849009629203535
+    ],
+    "rmse": 0.011758555728131281,
+    "teacher_rmse": 0.0033915892596049083,
+    "fidelity": 0.012008903938359948,
+    "extrap_rmse": 0.13538857556204303,
+    "seconds": 0.003205699998943601,
+    "speedup": 0.227624076517301,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "sine_product",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "cos(square(square(neg(exp(square(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))",
+      "cos(exp(square(exp(neg(sin(x))))))"
+    ],
+    "weights": [
+      0.3237633862146514,
+      0.3698106194789549,
+      0.07552300011998922,
+      -0.06086188950055619,
+      0.025063465285241976,
+      0.013315327353479034
+    ],
+    "rmse": 0.11072264937086436,
+    "teacher_rmse": 0.003590161410887891,
+    "fidelity": 0.11097250446594767,
+    "extrap_rmse": 0.8319866808317332,
+    "seconds": 0.0021355999997467734,
+    "speedup": 0.18064897221177484,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "sine_product",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "square(square(square(square(x))))",
+      "cos(exp(exp(cos(x))))",
+      "sin(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.223433844886749,
+      -0.37161979862604777,
+      0.5385572172678689,
+      0.01533925761382788,
+      -0.009906919761210125
+    ],
+    "rmse": 0.017886476040129214,
+    "teacher_rmse": 0.003590161410887891,
+    "fidelity": 0.017712982066728583,
+    "extrap_rmse": 6.679559288052619,
+    "seconds": 0.0023722000005363952,
+    "speedup": 0.31230300218500545,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "sine_product",
+    "method": "taylor1",
+    "terms": [
+      "sin(cos(exp(square(x))))",
+      "sin(square(exp(cos(x))))"
+    ],
+    "weights": [
+      0.36206803426209966,
+      -0.5786815769666421,
+      -0.052158583200401974
+    ],
+    "rmse": 0.011470506537537594,
+    "teacher_rmse": 0.003590161410887891,
+    "fidelity": 0.01060265720307089,
+    "extrap_rmse": 0.3948054180501097,
+    "seconds": 0.0024978000001283363,
+    "speedup": 0.5570795054270491,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "sine_product",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(square(x)))",
+      "sin(square(exp(cos(x))))"
+    ],
+    "weights": [
+      0.35626431624520183,
+      -0.5330686800792639,
+      -0.06200620061624709
+    ],
+    "rmse": 0.005627802921963719,
+    "teacher_rmse": 0.003590161410887891,
+    "fidelity": 0.006099022897807215,
+    "extrap_rmse": 0.4020933350893716,
+    "seconds": 0.002992500001710141,
+    "speedup": 0.627587686234787,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "rational_outside_grammar",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))"
+    ],
+    "weights": [
+      0.5133569670656742,
+      -0.38357207274779115,
+      0.13764487434057288
+    ],
+    "rmse": 0.07485061369842956,
+    "teacher_rmse": 0.0033471371601294228,
+    "fidelity": 0.07456279183047594,
+    "extrap_rmse": 0.4631082540689721,
+    "seconds": 0.0020985000010114163,
+    "speedup": 0.36588230418339573,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "rational_outside_grammar",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos((square(exp(x))+x))",
+      "square(square(square(square(x))))",
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(sin(exp(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      0.679113103099495,
+      -0.36640441843167704,
+      -0.06357111481571417,
+      -0.17526704057904213,
+      -0.020056452307074386,
+      0.021375324758871255
+    ],
+    "rmse": 0.01325761804972148,
+    "teacher_rmse": 0.0033471371601294228,
+    "fidelity": 0.013912752914907536,
+    "extrap_rmse": 2.3553049439396117,
+    "seconds": 0.002380400001129601,
+    "speedup": 0.20027919835763056,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "rational_outside_grammar",
+    "method": "taylor1",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos(exp(square(sin(exp(x)))))",
+      "(sin(square(exp(cos(x))))*x)",
+      "cos(square(exp(neg(x))))"
+    ],
+    "weights": [
+      0.6130888603442094,
+      -0.3431716882079428,
+      -0.1506065219207073,
+      0.06651201511376761,
+      -0.02149530383696662
+    ],
+    "rmse": 0.007519412473822509,
+    "teacher_rmse": 0.0033471371601294228,
+    "fidelity": 0.008076441822781414,
+    "extrap_rmse": 0.05323714353235148,
+    "seconds": 0.0025062999993679114,
+    "speedup": 0.24887126813295693,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "rational_outside_grammar",
+    "method": "taylor2",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos(exp(square(sin(exp(x)))))",
+      "cos(exp(exp(sin(exp(x)))))",
+      "(sin(square(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      0.6096913432645663,
+      -0.34763645640429275,
+      -0.13034257672596178,
+      0.008729189192792523,
+      0.05750604767101559
+    ],
+    "rmse": 0.01249502286305807,
+    "teacher_rmse": 0.0033471371601294228,
+    "fidelity": 0.013327387818839978,
+    "extrap_rmse": 0.0587704070289679,
+    "seconds": 0.003519499998219544,
+    "speedup": 0.22515795526324084,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "oscillatory_outside_budget",
+    "method": "values12",
+    "terms": [
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "sin(sin(exp(exp(x))))",
+      "cos(exp(exp(sin(exp(x)))))"
+    ],
+    "weights": [
+      0.1383476967279246,
+      -0.8756514509721117,
+      -0.5071521131745891,
+      0.3299352353678655
+    ],
+    "rmse": 0.35729399501716913,
+    "teacher_rmse": 0.0028438102638318934,
+    "fidelity": 0.35654467476391594,
+    "extrap_rmse": 1.3858988843740156,
+    "seconds": 0.002023400000325637,
+    "speedup": 0.3064460169413469,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "oscillatory_outside_budget",
+    "method": "values36",
+    "terms": [
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(square(neg(square(square(x))))*x)",
+      "cos(exp(exp(cos(x))))",
+      "sin(square(exp(cos(neg(exp(x))))))",
+      "sin(exp(exp(square(x))))"
+    ],
+    "weights": [
+      0.0015118272248682931,
+      -1.1278834282501233,
+      1.841110526853976,
+      0.3741797683789211,
+      0.2383006409213816,
+      -0.26561180768254766
+    ],
+    "rmse": 0.16774288082921351,
+    "teacher_rmse": 0.0028438102638318934,
+    "fidelity": 0.16744327000271025,
+    "extrap_rmse": 6.014196047373171,
+    "seconds": 0.002412699999695178,
+    "speedup": 0.21688217234083687,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "oscillatory_outside_budget",
+    "method": "taylor1",
+    "terms": [
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(sin((exp(cos(x))*x)))",
+      "(sin(exp(exp(cos(x))))*x)",
+      "cos(exp(exp(sin(exp(x)))))",
+      "sin(square(square(exp(x))))"
+    ],
+    "weights": [
+      -0.013274527904391308,
+      2.466148877098484,
+      0.8402320843653484,
+      0.5236213949922932,
+      0.08790398604257676,
+      0.02584849734045965
+    ],
+    "rmse": 0.08362091618553712,
+    "teacher_rmse": 0.0028438102638318934,
+    "fidelity": 0.08339293897624245,
+    "extrap_rmse": 1.1686235397091596,
+    "seconds": 0.0029456999982357956,
+    "speedup": 0.19349298112822477,
+    "candidates": 2807
+  },
+  {
+    "seed": 1,
+    "task": "oscillatory_outside_budget",
+    "method": "taylor2",
+    "terms": [
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(sin((exp(cos(x))*x)))",
+      "(sin(exp(exp(cos(x))))*x)",
+      "cos(exp(exp(sin(exp(x)))))",
+      "cos(exp(square(exp(neg(sin(x))))))"
+    ],
+    "weights": [
+      -0.008564788596882277,
+      2.4223578375490256,
+      0.8446632297342661,
+      0.3605274687421166,
+      0.06407525487752362,
+      -0.0001040507337895982
+    ],
+    "rmse": 0.10976286451611976,
+    "teacher_rmse": 0.0028438102638318934,
+    "fidelity": 0.10950629423533831,
+    "extrap_rmse": 1.274421536540347,
+    "seconds": 0.003302399996755412,
+    "speedup": 0.18363615459151755,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-1",
+    "method": "values12",
+    "terms": [
+      "(square(square(square(x)))+x)",
+      "sin(cos(square(exp(square(x)))))",
+      "(sin(cos((x+x)))*x)"
+    ],
+    "weights": [
+      0.1875331326134287,
+      1.6336985944810867,
+      -0.2870606284181304,
+      -0.757042846612702
+    ],
+    "rmse": 0.09727172981719924,
+    "teacher_rmse": 0.004671095617480246,
+    "fidelity": 0.10021595210570325,
+    "extrap_rmse": 4.242671755063044,
+    "seconds": 0.0061956999998074025,
+    "speedup": 0.4267912772559517,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-1",
+    "method": "values36",
+    "terms": [
+      "(square(neg(square(sin(x))))+x)",
+      "(sin(cos((x+x)))*x)",
+      "sin(sin(square(exp(cos(x)))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.11932322753498217,
+      1.6367884125724532,
+      -0.7662828568222234,
+      -0.1201278265952162,
+      0.023985728097909782
+    ],
+    "rmse": 0.01879868379251376,
+    "teacher_rmse": 0.004671095617480246,
+    "fidelity": 0.01787094426029517,
+    "extrap_rmse": 0.29384444473269566,
+    "seconds": 0.002808299999742303,
+    "speedup": 0.27601374807723345,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-1",
+    "method": "taylor1",
+    "terms": [
+      "((exp(x)*x)+x)",
+      "(sin(cos((x+x)))*x)",
+      "cos(exp(sin(square(square(cos(x))))))",
+      "(sin(sin(square(exp(x))))*x)"
+    ],
+    "weights": [
+      0.10253711916273782,
+      0.700095736757049,
+      -0.49105888073245,
+      0.1542996074608902,
+      0.026798474770454998
+    ],
+    "rmse": 0.004668356245483307,
+    "teacher_rmse": 0.004671095617480246,
+    "fidelity": 0.007021638006438789,
+    "extrap_rmse": 0.12794932779805598,
+    "seconds": 0.002657500001078006,
+    "speedup": 0.2838621520114373,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-1",
+    "method": "taylor2",
+    "terms": [
+      "((exp(x)*x)+x)",
+      "(cos((x+x))*neg(x))",
+      "cos(square((x+x)))",
+      "(neg(sin(square(exp(x))))*x)",
+      "exp(exp(cos(square(exp(cos(x))))))"
+    ],
+    "weights": [
+      0.08754038195259699,
+      0.7014147523292502,
+      0.46291185880699154,
+      -0.08508817831293215,
+      -0.03605192686016979,
+      0.001632771669359163
+    ],
+    "rmse": 0.0075448102818603075,
+    "teacher_rmse": 0.004671095617480246,
+    "fidelity": 0.007966489887129318,
+    "extrap_rmse": 0.17213595193580025,
+    "seconds": 0.0030181000001903158,
+    "speedup": 0.28191930138265964,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-5",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.7596230875992135,
+      0.2409418545574102,
+      -0.04334358404788041,
+      0.019204830717983828
+    ],
+    "rmse": 0.04119068547240416,
+    "teacher_rmse": 0.0032998196048579682,
+    "fidelity": 0.04098171065480784,
+    "extrap_rmse": 0.28476941652608045,
+    "seconds": 0.002100300000165589,
+    "speedup": 0.27487436382010927,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-5",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(square(cos(sin(x))))))",
+      "square(square(square(square(x))))"
+    ],
+    "weights": [
+      -0.8059631619823866,
+      -0.25702398562520773,
+      -0.05580493595046384,
+      0.024356637155872753,
+      0.04661615062154538
+    ],
+    "rmse": 0.007543316640857939,
+    "teacher_rmse": 0.0032998196048579682,
+    "fidelity": 0.008108722048988071,
+    "extrap_rmse": 0.430058379794694,
+    "seconds": 0.002565800001320895,
+    "speedup": 0.24567195634544936,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-5",
+    "method": "taylor1",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "sin(exp(exp(square(x))))",
+      "sin(exp(exp(cos(x))))",
+      "sin(square(square(exp(neg(x)))))",
+      "exp(square(exp(exp(neg(square(x))))))"
+    ],
+    "weights": [
+      -0.7943961969110257,
+      -0.24471813508707518,
+      -0.008314237354269814,
+      -0.014211903641401114,
+      -0.0018830986539467701,
+      -3.562218899736442e-05
+    ],
+    "rmse": 0.019188174195391206,
+    "teacher_rmse": 0.0032998196048579682,
+    "fidelity": 0.019412994869234486,
+    "extrap_rmse": 0.27322197488220884,
+    "seconds": 0.00239779999901657,
+    "speedup": 0.256808169871802,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-5",
+    "method": "taylor2",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "cos((exp(exp(sin(x)))+x))",
+      "(square((exp(x)*x))*x)",
+      "cos(exp(exp(neg(x))))",
+      "exp(square(exp(exp(neg(square(x))))))"
+    ],
+    "weights": [
+      -0.7968038844808406,
+      -0.21066400577031538,
+      0.02400166804516729,
+      0.013980151538263522,
+      0.008194871281523472,
+      -3.55722552239845e-05
+    ],
+    "rmse": 0.01754593560366371,
+    "teacher_rmse": 0.0032998196048579682,
+    "fidelity": 0.017023025003605103,
+    "extrap_rmse": 0.18359905176693977,
+    "seconds": 0.0034508000026107766,
+    "speedup": 0.26265692228314813,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-6",
+    "method": "values12",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)"
+    ],
+    "weights": [
+      0.13441725236502106,
+      1.7596496485478523,
+      0.053523262400780064
+    ],
+    "rmse": 0.023960589113246545,
+    "teacher_rmse": 0.003817134263590747,
+    "fidelity": 0.023056692572719632,
+    "extrap_rmse": 0.2534492447218276,
+    "seconds": 0.002048599999397993,
+    "speedup": 0.46134202045448114,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-6",
+    "method": "values36",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "sin(exp(exp(cos(sin(sin(x))))))",
+      "square(sin(square(square(square(x)))))",
+      "cos(exp(exp(sin(exp(x)))))"
+    ],
+    "weights": [
+      0.1297239025312813,
+      1.7583340472504656,
+      0.04886216900933728,
+      0.015696207767424347,
+      0.11270338600430918,
+      -0.008688768465429422
+    ],
+    "rmse": 0.012175951922505184,
+    "teacher_rmse": 0.003817134263590747,
+    "fidelity": 0.012253875823618506,
+    "extrap_rmse": 0.26131247364135124,
+    "seconds": 0.002455900001223199,
+    "speedup": 0.19203143762026362,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-6",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "cos(square(exp(cos(x))))",
+      "sin(square(exp(neg(x))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "cos(exp(exp(neg(x))))"
+    ],
+    "weights": [
+      0.14534286159496757,
+      1.7545889590741064,
+      -0.04809528301911461,
+      0.03885259149793767,
+      0.022164231821018083,
+      -0.007233209149500411
+    ],
+    "rmse": 0.005362300568909526,
+    "teacher_rmse": 0.003817134263590747,
+    "fidelity": 0.005663130328348705,
+    "extrap_rmse": 0.23984679847334484,
+    "seconds": 0.002434900001389906,
+    "speedup": 0.22729658785413595,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "Nguyen-6",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "cos(exp(exp(square(sin(x)))))",
+      "sin(square(exp(neg(x))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "exp(square(exp(exp(neg(square(x))))))"
+    ],
+    "weights": [
+      0.14539032158442547,
+      1.7619425743149937,
+      0.03911884859174914,
+      0.02692212446149972,
+      0.019110559167030177,
+      2.4066633379012862e-05
+    ],
+    "rmse": 0.011612198592071932,
+    "teacher_rmse": 0.003817134263590747,
+    "fidelity": 0.010035762732759758,
+    "extrap_rmse": 0.24393614474799133,
+    "seconds": 0.003417699997953605,
+    "speedup": 0.22903523690982538,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "exp_polynomial",
+    "method": "values12",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(square(x)))+x)",
+      "sin(square((exp(sin(x))*x)))",
+      "sin(square(square(exp(x))))"
+    ],
+    "weights": [
+      1.505392024570107,
+      1.074229000347678,
+      0.11330045935984386,
+      -0.06489418690474609,
+      0.01273573988980097
+    ],
+    "rmse": 0.012735477350915354,
+    "teacher_rmse": 0.0032507292860778046,
+    "fidelity": 0.013549565540087627,
+    "extrap_rmse": 0.3191258608964244,
+    "seconds": 0.001934899999469053,
+    "speedup": 0.32589740239746423,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "exp_polynomial",
+    "method": "values36",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(square(x)))+x)",
+      "sin(square((exp(sin(x))*x)))"
+    ],
+    "weights": [
+      1.5083871895487067,
+      1.0698520107769613,
+      0.11253041233059898,
+      -0.07142184546620547
+    ],
+    "rmse": 0.012137560569658595,
+    "teacher_rmse": 0.0032507292860778046,
+    "fidelity": 0.0128764159456874,
+    "extrap_rmse": 0.32516123329490026,
+    "seconds": 0.0022403000002668705,
+    "speedup": 0.4331357041689033,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "exp_polynomial",
+    "method": "taylor1",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "sin((square(neg(exp(x)))+x))",
+      "(cos(exp(square(x)))+x)",
+      "(sin(sin(exp(exp(x))))+x)"
+    ],
+    "weights": [
+      1.4895413953700773,
+      1.0825157419662883,
+      0.05493048898346616,
+      0.07608145222619413,
+      0.019935553691964647
+    ],
+    "rmse": 0.007982601370123443,
+    "teacher_rmse": 0.0032507292860778046,
+    "fidelity": 0.009025663601963094,
+    "extrap_rmse": 0.31499860359377263,
+    "seconds": 0.0027464000013424084,
+    "speedup": 0.31478491724502067,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "exp_polynomial",
+    "method": "taylor2",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "cos(square(exp(square(sin(x)))))",
+      "(cos(exp(exp(neg(x))))*x)",
+      "cos((exp(exp(sin(x)))+x))",
+      "exp(square(exp(neg(sin(x)))))"
+    ],
+    "weights": [
+      1.5368294643098233,
+      1.1650913704449566,
+      0.13229064583888092,
+      0.019833053777379074,
+      -0.019848263801380477,
+      -0.0003528928296287626
+    ],
+    "rmse": 0.013053332116560058,
+    "teacher_rmse": 0.0032507292860778046,
+    "fidelity": 0.013910902720849019,
+    "extrap_rmse": 0.19882348213038514,
+    "seconds": 0.0031201000019791536,
+    "speedup": 0.23501708918003147,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "damped_sine",
+    "method": "values12",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "(sin(cos((x+x)))*x)",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.1972653061993898,
+      -1.1927431764068324,
+      -0.18382205289424,
+      -0.22254437604671667,
+      0.044164079426447254,
+      -0.01812724274576856
+    ],
+    "rmse": 0.035208724211007555,
+    "teacher_rmse": 0.003422071322962102,
+    "fidelity": 0.034921486461501165,
+    "extrap_rmse": 0.32744041555964687,
+    "seconds": 0.0021301000015228055,
+    "speedup": 0.1951176599434122,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "damped_sine",
+    "method": "values36",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "sin(cos(square(exp(neg(x)))))",
+      "cos(exp(exp(cos(x))))",
+      "(neg(sin(square(exp(x))))*x)"
+    ],
+    "weights": [
+      -0.1009422399667671,
+      -1.2552704563730341,
+      -0.16891540888964973,
+      -0.09110998527378773,
+      0.011024583730394064,
+      -0.02869671068117015
+    ],
+    "rmse": 0.012252210588802739,
+    "teacher_rmse": 0.003422071322962102,
+    "fidelity": 0.012166370100037906,
+    "extrap_rmse": 0.22205936473279517,
+    "seconds": 0.0026527000009082258,
+    "speedup": 0.22089604940503277,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "damped_sine",
+    "method": "taylor1",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos(square(exp(sin(neg(x)))))",
+      "cos(exp(exp(cos(x))))",
+      "(sin(exp(exp(sin(x))))+x)"
+    ],
+    "weights": [
+      -0.08950570461646933,
+      -1.3117873785831284,
+      -0.17731434101169302,
+      -0.11079829997894272,
+      0.011569906006473328,
+      -0.012750907765486378
+    ],
+    "rmse": 0.005870654317542923,
+    "teacher_rmse": 0.003422071322962102,
+    "fidelity": 0.006700403524660333,
+    "extrap_rmse": 0.08956599326251866,
+    "seconds": 0.0027368999981263187,
+    "speedup": 0.2142089315563322,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "damped_sine",
+    "method": "taylor2",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "(square(neg(square(square(x))))*x)",
+      "(cos(exp(square(x)))*square(x))",
+      "cos(exp(exp(sin(cos(x)))))"
+    ],
+    "weights": [
+      -0.15101534694640165,
+      -1.1483061579162244,
+      -0.13943912109590523,
+      0.17914370539597904,
+      0.12768316832779913,
+      -0.03374397282027949
+    ],
+    "rmse": 0.014253698917013991,
+    "teacher_rmse": 0.003422071322962102,
+    "fidelity": 0.014754950612225336,
+    "extrap_rmse": 0.4630148156426348,
+    "seconds": 0.003604599998652702,
+    "speedup": 0.21541470594540155,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "sine_product",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "cos(square(square(neg(exp(square(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))",
+      "cos(exp(square(exp(neg(sin(x))))))"
+    ],
+    "weights": [
+      0.32366131513344026,
+      0.367813941268214,
+      0.07320328383620756,
+      -0.06293817524283418,
+      0.022324151408942536,
+      0.01284122248938831
+    ],
+    "rmse": 0.11068414798252707,
+    "teacher_rmse": 0.003308783399924032,
+    "fidelity": 0.11071356760703235,
+    "extrap_rmse": 0.8294872417467309,
+    "seconds": 0.0021071999981359113,
+    "speedup": 0.1793831416691765,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "sine_product",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "square(square(square(square(x))))",
+      "cos(exp(exp(cos(x))))",
+      "sin(exp(exp(cos(x))))",
+      "(cos(exp(exp(neg(x))))*x)"
+    ],
+    "weights": [
+      0.22364003390316725,
+      -0.3720624457724872,
+      0.517723828319845,
+      0.013853028679018806,
+      -0.009599662469903517,
+      -0.010954300709028295
+    ],
+    "rmse": 0.014245669198282095,
+    "teacher_rmse": 0.003308783399924032,
+    "fidelity": 0.012868269794919578,
+    "extrap_rmse": 6.389813051590504,
+    "seconds": 0.0022638999980699737,
+    "speedup": 0.24278270848210243,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "sine_product",
+    "method": "taylor1",
+    "terms": [
+      "sin(cos(exp(square(x))))",
+      "sin(square(exp(cos(x))))"
+    ],
+    "weights": [
+      0.3593330954690872,
+      -0.5659922691719318,
+      -0.0584867667579367
+    ],
+    "rmse": 0.01079075924935271,
+    "teacher_rmse": 0.003308783399924032,
+    "fidelity": 0.011213918005851602,
+    "extrap_rmse": 0.40574608361840997,
+    "seconds": 0.0023849999997764826,
+    "speedup": 0.5651912354690872,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "sine_product",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(square(x)))",
+      "sin(square(exp(cos(x))))"
+    ],
+    "weights": [
+      0.3544104082114572,
+      -0.5239043617921562,
+      -0.06386874132508796
+    ],
+    "rmse": 0.006269561095062457,
+    "teacher_rmse": 0.003308783399924032,
+    "fidelity": 0.006972652037337813,
+    "extrap_rmse": 0.40807077553897797,
+    "seconds": 0.0033200999969267286,
+    "speedup": 0.635045924039582,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "rational_outside_grammar",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))"
+    ],
+    "weights": [
+      0.5127070950862277,
+      -0.3806834383228504,
+      0.13919060105861653
+    ],
+    "rmse": 0.07452474338972977,
+    "teacher_rmse": 0.004134793352026409,
+    "fidelity": 0.07355303313879634,
+    "extrap_rmse": 0.4597053298757827,
+    "seconds": 0.0020857999988947995,
+    "speedup": 0.36344633537407645,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "rational_outside_grammar",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos((square(exp(x))+x))",
+      "square(square(square(square(x))))",
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(sin(exp(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      0.6776731546500074,
+      -0.3662941949485384,
+      -0.06375243530344969,
+      -0.15663373341494166,
+      -0.019613688340774618,
+      0.01872926792991556
+    ],
+    "rmse": 0.012097457963853659,
+    "teacher_rmse": 0.004134793352026409,
+    "fidelity": 0.013188897418846017,
+    "extrap_rmse": 2.096706263435756,
+    "seconds": 0.002354899999772897,
+    "speedup": 0.20767131724725482,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "rational_outside_grammar",
+    "method": "taylor1",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "square(square(square(sin(exp(x)))))",
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "square(square(square(exp(neg(sin(x))))))",
+      "exp(exp(cos(square(exp(cos(x))))))"
+    ],
+    "weights": [
+      0.6029851962089662,
+      -0.354007791189721,
+      0.10979678794403387,
+      -0.02869662551132811,
+      -7.743785350007725e-05,
+      0.0023427297649567485
+    ],
+    "rmse": 0.008251592776281775,
+    "teacher_rmse": 0.004134793352026409,
+    "fidelity": 0.007138540953402712,
+    "extrap_rmse": 0.05765836538020396,
+    "seconds": 0.002645100001245737,
+    "speedup": 0.1900287757723605,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "rational_outside_grammar",
+    "method": "taylor2",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "square(cos(exp(square(sin(exp(x))))))",
+      "cos(sin(exp(exp(neg(x)))))",
+      "(cos(exp(exp(x)))+square(x))",
+      "sin(sin(exp(exp(cos(exp(x))))))"
+    ],
+    "weights": [
+      0.6235266070777767,
+      -0.3671944459015662,
+      0.14376512352184195,
+      -0.021052363741394783,
+      -0.006155328640575883,
+      -0.012287440466909412
+    ],
+    "rmse": 0.017978129030547838,
+    "teacher_rmse": 0.004134793352026409,
+    "fidelity": 0.016412250283411974,
+    "extrap_rmse": 0.09796363037486222,
+    "seconds": 0.0033428999995521735,
+    "speedup": 0.18112231893199524,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "oscillatory_outside_budget",
+    "method": "values12",
+    "terms": [
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "sin(sin(exp(exp(x))))",
+      "cos(exp(exp(sin(exp(x)))))",
+      "cos(square(exp(square(x))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.1609929884029138,
+      -0.9523178485519681,
+      -0.559052386918405,
+      0.2942692860636195,
+      -0.31433603608207544,
+      0.16932392774975696
+    ],
+    "rmse": 0.35272932697445586,
+    "teacher_rmse": 0.004752166711221522,
+    "fidelity": 0.3541962109068404,
+    "extrap_rmse": 1.4053661597718266,
+    "seconds": 0.0022248999994189944,
+    "speedup": 0.20152767479243813,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "oscillatory_outside_budget",
+    "method": "values36",
+    "terms": [
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(square(neg(square(square(x))))*x)",
+      "cos(exp(exp(cos(x))))",
+      "sin(square(exp(cos(neg(exp(x))))))",
+      "sin(exp(exp(square(x))))"
+    ],
+    "weights": [
+      0.0017997202904890264,
+      -1.1281357280947766,
+      1.8512897555303445,
+      0.37599775397621826,
+      0.23855823833171835,
+      -0.26802189085795824
+    ],
+    "rmse": 0.16844078988291764,
+    "teacher_rmse": 0.004752166711221522,
+    "fidelity": 0.16723067873795638,
+    "extrap_rmse": 6.052399436220791,
+    "seconds": 0.002376600001298357,
+    "speedup": 0.2166467199730097,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "oscillatory_outside_budget",
+    "method": "taylor1",
+    "terms": [
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(sin((exp(cos(x))*x)))",
+      "(sin(exp(exp(cos(x))))*x)",
+      "cos(exp(exp(sin(exp(x)))))",
+      "sin(square(square(exp(x))))"
+    ],
+    "weights": [
+      -0.01331035511159792,
+      2.479205731285596,
+      0.8489928284845404,
+      0.512493662728046,
+      0.09339368752525164,
+      0.027925226250807563
+    ],
+    "rmse": 0.08107570846935737,
+    "teacher_rmse": 0.004752166711221522,
+    "fidelity": 0.08010904734925448,
+    "extrap_rmse": 1.1941560092680348,
+    "seconds": 0.0025454999995417893,
+    "speedup": 0.19470814194350644,
+    "candidates": 2807
+  },
+  {
+    "seed": 2,
+    "task": "oscillatory_outside_budget",
+    "method": "taylor2",
+    "terms": [
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(sin((exp(cos(x))*x)))",
+      "(sin(exp(exp(cos(x))))*x)",
+      "cos(exp(exp(sin(exp(x)))))",
+      "cos(exp(square(exp(neg(sin(x))))))"
+    ],
+    "weights": [
+      -0.007400071044288183,
+      2.4488926342483115,
+      0.8538578618175336,
+      0.3618721616723834,
+      0.061298553800469543,
+      -8.781890056095802e-05
+    ],
+    "rmse": 0.10971400067298653,
+    "teacher_rmse": 0.004752166711221522,
+    "fidelity": 0.10881932902912997,
+    "extrap_rmse": 1.300531146039314,
+    "seconds": 0.0033221999983652495,
+    "speedup": 0.17906697364637664,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-1",
+    "method": "values12",
+    "terms": [
+      "(square(square(square(x)))+x)",
+      "sin(cos(square(exp(square(x)))))",
+      "(sin(cos((x+x)))*x)"
+    ],
+    "weights": [
+      0.18540150463404412,
+      1.6365477979309806,
+      -0.28978263247593206,
+      -0.7612567338187362
+    ],
+    "rmse": 0.09683421687881769,
+    "teacher_rmse": 0.0033778335865424333,
+    "fidelity": 0.09678748332893714,
+    "extrap_rmse": 4.2498440648944955,
+    "seconds": 0.006098999998357613,
+    "speedup": 0.4233708070176871,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-1",
+    "method": "values36",
+    "terms": [
+      "(square(neg(square(sin(x))))+x)",
+      "(sin(cos((x+x)))*x)",
+      "sin(sin(square(exp(cos(x)))))",
+      "square(sin(square(square(square(x)))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.11339407845537804,
+      1.636623254369175,
+      -0.7694482338276439,
+      -0.1212214880891737,
+      0.14282206676177792,
+      0.014341383827818528
+    ],
+    "rmse": 0.012468671385423246,
+    "teacher_rmse": 0.0033778335865424333,
+    "fidelity": 0.01276372571882379,
+    "extrap_rmse": 0.26874582601448616,
+    "seconds": 0.0036762000017915852,
+    "speedup": 0.23321586926745405,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-1",
+    "method": "taylor1",
+    "terms": [
+      "((exp(x)*x)+x)",
+      "(sin(cos((x+x)))*x)",
+      "cos(exp(sin(square(square(cos(x))))))",
+      "(sin(square(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      0.09214935720637754,
+      0.7096888202016876,
+      -0.4908604483994886,
+      0.13861810969450367,
+      0.036544673864925936
+    ],
+    "rmse": 0.00820210171839457,
+    "teacher_rmse": 0.0033778335865424333,
+    "fidelity": 0.007130139373424679,
+    "extrap_rmse": 0.07071719404356253,
+    "seconds": 0.0031361999972432386,
+    "speedup": 0.27231650746189484,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-1",
+    "method": "taylor2",
+    "terms": [
+      "((exp(x)*x)+x)",
+      "(sin(cos((x+x)))*x)",
+      "square(sin(square(square(cos(exp(x))))))",
+      "sin(cos(square(exp(square(x)))))",
+      "cos(exp(sin(square(exp(x)))))"
+    ],
+    "weights": [
+      0.021019940894811566,
+      0.7298882767941338,
+      -0.44498296306543333,
+      0.3710500823160208,
+      -0.022734785431240415,
+      0.017142188542940227
+    ],
+    "rmse": 0.006325593519688141,
+    "teacher_rmse": 0.0033778335865424333,
+    "fidelity": 0.005897696611708923,
+    "extrap_rmse": 0.1311976238511529,
+    "seconds": 0.0032811999990371987,
+    "speedup": 0.23180437757420236,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-5",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.760302205300604,
+      0.24133524428490352,
+      -0.0473364642620033,
+      0.019060176731995053
+    ],
+    "rmse": 0.040921560554969955,
+    "teacher_rmse": 0.0030284276797144204,
+    "fidelity": 0.04182817338812309,
+    "extrap_rmse": 0.2831903931810884,
+    "seconds": 0.0021061999977973755,
+    "speedup": 0.2729185029072984,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-5",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(square(cos(sin(x))))))",
+      "square(square(square(square(x))))"
+    ],
+    "weights": [
+      -0.8064932104089994,
+      -0.2543827609920056,
+      -0.06250440235772248,
+      0.02783269713143607,
+      0.059205439852571436
+    ],
+    "rmse": 0.006241891503639055,
+    "teacher_rmse": 0.0030284276797144204,
+    "fidelity": 0.007094494329797712,
+    "extrap_rmse": 0.6020195896181592,
+    "seconds": 0.002507499997591367,
+    "speedup": 0.24436121510837694,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-5",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(sin(square(square(cos(x))))))"
+    ],
+    "weights": [
+      -0.7129781659103411,
+      0.4097562285668768
+    ],
+    "rmse": 0.005329146644962296,
+    "teacher_rmse": 0.0030284276797144204,
+    "fidelity": 0.0059297300549411465,
+    "extrap_rmse": 0.10457777231610815,
+    "seconds": 0.0024769000010564923,
+    "speedup": 0.7727013637817012,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-5",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(sin(square(square(cos(x))))))"
+    ],
+    "weights": [
+      -0.712563079513991,
+      0.4122687977988804
+    ],
+    "rmse": 0.005395275878796145,
+    "teacher_rmse": 0.0030284276797144204,
+    "fidelity": 0.005955747720279577,
+    "extrap_rmse": 0.10609269125746051,
+    "seconds": 0.0032197000000451226,
+    "speedup": 0.7732297974417482,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-6",
+    "method": "values12",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)"
+    ],
+    "weights": [
+      0.13364368584096056,
+      1.7589269259131184,
+      0.05807443010384881
+    ],
+    "rmse": 0.024072200922191287,
+    "teacher_rmse": 0.0026639976561576967,
+    "fidelity": 0.024182998458112125,
+    "extrap_rmse": 0.25542625241547967,
+    "seconds": 0.0020249000008334406,
+    "speedup": 0.46448641878650593,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-6",
+    "method": "values36",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "square(square(cos(exp(square(x)))))",
+      "cos(exp(exp(sin(exp(x)))))"
+    ],
+    "weights": [
+      0.12339829446060364,
+      1.7554563501088862,
+      0.05653243360547161,
+      0.2006989895761128,
+      -0.011881812463787618
+    ],
+    "rmse": 0.015073321952915525,
+    "teacher_rmse": 0.0026639976561576967,
+    "fidelity": 0.014730427591462328,
+    "extrap_rmse": 0.2677513700885886,
+    "seconds": 0.0023045999987516552,
+    "speedup": 0.24361506717346687,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-6",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "cos(square(exp(cos(x))))",
+      "sin(square(exp(neg(x))))",
+      "(sin(exp(exp(sin(x))))+x)"
+    ],
+    "weights": [
+      0.14983180201431728,
+      1.7532060602878994,
+      -0.06053051576277499,
+      0.04884129283000147,
+      0.017479561497852094
+    ],
+    "rmse": 0.009175902104600718,
+    "teacher_rmse": 0.0026639976561576967,
+    "fidelity": 0.009230423486393222,
+    "extrap_rmse": 0.24072008354077626,
+    "seconds": 0.0024264999992738012,
+    "speedup": 0.2700190515441367,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "Nguyen-6",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "cos((square(exp(x))+x))",
+      "sin(square(exp(square(square(x)))))",
+      "(sin(square(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      0.15351036558992714,
+      1.7844856690195932,
+      0.04956228639753472,
+      -0.02683744243681967,
+      -0.04757076173859513
+    ],
+    "rmse": 0.016333024471574885,
+    "teacher_rmse": 0.0026639976561576967,
+    "fidelity": 0.016385856491765948,
+    "extrap_rmse": 0.20516642051638997,
+    "seconds": 0.003429399999731686,
+    "speedup": 0.26422483681135706,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "exp_polynomial",
+    "method": "values12",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(square(x)))+x)",
+      "sin(square((exp(sin(x))*x)))"
+    ],
+    "weights": [
+      1.5040307930288686,
+      1.066186874147501,
+      0.11294241551375366,
+      -0.060402423712639666
+    ],
+    "rmse": 0.01482976782046521,
+    "teacher_rmse": 0.003399682866640376,
+    "fidelity": 0.015657707127442414,
+    "extrap_rmse": 0.3312489763190818,
+    "seconds": 0.0019662999984575436,
+    "speedup": 0.41562875233213986,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "exp_polynomial",
+    "method": "values36",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(square(x)))+x)",
+      "sin(square((exp(sin(x))*x)))"
+    ],
+    "weights": [
+      1.5071925124195025,
+      1.070459988007105,
+      0.11143124607533214,
+      -0.06883655148560568
+    ],
+    "rmse": 0.012388269406861118,
+    "teacher_rmse": 0.003399682866640376,
+    "fidelity": 0.013446544054973968,
+    "extrap_rmse": 0.32499086448065234,
+    "seconds": 0.0022346999976434745,
+    "speedup": 0.4147791352122967,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "exp_polynomial",
+    "method": "taylor1",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(sin(square(x))))+x)",
+      "sin(square((exp(sin(x))*x)))"
+    ],
+    "weights": [
+      1.5017970705751962,
+      1.0658034108496537,
+      0.11520895573236724,
+      -0.07249912777393909
+    ],
+    "rmse": 0.011153358097117594,
+    "teacher_rmse": 0.003399682866640376,
+    "fidelity": 0.011955868115783867,
+    "extrap_rmse": 0.34876420720258916,
+    "seconds": 0.0025898000021697953,
+    "speedup": 0.3795618867262958,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "exp_polynomial",
+    "method": "taylor2",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "exp(square(exp(neg(sin(x)))))",
+      "cos(exp(exp(neg(x))))"
+    ],
+    "weights": [
+      1.5221134048891167,
+      1.142066518704081,
+      -0.09175539140647537,
+      -0.0009763700672741159,
+      -0.007652161475880794
+    ],
+    "rmse": 0.013302188741524073,
+    "teacher_rmse": 0.003399682866640376,
+    "fidelity": 0.01364182417179501,
+    "extrap_rmse": 0.27117991384805923,
+    "seconds": 0.0030880000012984965,
+    "speedup": 0.29321619368043,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "damped_sine",
+    "method": "values12",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "(sin(cos((x+x)))*x)",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.1969440175645298,
+      -1.1969577223183168,
+      -0.18630462822841878,
+      -0.23177088574958277,
+      0.04415799395774113,
+      -0.017747056482363206
+    ],
+    "rmse": 0.03502956387320179,
+    "teacher_rmse": 0.003967227536619991,
+    "fidelity": 0.03620567029661451,
+    "extrap_rmse": 0.3247303918141535,
+    "seconds": 0.00257929999861517,
+    "speedup": 0.18862874081426093,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "damped_sine",
+    "method": "values36",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "sin(cos(square(exp(neg(x)))))",
+      "cos(exp(exp(cos(x))))",
+      "(sin(exp(exp(sin(x))))+x)"
+    ],
+    "weights": [
+      -0.09495322746511965,
+      -1.2627175885580684,
+      -0.17226849572381947,
+      -0.09510780837674618,
+      0.014015455116925769,
+      -0.013649003203241587
+    ],
+    "rmse": 0.011884186328952832,
+    "teacher_rmse": 0.003967227536619991,
+    "fidelity": 0.012011014506201716,
+    "extrap_rmse": 0.21818965167591808,
+    "seconds": 0.0023876000013842713,
+    "speedup": 0.20789176983303295,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "damped_sine",
+    "method": "taylor1",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos(square(exp(sin(neg(x)))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.09053671740821932,
+      -1.3219487125737146,
+      -0.17968006507327325,
+      -0.1188785611043857,
+      0.012153560113382218
+    ],
+    "rmse": 0.011514220914220693,
+    "teacher_rmse": 0.003967227536619991,
+    "fidelity": 0.010953895654399857,
+    "extrap_rmse": 0.07486728773159754,
+    "seconds": 0.0024885999991965946,
+    "speedup": 0.26949952501486585,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "damped_sine",
+    "method": "taylor2",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(exp(sin(square(square(cos(x))))))",
+      "(sin(cos((x+x)))*x)"
+    ],
+    "weights": [
+      -0.23449871628225377,
+      -1.1994975567275934,
+      -0.3332774381124424,
+      -0.23432323187303292
+    ],
+    "rmse": 0.011283460025519979,
+    "teacher_rmse": 0.003967227536619991,
+    "fidelity": 0.010751978979997388,
+    "extrap_rmse": 0.07773790574116062,
+    "seconds": 0.003231699996831594,
+    "speedup": 0.3526631264216471,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "sine_product",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "cos(square(square(neg(exp(square(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.32474399754383065,
+      0.375715542072372,
+      0.07572289973267471,
+      -0.06800824956291769,
+      0.02424737356709862
+    ],
+    "rmse": 0.11024449924017385,
+    "teacher_rmse": 0.003179205473607958,
+    "fidelity": 0.11062978041262726,
+    "extrap_rmse": 0.8315745891547551,
+    "seconds": 0.002083300001686439,
+    "speedup": 0.22378901808225338,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "sine_product",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "square(square(square(square(x))))",
+      "cos(exp(exp(cos(x))))",
+      "sin(exp(exp(cos(x))))",
+      "(cos(exp(exp(x)))*square(x))"
+    ],
+    "weights": [
+      0.2241956448323042,
+      -0.371830141759381,
+      0.5054237700235192,
+      0.017260981756556087,
+      -0.01083838114925778,
+      0.01843777542153292
+    ],
+    "rmse": 0.013268971679913687,
+    "teacher_rmse": 0.003179205473607958,
+    "fidelity": 0.0129204659314489,
+    "extrap_rmse": 6.2227545084371645,
+    "seconds": 0.002366600001550978,
+    "speedup": 0.23337470948136899,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "sine_product",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(square(x)))",
+      "sin(square(exp(cos(x))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.3555822691593961,
+      -0.5310918232906683,
+      -0.0638745108342546,
+      0.007321221709138312
+    ],
+    "rmse": 0.004830447393910964,
+    "teacher_rmse": 0.003179205473607958,
+    "fidelity": 0.005658960498266074,
+    "extrap_rmse": 0.4066237235126304,
+    "seconds": 0.002391000001807697,
+    "speedup": 0.40766803714323757,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "sine_product",
+    "method": "taylor2",
+    "terms": [
+      "sin(cos(exp(square(x))))",
+      "sin(square(exp(cos(x))))"
+    ],
+    "weights": [
+      0.3615093824446129,
+      -0.5752544802842038,
+      -0.05420905709575731
+    ],
+    "rmse": 0.01103425287362056,
+    "teacher_rmse": 0.003179205473607958,
+    "fidelity": 0.012179470290470128,
+    "extrap_rmse": 0.39780805499256927,
+    "seconds": 0.0031555999994452577,
+    "speedup": 0.5508434640085156,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "rational_outside_grammar",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))"
+    ],
+    "weights": [
+      0.5146806410755536,
+      -0.3800037647541275,
+      0.13695627089618229
+    ],
+    "rmse": 0.07502890869306578,
+    "teacher_rmse": 0.0036790905795334727,
+    "fidelity": 0.07545729677957176,
+    "extrap_rmse": 0.4625802037347031,
+    "seconds": 0.0022100999995018356,
+    "speedup": 0.3643891052864495,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "rational_outside_grammar",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos((square(exp(x))+x))",
+      "square(square(square(square(x))))",
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(sin(exp(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      0.6787993134075678,
+      -0.3658678831257243,
+      -0.06409126218539761,
+      -0.1672092800955427,
+      -0.020269962387107855,
+      0.02501674314638433
+    ],
+    "rmse": 0.01241501474007687,
+    "teacher_rmse": 0.0036790905795334727,
+    "fidelity": 0.012349163369036768,
+    "extrap_rmse": 2.2432904997098504,
+    "seconds": 0.0022306999999273103,
+    "speedup": 0.20819551214050075,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "rational_outside_grammar",
+    "method": "taylor1",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "square(square(square(sin(exp(x)))))",
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(sin(exp(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      0.6082085537522443,
+      -0.36332389044709834,
+      0.13677739692635693,
+      -0.023016569957467436,
+      0.014955251056884675
+    ],
+    "rmse": 0.014070200117998892,
+    "teacher_rmse": 0.0036790905795334727,
+    "fidelity": 0.014548328411873947,
+    "extrap_rmse": 0.07083348868352003,
+    "seconds": 0.002541899997595465,
+    "speedup": 0.22535445961591943,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "rational_outside_grammar",
+    "method": "taylor2",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "sin(square(square(exp(neg(x)))))",
+      "square(square(square(sin(exp(x)))))",
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "square(exp(cos(exp(exp(x)))))"
+    ],
+    "weights": [
+      0.6100333463113194,
+      -0.35832839153821344,
+      -0.0005820172963957453,
+      0.1321920087961309,
+      -0.025443016476378807,
+      -0.0011775315576733763
+    ],
+    "rmse": 0.015714760011628012,
+    "teacher_rmse": 0.0036790905795334727,
+    "fidelity": 0.016367056125726663,
+    "extrap_rmse": 0.07203294944298094,
+    "seconds": 0.0027628999996522907,
+    "speedup": 0.20290271748870972,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "oscillatory_outside_budget",
+    "method": "values12",
+    "terms": [
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "sin(sin(exp(exp(x))))",
+      "cos(exp(exp(sin(exp(x)))))",
+      "cos(square(exp(square(x))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.16198026737670249,
+      -0.9527370980970096,
+      -0.5615954800959678,
+      0.29655907148309163,
+      -0.3143389951695533,
+      0.17059753195576877
+    ],
+    "rmse": 0.3527473769067133,
+    "teacher_rmse": 0.0035344111428723896,
+    "fidelity": 0.3523288733048617,
+    "extrap_rmse": 1.40622754042534,
+    "seconds": 0.0025896000006468967,
+    "speedup": 0.20053205397666687,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "oscillatory_outside_budget",
+    "method": "values36",
+    "terms": [
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(square(neg(square(square(x))))*x)",
+      "cos(exp(exp(cos(x))))",
+      "sin(square(exp(cos(neg(exp(x))))))",
+      "sin(exp(exp(square(x))))"
+    ],
+    "weights": [
+      0.002945738630093351,
+      -1.128721278530408,
+      1.8569345646234456,
+      0.37696432372992156,
+      0.23849963275708783,
+      -0.26586344047771115
+    ],
+    "rmse": 0.1685213667753726,
+    "teacher_rmse": 0.0035344111428723896,
+    "fidelity": 0.17006049541717166,
+    "extrap_rmse": 6.073434850016243,
+    "seconds": 0.0022523999978147913,
+    "speedup": 0.2150590490192405,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "oscillatory_outside_budget",
+    "method": "taylor1",
+    "terms": [
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(sin((exp(cos(x))*x)))",
+      "(sin(exp(exp(cos(x))))*x)",
+      "cos(exp(exp(sin(exp(x)))))"
+    ],
+    "weights": [
+      -0.005788095648363852,
+      2.5799594717681096,
+      0.8705274324774895,
+      0.49625935948606004,
+      0.05368464885049545
+    ],
+    "rmse": 0.09399193518928668,
+    "teacher_rmse": 0.0035344111428723896,
+    "fidelity": 0.09541763279204446,
+    "extrap_rmse": 1.2991850384005081,
+    "seconds": 0.0025176999988616444,
+    "speedup": 0.22652112145335762,
+    "candidates": 2807
+  },
+  {
+    "seed": 3,
+    "task": "oscillatory_outside_budget",
+    "method": "taylor2",
+    "terms": [
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(sin((exp(cos(x))*x)))",
+      "(sin(exp(exp(cos(x))))*x)",
+      "cos(exp(exp(sin(exp(x)))))",
+      "cos(exp(square(exp(neg(sin(x))))))"
+    ],
+    "weights": [
+      -0.007532809527855171,
+      2.433244844375148,
+      0.852269562461956,
+      0.3516072071521351,
+      0.0671409236402029,
+      -9.432177040341041e-05
+    ],
+    "rmse": 0.1101018640819174,
+    "teacher_rmse": 0.0035344111428723896,
+    "fidelity": 0.1113129495147634,
+    "extrap_rmse": 1.2961607907383366,
+    "seconds": 0.003475500001513865,
+    "speedup": 0.1846981723276725,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-1",
+    "method": "values12",
+    "terms": [
+      "(square(square(square(x)))+x)",
+      "sin(cos(square(exp(square(x)))))",
+      "(sin(cos((x+x)))*x)"
+    ],
+    "weights": [
+      0.18679135373961,
+      1.6333279023463518,
+      -0.2865366013659055,
+      -0.7604960010920294
+    ],
+    "rmse": 0.09705894924229613,
+    "teacher_rmse": 0.0033115803295012897,
+    "fidelity": 0.09710677851891583,
+    "extrap_rmse": 4.240686693920257,
+    "seconds": 0.006080999999539927,
+    "speedup": 0.4449847185347314,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-1",
+    "method": "values36",
+    "terms": [
+      "(square(neg(square(sin(x))))+x)",
+      "(sin(cos((x+x)))*x)",
+      "sin(sin(square(exp(cos(x)))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.11903574970775602,
+      1.6366683960831911,
+      -0.7679141001577788,
+      -0.12052672924055652,
+      0.02449907729687415
+    ],
+    "rmse": 0.01876102656451985,
+    "teacher_rmse": 0.0033115803295012897,
+    "fidelity": 0.01909117598392369,
+    "extrap_rmse": 0.2933938624614081,
+    "seconds": 0.0025241000003006775,
+    "speedup": 0.2890719571543499,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-1",
+    "method": "taylor1",
+    "terms": [
+      "((exp(x)*x)+x)",
+      "(cos((x+x))*neg(x))",
+      "cos(exp(sin(square(square(cos(x))))))",
+      "cos(exp(exp(sin(x))))"
+    ],
+    "weights": [
+      0.09576760297811422,
+      0.6985168722125566,
+      0.4169091259151452,
+      0.1580316097535161,
+      -0.015501032453838803
+    ],
+    "rmse": 0.008410510029402457,
+    "teacher_rmse": 0.0033115803295012897,
+    "fidelity": 0.009132168918895699,
+    "extrap_rmse": 0.15723041178982597,
+    "seconds": 0.002558399999543326,
+    "speedup": 0.30368193065234095,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-1",
+    "method": "taylor2",
+    "terms": [
+      "((exp(x)*x)+x)",
+      "(sin(cos((x+x)))*x)",
+      "cos(exp(sin(square(square(cos(x))))))"
+    ],
+    "weights": [
+      0.09832947133381043,
+      0.6984877308914288,
+      -0.4537965308188563,
+      0.1447730248920219
+    ],
+    "rmse": 0.009523148159228365,
+    "teacher_rmse": 0.0033115803295012897,
+    "fidelity": 0.010206059913834628,
+    "extrap_rmse": 0.1526751569773649,
+    "seconds": 0.0027832999985548668,
+    "speedup": 0.3822340099899303,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-5",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.7594925622730436,
+      0.2427835916193448,
+      -0.045126504501356364,
+      0.018134307932877586
+    ],
+    "rmse": 0.04117197410393661,
+    "teacher_rmse": 0.0036201975712740857,
+    "fidelity": 0.041361259197624296,
+    "extrap_rmse": 0.28492961905791114,
+    "seconds": 0.0024579000019002706,
+    "speedup": 0.2742444607049931,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-5",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(square(cos(sin(x))))))",
+      "square(square(square(square(x))))"
+    ],
+    "weights": [
+      -0.8063520240613469,
+      -0.2551147945336749,
+      -0.060083781999691624,
+      0.02886009844021697,
+      0.06676283743460983
+    ],
+    "rmse": 0.00559358802355018,
+    "teacher_rmse": 0.0036201975712740857,
+    "fidelity": 0.005220878111475918,
+    "extrap_rmse": 0.7035988162862494,
+    "seconds": 0.0024486000002070796,
+    "speedup": 0.2434849926979192,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-5",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(sin(square(square(cos(x))))))"
+    ],
+    "weights": [
+      -0.7107566512197864,
+      0.4161105981316706
+    ],
+    "rmse": 0.005937294755885486,
+    "teacher_rmse": 0.0036201975712740857,
+    "fidelity": 0.006959302742533276,
+    "extrap_rmse": 0.10946471558980335,
+    "seconds": 0.0025769000021682587,
+    "speedup": 0.7731958757764328,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-5",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(sin(square(square(cos(x))))))"
+    ],
+    "weights": [
+      -0.710824618324853,
+      0.41569918484884294
+    ],
+    "rmse": 0.00587202085115821,
+    "teacher_rmse": 0.0036201975712740857,
+    "fidelity": 0.006920824880282251,
+    "extrap_rmse": 0.10921447566486893,
+    "seconds": 0.003170199997839518,
+    "speedup": 0.7735029601903983,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-6",
+    "method": "values12",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)"
+    ],
+    "weights": [
+      0.13505060823523812,
+      1.7587805350313257,
+      0.054725642070117486
+    ],
+    "rmse": 0.02389337050273027,
+    "teacher_rmse": 0.0030776436712665026,
+    "fidelity": 0.02352481811461111,
+    "extrap_rmse": 0.2534989320454171,
+    "seconds": 0.0020657000022765715,
+    "speedup": 0.45731517090414986,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-6",
+    "method": "values36",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "sin(exp(exp(cos(sin(sin(x))))))",
+      "square(sin(square(square(square(x)))))"
+    ],
+    "weights": [
+      0.12971312644372818,
+      1.7602186713190802,
+      0.0490378548045235,
+      0.01793182063866299,
+      0.1065291909723817
+    ],
+    "rmse": 0.01345370097832195,
+    "teacher_rmse": 0.0030776436712665026,
+    "fidelity": 0.013990016269576125,
+    "extrap_rmse": 0.2603145638834648,
+    "seconds": 0.002323099997738609,
+    "speedup": 0.23685468124025114,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-6",
+    "method": "taylor1",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "(sin(exp(exp(sin(x))))+x)",
+      "cos(exp(square(exp(neg(sin(x))))))",
+      "sin(square((x+x)))",
+      "(sin(cos((x+x)))*x)"
+    ],
+    "weights": [
+      0.1498285363918527,
+      1.7531120561359852,
+      0.06214932696877715,
+      -0.0002813345281769981,
+      -0.040600864502232756,
+      0.046843511141064754
+    ],
+    "rmse": 0.008135631143634013,
+    "teacher_rmse": 0.0030776436712665026,
+    "fidelity": 0.007788937817411916,
+    "extrap_rmse": 0.22553510295912463,
+    "seconds": 0.0024375999964831863,
+    "speedup": 0.213166030914738,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "Nguyen-6",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(sin(cos(exp(x)))))",
+      "cos((square(exp(x))+x))",
+      "sin(sin(square(neg((x+x)))))",
+      "(sin(square(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      0.15436117418962592,
+      1.7857453709383366,
+      0.044390299048462416,
+      -0.04264661179225016,
+      -0.04196200161152177
+    ],
+    "rmse": 0.01086737596668291,
+    "teacher_rmse": 0.0030776436712665026,
+    "fidelity": 0.010817870826513299,
+    "extrap_rmse": 0.2099900249538725,
+    "seconds": 0.0034682000004977454,
+    "speedup": 0.26391687493154414,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "exp_polynomial",
+    "method": "values12",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(square(x)))+x)",
+      "sin(square((exp(sin(x))*x)))"
+    ],
+    "weights": [
+      1.5041540465719136,
+      1.0648676072875505,
+      0.11256310058262314,
+      -0.06018393902649312
+    ],
+    "rmse": 0.01521386507747668,
+    "teacher_rmse": 0.0028655580300799613,
+    "fidelity": 0.015863461132582246,
+    "extrap_rmse": 0.3332511553408434,
+    "seconds": 0.0019632000003184658,
+    "speedup": 0.42258990781747185,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "exp_polynomial",
+    "method": "values36",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(square(x)))+x)",
+      "sin(square((exp(sin(x))*x)))"
+    ],
+    "weights": [
+      1.5075342425259324,
+      1.070289197787419,
+      0.11202274594801351,
+      -0.06968534737776069
+    ],
+    "rmse": 0.012282878114543951,
+    "teacher_rmse": 0.0028655580300799613,
+    "fidelity": 0.013024030816195641,
+    "extrap_rmse": 0.3249400264287616,
+    "seconds": 0.0026741000001493376,
+    "speedup": 0.41050883925658366,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "exp_polynomial",
+    "method": "taylor1",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(cos(exp(sin(square(x))))+x)",
+      "sin(square((exp(sin(x))*x)))"
+    ],
+    "weights": [
+      1.5002236465718843,
+      1.0626223254644949,
+      0.11387547112036972,
+      -0.06148052041751337
+    ],
+    "rmse": 0.012386389807648432,
+    "teacher_rmse": 0.0028655580300799613,
+    "fidelity": 0.013013974901279967,
+    "extrap_rmse": 0.35303319754078033,
+    "seconds": 0.002413700000033714,
+    "speedup": 0.3800337384571574,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "exp_polynomial",
+    "method": "taylor2",
+    "terms": [
+      "(neg(cos(exp(x)))+square(x))",
+      "(exp(sin(square(exp(x))))*x)",
+      "sin(square(exp(neg(sin(x)))))",
+      "exp(sin(cos(square(square(exp(x))))))"
+    ],
+    "weights": [
+      1.4932839187304947,
+      1.0568513049878239,
+      0.08276240643302606,
+      0.06658278268335796,
+      -0.0005495197330111137
+    ],
+    "rmse": 0.016511579235771325,
+    "teacher_rmse": 0.0028655580300799613,
+    "fidelity": 0.01663565238537836,
+    "extrap_rmse": 0.3367560375108081,
+    "seconds": 0.0031980000021576416,
+    "speedup": 0.2865116427051273,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "damped_sine",
+    "method": "values12",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "(sin(cos((x+x)))*x)",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.19380710822022504,
+      -1.194236867389097,
+      -0.18158610339425063,
+      -0.22117770162393058,
+      0.04101217626221616,
+      -0.015996595663650987
+    ],
+    "rmse": 0.03641564789156458,
+    "teacher_rmse": 0.0032807614890463027,
+    "fidelity": 0.03640195046212866,
+    "extrap_rmse": 0.33066187954720666,
+    "seconds": 0.002110900000843685,
+    "speedup": 0.18867131061708042,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "damped_sine",
+    "method": "values36",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "sin(cos(square(exp(neg(x)))))",
+      "cos(exp(exp(cos(x))))",
+      "(sin(exp(exp(sin(x))))+x)"
+    ],
+    "weights": [
+      -0.09544654168267548,
+      -1.2595644635834304,
+      -0.16997467615851225,
+      -0.09271906083177278,
+      0.01494477033368189,
+      -0.014641744521657403
+    ],
+    "rmse": 0.012474107105331866,
+    "teacher_rmse": 0.0032807614890463027,
+    "fidelity": 0.01225171126479958,
+    "extrap_rmse": 0.22264409047599582,
+    "seconds": 0.0023426000007020775,
+    "speedup": 0.21304069495156877,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "damped_sine",
+    "method": "taylor1",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "(sin(cos((x+x)))*x)",
+      "cos(square(exp(cos(x))))",
+      "(sin(square(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      -0.15501566406444361,
+      -1.2194051870898825,
+      -0.13996871730556737,
+      -0.16998020463299077,
+      0.04997381358870512,
+      0.03235136923396892
+    ],
+    "rmse": 0.008228111832156647,
+    "teacher_rmse": 0.0032807614890463027,
+    "fidelity": 0.008709852956141368,
+    "extrap_rmse": 0.13140878366274097,
+    "seconds": 0.002547199997934513,
+    "speedup": 0.20868377278096936,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "damped_sine",
+    "method": "taylor2",
+    "terms": [
+      "(neg(x)+square(square(sin(x))))",
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "square(square(sin(square(exp(square(x))))))",
+      "(sin(cos((x+x)))*x)",
+      "cos(square(exp(cos(x))))"
+    ],
+    "weights": [
+      -0.16164883857017578,
+      -1.2048958207240041,
+      -0.1399275803407956,
+      0.010691706802961188,
+      -0.1897305147529774,
+      0.04397292991575942
+    ],
+    "rmse": 0.01438763455504156,
+    "teacher_rmse": 0.0032807614890463027,
+    "fidelity": 0.01425476119613924,
+    "extrap_rmse": 0.15082085739767584,
+    "seconds": 0.003739399999176385,
+    "speedup": 0.21014984335951176,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "sine_product",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "cos(square(square(neg(exp(square(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.32379793770886295,
+      0.3731583065414346,
+      0.07804465755910976,
+      -0.06924114274287567,
+      0.02205819217160652
+    ],
+    "rmse": 0.11105366130130007,
+    "teacher_rmse": 0.0030313229993698724,
+    "fidelity": 0.11247610685535438,
+    "extrap_rmse": 0.8304162997062807,
+    "seconds": 0.0021166000005905516,
+    "speedup": 0.21962143317137678,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "sine_product",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(square(sin(x)))))",
+      "square(square(square(square(x))))",
+      "cos(exp(exp(cos(x))))",
+      "sin(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.22336567527852585,
+      -0.3679182198236933,
+      0.5426998735714108,
+      0.01331656485085506,
+      -0.012247393129971017
+    ],
+    "rmse": 0.01792411728221971,
+    "teacher_rmse": 0.0030313229993698724,
+    "fidelity": 0.016478316467638,
+    "extrap_rmse": 6.741020953677592,
+    "seconds": 0.0022673000021313783,
+    "speedup": 0.30307368553701614,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "sine_product",
+    "method": "taylor1",
+    "terms": [
+      "sin(cos(exp(square(x))))",
+      "sin(square(exp(cos(x))))",
+      "cos(square(exp(square((x*x)))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.35340203654515656,
+      -0.5618876365954609,
+      -0.07188451148087173,
+      0.021958866034299,
+      0.007088393288860888
+    ],
+    "rmse": 0.005474245169866905,
+    "teacher_rmse": 0.0030313229993698724,
+    "fidelity": 0.007236706903766523,
+    "extrap_rmse": 0.42298317442973227,
+    "seconds": 0.0023919000013847835,
+    "speedup": 0.27433864153104887,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "sine_product",
+    "method": "taylor2",
+    "terms": [
+      "cos(exp(square(x)))",
+      "sin(square(exp(cos(x))))"
+    ],
+    "weights": [
+      0.35364977409280274,
+      -0.523845039630557,
+      -0.06383455683216065
+    ],
+    "rmse": 0.00637761540958844,
+    "teacher_rmse": 0.0030313229993698724,
+    "fidelity": 0.006936811438215135,
+    "extrap_rmse": 0.4086527642399966,
+    "seconds": 0.003171299998939503,
+    "speedup": 0.6245124348452413,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "rational_outside_grammar",
+    "method": "values12",
+    "terms": [
+      "cos(exp(exp(square(cos(cos(x))))))",
+      "sin(sin(sin(exp(exp(cos(x))))))"
+    ],
+    "weights": [
+      0.5142915334592051,
+      -0.38081153919855976,
+      0.13797208398207483
+    ],
+    "rmse": 0.07490127742018779,
+    "teacher_rmse": 0.004894589732295661,
+    "fidelity": 0.07579817269413536,
+    "extrap_rmse": 0.46205001752042335,
+    "seconds": 0.002162000000680564,
+    "speedup": 0.3674124687962707,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "rational_outside_grammar",
+    "method": "values36",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos((square(exp(x))+x))",
+      "square(square(square(square(x))))",
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(sin(exp(exp(cos(x))))*x)"
+    ],
+    "weights": [
+      0.6790469586152473,
+      -0.3655039362014087,
+      -0.06332825817749553,
+      -0.18222166649198326,
+      -0.0208423381672653,
+      0.02577988852136853
+    ],
+    "rmse": 0.013755467989500713,
+    "teacher_rmse": 0.004894589732295661,
+    "fidelity": 0.013882549014110448,
+    "extrap_rmse": 2.451876493862806,
+    "seconds": 0.0022009999993315432,
+    "speedup": 0.19845879301828223,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "rational_outside_grammar",
+    "method": "taylor1",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "cos(exp(square(sin(exp(x)))))",
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(cos(square(exp(neg(x)))))",
+      "(cos(neg(exp(exp(x))))+x)"
+    ],
+    "weights": [
+      0.6104511496432842,
+      -0.33719922571699235,
+      -0.1535918979377017,
+      0.054992515583703536,
+      -0.025913459529952085,
+      -0.007710613777550635
+    ],
+    "rmse": 0.00670132083508952,
+    "teacher_rmse": 0.004894589732295661,
+    "fidelity": 0.008591582281300237,
+    "extrap_rmse": 0.04251831181907523,
+    "seconds": 0.0024852000024111476,
+    "speedup": 0.1958566200932679,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "rational_outside_grammar",
+    "method": "taylor2",
+    "terms": [
+      "cos(square(exp(cos(exp(sin(x))))))",
+      "sin(sin(exp(exp(x))))",
+      "(cos(exp(square(x)))*square(x))",
+      "sin(square(exp(cos(neg(exp(x))))))"
+    ],
+    "weights": [
+      0.6589841417027001,
+      -0.3529519552298258,
+      -0.0217967756281788,
+      0.1390234215358034,
+      0.040825948382562226
+    ],
+    "rmse": 0.015579337522630072,
+    "teacher_rmse": 0.004894589732295661,
+    "fidelity": 0.016526187085490387,
+    "extrap_rmse": 0.06480139858957022,
+    "seconds": 0.003272999998443993,
+    "speedup": 0.23814518660745648,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "oscillatory_outside_budget",
+    "method": "values12",
+    "terms": [
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "sin(sin(exp(exp(x))))",
+      "cos(exp(exp(sin(exp(x)))))",
+      "cos(square(exp(square(x))))",
+      "cos(exp(exp(cos(x))))"
+    ],
+    "weights": [
+      0.15831244050561102,
+      -0.9537545649224003,
+      -0.5588785618705676,
+      0.29526914369801815,
+      -0.31192434706564987,
+      0.16960486386512214
+    ],
+    "rmse": 0.35272616265055534,
+    "teacher_rmse": 0.00584023771768095,
+    "fidelity": 0.3535401969850685,
+    "extrap_rmse": 1.4082344836065952,
+    "seconds": 0.0021162999983062036,
+    "speedup": 0.19819379208020302,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "oscillatory_outside_budget",
+    "method": "values36",
+    "terms": [
+      "sin(sin(exp(exp(cos(exp(x))))))",
+      "(square(neg(square(square(x))))*x)",
+      "cos(exp(exp(cos(x))))",
+      "sin(square(exp(cos(neg(exp(x))))))",
+      "sin(exp(exp(square(x))))"
+    ],
+    "weights": [
+      0.0011311504656366191,
+      -1.1278769472696557,
+      1.850217873912206,
+      0.37767429610317016,
+      0.23740059247730466,
+      -0.26773562378701266
+    ],
+    "rmse": 0.1683033193819557,
+    "teacher_rmse": 0.00584023771768095,
+    "fidelity": 0.16831701560535656,
+    "extrap_rmse": 6.048653831305804,
+    "seconds": 0.0022229999995033722,
+    "speedup": 0.2217430860862728,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "oscillatory_outside_budget",
+    "method": "taylor1",
+    "terms": [
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(sin((exp(cos(x))*x)))",
+      "(sin(exp(exp(cos(x))))*x)",
+      "cos(exp(exp(sin(exp(x)))))",
+      "sin(square(square(exp(x))))"
+    ],
+    "weights": [
+      -0.015290347550227193,
+      2.465895417348124,
+      0.8406094472405431,
+      0.5185665817282901,
+      0.09037752119107213,
+      0.025754847412562974
+    ],
+    "rmse": 0.08295657156898781,
+    "teacher_rmse": 0.00584023771768095,
+    "fidelity": 0.08381467115243296,
+    "extrap_rmse": 1.1731348259332863,
+    "seconds": 0.0024667999969096854,
+    "speedup": 0.1960092318089747,
+    "candidates": 2807
+  },
+  {
+    "seed": 4,
+    "task": "oscillatory_outside_budget",
+    "method": "taylor2",
+    "terms": [
+      "(sin(square(exp(cos(x))))*x)",
+      "sin(sin((exp(cos(x))*x)))",
+      "(sin(exp(exp(cos(x))))*x)",
+      "cos(exp(square(exp(neg(sin(x))))))",
+      "cos(exp(exp(sin(exp(x)))))"
+    ],
+    "weights": [
+      -0.007266800986425012,
+      2.4537353857312585,
+      0.8508397417048509,
+      0.3576468843345641,
+      -0.00013056740475385622,
+      0.04083069612203193
+    ],
+    "rmse": 0.11782928620726003,
+    "teacher_rmse": 0.00584023771768095,
+    "fidelity": 0.11844992891960882,
+    "extrap_rmse": 1.305417375676775,
+    "seconds": 0.0031080999979167245,
+    "speedup": 0.1792294292225527,
+    "candidates": 2807
+  }
+]

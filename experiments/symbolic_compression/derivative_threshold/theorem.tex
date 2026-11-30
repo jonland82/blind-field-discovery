@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,graphicx}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\title{When Do Teacher Derivatives Help Formula Selection?\\\large A deterministic reliability threshold with coefficient refitting}
+\author{J. R. Landers}\date{November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Derivative constraints can distinguish formulas that have similar values, but they also transfer teacher derivative error. We derive a sharp robust comparison for fixed formulas and a sufficient recovery threshold for refitted expression supports. The latter separates teacher uncertainty from the distance of each incorrect family to the true query vector. An exact least-squares decomposition identifies additional separation when values and slopes require incompatible coefficients. Controlled experiments test both beneficial and harmful derivative weighting. These are deterministic, conditional results built from elementary norm and projection arguments. Priority over existing recovery theory is unestablished.
+\end{abstract}
+
+\section{Question and assumptions}
+Let $t$ be a target and $f$ a teacher. At chosen anchors, let $T_0$ collect values and $T_1$ collect directional derivatives, including any physical scaling. Normalize rows consistently, for example by $1/\sqrt n$ so Euclidean error equals RMSE. We observe
+\[
+ y_0=T_0f=t_0+e_0,\quad y_1=T_1f=t_1+e_1,\qquad
+ \norm{e_b}\le\eta_b,\quad b=0,1.
+\]
+The scalar $\lambda\ge0$ controls the extra derivative weight. Thus any step factor already in $T_1$ is distinct from $\lambda$. Teacher error is bounded deterministically; independence and zero mean are unnecessary.
+
+For the first result, suppose the target itself belongs to a finite set of fixed formulas $\mathcal H$. For $q\ne t$, define
+\[
+ d_b(q)=\norm{T_b(q-t)},\qquad
+ m_b(q)=d_b(q)^2-2\eta_b d_b(q).
+\]
+A zero distance yields a zero contribution. Fit by minimizing
+\[
+ L_\lambda(q)=\norm{T_0q-y_0}^2+
+                  \lambda\norm{T_1q-y_1}^2.
+\]
+
+\section{A sharp threshold for fixed formulas}
+\begin{theorem}[Robust comparison]
+The target $t$ is the unique minimizer for every pair of errors satisfying the stated bounds if and only if
+\[
+ m_0(q)+\lambda m_1(q)>0\qquad\text{for every }q\ne t.
+\]
+\end{theorem}
+\begin{proof}
+Put $v_b=T_b(q-t)$. Direct expansion gives
+\[
+ L_\lambda(q)-L_\lambda(t)=
+ \norm{v_0}^2+\lambda\norm{v_1}^2
+ -2\langle e_0,v_0\rangle-2\lambda\langle e_1,v_1\rangle.
+\]
+Cauchy--Schwarz bounds this below by $m_0(q)+\lambda m_1(q)$. The bound is attained for a given rival by $e_b=\eta_bv_b/\norm{v_b}$ whenever $v_b\ne0$. If any bound is nonpositive, that rival ties or beats the target for an admissible error. This proves necessity for a guarantee uniform over the uncertainty set as well as sufficiency.
+\end{proof}
+Sharpness refers to independent Euclidean uncertainty balls on the finite query vectors. Additional restrictions on teacher errors may give stronger guarantees.
+
+For one rival with $m_1>0$ and $m_0<0$, derivatives restore the guarantee when
+\[
+ \lambda>\frac{-m_0}{m_1}.
+\]
+For $m_0>0$ and $m_1<0$, the guarantee requires
+\[
+ 0\le\lambda<\frac{m_0}{-m_1}.
+\]
+Across rivals, intersect these half-lines, also checking $m_0>0$ when $m_1=0$. The intersection may be empty. A useful derivative channel requires $d_1>2\eta_1$ in this robust comparison. Large derivative separation alone is insufficient when teacher uncertainty is larger still.
+
+\section{Allowing coefficients to be refitted}
+A support $S$ indexes a linear expression family. Let $A_{bS}$ collect its features under $T_b$. Include intercepts consistently, and suppose the target is represented by the same coefficient vector in both blocks for the true family $S_*$. Define
+\[
+ D_\lambda(S)^2=\min_\beta
+ \left\{\norm{A_{0S}\beta-t_0}^2+
+ \lambda\norm{A_{1S}\beta-t_1}^2\right\},\qquad
+ \eta_\lambda^2=\eta_0^2+\lambda\eta_1^2.
+\]
+Supports with equivalent query behavior cannot be distinguished. We consider a finite candidate collection, excluding true-equivalent families when defining incorrect supports.
+
+\begin{theorem}[Refitted-family certificate]
+An exact minimizer of the joint teacher loss belongs to the true family if
+\[
+ D_\lambda(S)>2\eta_\lambda\qquad\text{for every incorrect }S.
+\]
+A simpler sufficient condition is
+\[
+ \boxed{\bigl(d_0(S)^2-4\eta_0^2\bigr)
+ +\lambda\bigl(d_1(S)^2-4\eta_1^2\bigr)>0
+ \quad\text{for every incorrect }S,}
+\]
+where $d_b(S)=\min_\beta\norm{A_{bS}\beta-t_b}$ fits each block separately.
+\end{theorem}
+\begin{proof}
+Stack the blocks with derivative scale $\sqrt\lambda$. The true family attains teacher residual at most $\eta_\lambda$ by using its true coefficients. The distance of the perturbed target to an incorrect subspace is at least $D_\lambda(S)-\eta_\lambda$, by the reverse triangle inequality. This exceeds $\eta_\lambda$ under the first condition. Finally,
+\[
+ D_\lambda(S)^2\ge d_0(S)^2+\lambda d_1(S)^2,
+\]
+because minimizing a sum over common coefficients is at least the sum of separate minima. The boxed condition therefore implies the first.
+\end{proof}
+This is a sufficient certificate. Failure of the condition permits no conclusion about actual recovery. The factor $4$ arises from the comparison of two residual distances and differs from the sharp fixed-formula margins. The result assumes global minimization over candidate supports, not successful greedy optimization. With free coefficients, equivalent or nested families may prevent unique support recovery.
+
+\section{How shared coefficients add discrimination}
+Separate block distances discard information about whether values and derivatives require the same coefficients. That information has an exact expression.
+\begin{proposition}[Joint separation decomposition]
+For a given family, let $\beta_b$ be least-squares coefficients in block $b$, and write $G_b=A_b^\top A_b$. Assume $G_0$ is positive definite; $G_1$ may be singular. Then
+\[
+ D_\lambda^2=d_0^2+\lambda d_1^2+
+ (\beta_0-\beta_1)^\top Q_\lambda(\beta_0-\beta_1),\qquad
+ Q_\lambda=G_0-G_0(G_0+\lambda G_1)^{-1}G_0\succeq0.
+\]
+\end{proposition}
+\begin{proof}
+The normal equations make the residual orthogonal to each design matrix. Therefore the objective equals
+\[
+ d_0^2+\lambda d_1^2+
+ (\beta-\beta_0)^\top G_0(\beta-\beta_0)
+ +\lambda(\beta-\beta_1)^\top G_1(\beta-\beta_1).
+\]
+Complete the square and minimize in $\beta$. The minimum of the last two terms is the stated quadratic form. It is nonnegative as a minimum of nonnegative terms. Different choices of $\beta_1$ in $\ker G_1$ leave it unchanged.
+\end{proof}
+Thus derivative matching can help even when each block separately fits well. It forces a wrong family to explain both blocks with compatible coefficients. Using this exact $D_\lambda$ in Theorem 2 can certify cases missed by the simpler blockwise bound. For multiple outputs, sum the quadratic contributions over output columns.
+
+\section{Controlled checks}
+Two scalar examples show the sharp threshold. At $x=0$ the target is zero and the rival is $q(x)=1+2x$, giving $d_0=1,d_1=2$. For teacher errors $(e_0,e_1)=(0.75,0.1)$ the exact rival-minus-target loss is
+\[
+ -0.5+3.6\lambda.
+\]
+Derivatives correct the selection for $\lambda>5/36$. With errors $(0.1,1.5)$ the margin is $0.8-2\lambda$, and derivatives reverse a correct selection for $\lambda>0.4$. A smooth affine teacher realizes either error pair at the anchor. These examples hold formula coefficients fixed.
+
+For refitted families, use target $t(x)=\sin x$ at 12 anchors in $[-0.9,0.9]$. Candidate features are $\sin x$, $x$, $\sin(2x)$, $e^x$ and $x^2$, each with a fitted intercept and amplitude. The derivative operator scales slopes by $0.2$. Construct smooth teachers
+\[
+ f(x)=\sin x+a\sin(kx+\theta)
+\]
+using five frequencies, six amplitudes and 20 phases sampled with a fixed seed, giving 600 teachers. Test 51 weights, giving 30,600 exhaustive family selections. The experiment computes true teacher errors and true-family distances to test the theorem. These are oracle diagnostics, not estimates available in an unknown-target deployment.
+
+\input{threshold_counts.tex}
+
+The code asserts that every certified selection is correct and checks the separation decomposition for every family and weight. The successes validate the implementation against the proof, while uncertified successes show that the bound is conservative. A weight sweep also shows both rescue and harm. Searching that sweep with knowledge of the target is an existence check, not a proposed practical tuning procedure.
+
+\section{Operational interpretation and originality}
+The theorems identify a balance between candidate separation and teacher uncertainty. Applying the certificate requires credible error bounds and information about the target's candidate family. In real data, those quantities need calibration, prior restrictions or independent measurements. In particular, an empirical residual against noisy labels is not automatically a derivative-error bound. The result alone does not supply a target-free adaptive weighting algorithm.
+
+The fixed-formula result follows from an exact loss expansion. The refitted result uses standard separation-under-perturbation reasoning, and the coefficient identity follows from completing a quadratic. Their value here is a concrete derivative-reliability criterion. A claim of theorem novelty requires further comparison with model-selection and Sobolev approximation theory. Sobolev training and Jacobian matching already motivate value-and-derivative distillation~\cite{sobolev,jacobian}. Recent asymptotic random-feature theory also finds that gradient data need not improve generalization~\cite{fisher}; our results concern finite, deterministic family selection instead.
+
+\begin{thebibliography}{9}\small
+\bibitem{sobolev} W. Czarnecki et al. \href{https://arxiv.org/abs/1706.04859}{Sobolev Training for Neural Networks}. NeurIPS, 2017.
+\bibitem{jacobian} S. Srinivas and F. Fleuret. \href{https://proceedings.mlr.press/v80/srinivas18a.html}{Knowledge Transfer with Jacobian Matching}. ICML, 2018.
+\bibitem{fisher} K. E. Fisher, M. T. C. Li, Y. Marzouk and T. Schorlepp. \href{https://arxiv.org/abs/2511.03050}{Precise Asymptotic Analysis of Sobolev Training for Random Feature Models}. Preprint, 2025.
+\end{thebibliography}
+\end{document}

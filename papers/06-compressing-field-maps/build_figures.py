@@ -94,3 +94,34 @@ axes[2].set_yticks(range(3),[s.capitalize() for s in compression])
 axes[2].set(title="384 to 128 terms",xlabel="Batch speedup over original",xlim=(0,3.5))
 axes[2].axvline(1,color=".5",ls="--",lw=.8)
 save(fig,"experiment_story")
+
+research=HERE.parents[1]/"experiments/symbolic_compression"
+results=json.loads((research/"results.json").read_text())
+diagnostics=json.loads((research/"teacher_diagnostics.json").read_text())
+fig, axes=plt.subplots(1,3,figsize=(10.4,3.2),layout="constrained")
+tasks=["Nguyen-1","Nguyen-6","exp_polynomial","damped_sine"]
+for i,task in enumerate(tasks):
+    group=[r for r in results if r["noise"]==.01 and r["degree"]==24 and r["method"]=="values24" and r["task"]==task]
+    axes[0].bar(i-.18,np.median([r["teacher_rmse"] for r in group]),.36,color=".65",label="Teacher" if i==0 else None)
+    axes[0].bar(i+.18,np.median([r["rmse"] for r in group]),.36,color=BLUE,label="Compressed" if i==0 else None)
+axes[0].set_xticks(range(4),["Polynomial","Nguyen-6","Exp + square","Damped sine"],rotation=35,ha="right")
+axes[0].set(title="Short expressions improve accuracy",ylabel="Target RMSE",ylim=(0,.0044))
+axes[0].legend(frameon=False,fontsize=8)
+for i,degree in enumerate([24,12]):
+    group=[r for r in results if r["noise"]==.01 and r["degree"]==degree]
+    for j,(method,baseline,color) in enumerate([("taylor1","values24",BLUE),("taylor2","values36",ORANGE)]):
+        ref={(r["task"],r["seed"]):r["rmse"] for r in group if r["method"]==baseline}
+        ratio=np.median([r["rmse"]/ref[r["task"],r["seed"]] for r in group if r["method"]==method])
+        axes[1].bar(i+(j-.5)*.35,ratio,.35,color=color,label=["+ slopes","+ curvature"][j] if i==0 else None)
+axes[1].axhline(1,color=".5",ls="--",lw=.8)
+axes[1].set_xticks([0,1],["Degree 24","Degree 12"])
+axes[1].set(title="Derivative guidance can hurt",ylabel="Target RMSE / value-only control",ylim=(0,3.5))
+axes[1].legend(frameon=False,fontsize=8)
+for i,degree in enumerate([24,12]):
+    group=[r for r in diagnostics if r["noise"]==.01 and r["degree"]==degree]
+    vals=[np.median([r[k] for r in group]) for k in ["value_error","scaled_slope_error","scaled_curvature_error"]]
+    axes[2].plot(range(3),vals,"o-",color=[ORANGE,BLUE][i],label=f"Degree {degree}")
+axes[2].set_xticks(range(3),["Value","Slope x 0.2","Curvature x 0.02"],rotation=30,ha="right")
+axes[2].set(title="Teacher derivatives carry error",ylabel="Median scaled RMSE",yscale="log")
+axes[2].legend(frameon=False,fontsize=8)
+save(fig,"symbolic_story")

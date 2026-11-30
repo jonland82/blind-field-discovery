@@ -12,6 +12,6 @@
 
 5. **Equivalent Descriptions of Light.** [PDF](05-equivalent-descriptions/equivalent_descriptions.pdf) · [Source and build instructions](05-equivalent-descriptions/README.md). A standalone mathematical treatment of equivalent field descriptions, deriving Maxwell’s complex formulation and light waves before examining square-loop, forest, and circuit models.
 
-6. **Compressing Feature-Sum Models with Paired Queries.** [PDF](06-compressing-field-maps/compressing_field_maps.pdf) | [Source and build instructions](06-compressing-field-maps/README.md). Paired teacher queries and directional Taylor approximations for sparse field-map compression.
+6. **Compressing Feature-Sum Models with Paired Queries.** [PDF](06-compressing-field-maps/compressing_field_maps.pdf) | [Source and build instructions](06-compressing-field-maps/README.md). Elementary-expression search, paired queries and a derivative-reliability recovery threshold, evaluated in 600 scalar fits, measured field maps and exhaustive certificate checks.
 
 The notes follow measurements into equations, trace how readings shape predictions, and then ask what those equations preserve across representations. The first two papers are three pages each. The third, fourth, and fifth are four pages each. From the repository root, run `python scripts/build_papers.py` to rebuild notes 1 through 4 and 6 and their figures, tables and PDFs from retained experiment outputs. The fifth note and unified draft have separate build instructions linked above.

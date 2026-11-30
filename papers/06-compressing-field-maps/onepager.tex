@@ -18,11 +18,14 @@
 {\color{muted}A shorter deployed expression, guided by the behavior it must preserve.}\\[-2pt]
 {\color{accent}\rule{\linewidth}{0.9pt}}
 
+\blocktitle{Driving Question}
+Which expressions and teacher queries let us compress a costly learned function while preserving useful accuracy?
+
 \blocktitle{Main contributions}
 \begin{itemize}
-\item \textbf{An operational compression rule.} Query a trained predictor at symmetric input offsets, select a small shared set of terms, and refit their weights. Deployment evaluates only the resulting expression.
-\item \textbf{An exact explanation and a Taylor correction.} A pair constrains both the local mean and the directional change. Curvature improves the local loss approximation from second to fourth order.
-\item \textbf{Measured evidence with two distinct outcomes.} At 64 terms, paired queries improved fidelity over center-only queries on all three magnetic sensors. Better fidelity did not consistently improve accuracy against measurements.
+\item \textbf{A general compression procedure.} Generate candidate expressions, fit them to selected teacher queries, and validate the deployed cost and accuracy.
+\item \textbf{Theory for choosing constraints.} A recovery threshold compares candidate separation with teacher error. Shared coefficients add discrimination, and paired queries constrain the local mean and change.
+\item \textbf{Evidence across 600 scalar fits and measured maps.} Compact expressions yield speedups. Taylor guidance generally hurts noisy-teacher search. Magnetic experiments show why fidelity and sensor accuracy need separate checks.
 \end{itemize}
 
 \blocktitle{The narrative arc}
@@ -33,10 +36,11 @@
  \quad\longrightarrow\quad
  g(x)=b+\sum_{j\in S}w_j\psi_j(x),\qquad |S|\le K.
 \]
-\item \textbf{Ask what agreement at one input misses.} Two models can agree at an anchor and separate nearby. Choose admissible offsets $x_\pm=x\pm hu$ along an operationally relevant direction and fit
+\item \textbf{Choose what to preserve.} Fit values, nearby pairs, or scaled derivatives. All become sparse least squares,
 \[
- \min_{|S|\le K}\ \sum_i\frac12\sum_{\sigma=\pm1}
-       \norm{g(x_i+\sigma h_i u_i)-f(x_i+\sigma h_i u_i)}^2 .
+ A_{\alpha j}=T_\alpha\psi_j,\quad
+ Y_\alpha=T_\alpha(f-b),\quad
+ \min_{\|W\|_{0,\mathrm{row}}\le K}\|AW-Y\|_F^2 .
 \]
 \item \textbf{Understand the constraint.} For the residual $r=g-f$, let $r_\pm=r(x_\pm)$. The paired loss has the exact decomposition
 \[
@@ -44,19 +48,19 @@
  =\underbrace{\norm{\frac{r_++r_-}{2}}^2}_{\text{local mean error}}
  +\underbrace{\norm{\frac{r_+-r_-}{2}}^2}_{\text{directional change error}}.
 \]
-For a fixed smooth residual, Taylor expansion gives
+\item \textbf{Require derivatives to earn their weight.} For every wrong family, a sufficient recovery condition is
 \[
- L_h=
- \norm{r(x)+\tfrac12h^2D_u^2r(x)}^2
- +h^2\norm{D_ur(x)}^2+O(h^4).
+ (d_0^2-4\eta_0^2)+\lambda(d_1^2-4\eta_1^2)>0.
 \]
-\item \textbf{Turn the objective into an algorithm.} Stack query values into a regression matrix. Greedily add the column most correlated with the residual, refit all active weights, and select the term count on separate validation data.
-\item \textbf{Test the expression where it will be used.} Three scalar benchmarks test restricted formula selection. Whole held-out magnetic recordings test fidelity, sensor error and complete inference time. A separate 384-to-128-term study achieved \textbf{2.4--3.0$\times$ batch speedups}.
+Here $d_b$ is the family's best noiseless block error and $\eta_b$ bounds teacher error. The result assumes global support selection and a true family in the candidate set. It needs calibrated error bounds for deployment.
+\item \textbf{Search, refit and validate.} Generate compositions from elementary operators, select a small support, refit coefficients and select on separate teacher queries. Benchmark the complete deployed expression.
+\item \textbf{Measure success and failure.} With noisy degree-24 teachers, 24-value search achieved a median \textbf{4.34$\times$ speedup} and improved target error in 35/40 cases. Slope guidance increased median error by \textbf{1.89$\times$} versus the matched value control. Smoothing reduced that penalty.
+\item \textbf{Check a measured application.} Paired queries improved 64-term magnetic-map fidelity on all three sensors. A separate 384-to-128-term study achieved \textbf{2.4--3.0$\times$ batch speedups}. Better fidelity could worsen sensor accuracy.
 \end{itemize}
 
 \vfill
 {\color{accent}\rule{\linewidth}{0.5pt}}
-{\small\color{muted}\textbf{Scope.} Fixed-dictionary compression with established sparse-fitting and derivative-matching ingredients. Three sensors share one campaign. Route alignment still needs equal-query random and perpendicular controls. Taylor order describes a fixed residual's loss, not a guarantee that search selects a better model.}\\[3pt]
+{\small\color{muted}\textbf{Scope.} Exploratory one-dimensional grammar search and three sensors from one campaign. Methods share search budgets; fitting-row counts do not equate offline computation costs. Certificate checks use known targets; an automatic weighting rule, independent benchmarks and directional controls remain open.}\\[3pt]
 {\small\href{compressing_field_maps.pdf}{Full paper and results}\enspace$\cdot$\enspace
 \href{../../experiments/magnetic_mapping/field_compression/README.md}{Reproducible experiments}}
 \end{document}

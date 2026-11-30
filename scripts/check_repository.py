@@ -31,6 +31,8 @@ def main():
             continue
         for path in directory.rglob("results.json"):
             result = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(result, list):
+                continue  # Row-oriented results are covered by paper input manifests.
             checks = result.get("implementation_sha256", result.get("code_sha256", {}))
             if isinstance(checks, str):
                 checks = {"run_demo.py": checks}
