@@ -23,9 +23,9 @@ Which expressions and teacher queries let us compress a costly learned function 
 
 \blocktitle{Main contributions}
 \begin{itemize}
-\item \textbf{A general compression procedure.} Generate candidate expressions, fit them to selected teacher queries, and validate the deployed cost and accuracy.
-\item \textbf{Theory for choosing constraints.} A recovery threshold compares candidate separation with teacher error. Shared coefficients add discrimination, and paired queries constrain the local mean and change.
-\item \textbf{Evidence across 600 scalar fits and measured maps.} Compact expressions yield speedups. Taylor guidance generally hurts noisy-teacher search. Magnetic experiments show why fidelity and sensor accuracy need separate checks.
+\item \textbf{Method.} Query and refit a trained feature sum to obtain a smaller executable expression.
+\item \textbf{Theory.} A conditional recovery threshold balances derivative discrimination against teacher error. An exact identity measures added separation from shared coefficients.
+\item \textbf{Evidence.} Six hundred scalar fits and measured magnetic maps show speedups and distinct tradeoffs in fidelity, accuracy and derivative reliability.
 \end{itemize}
 
 \blocktitle{The narrative arc}
@@ -48,13 +48,13 @@ Which expressions and teacher queries let us compress a costly learned function 
  =\underbrace{\norm{\frac{r_++r_-}{2}}^2}_{\text{local mean error}}
  +\underbrace{\norm{\frac{r_+-r_-}{2}}^2}_{\text{directional change error}}.
 \]
-\item \textbf{Require derivatives to earn their weight.} For every wrong family, a sufficient recovery condition is
+\item \textbf{Require derivatives to earn their weight.} For every incorrect expression family, a sufficient recovery condition is
 \[
  (d_0^2-4\eta_0^2)+\lambda(d_1^2-4\eta_1^2)>0.
 \]
-Here $d_b$ is the family's best noiseless block error and $\eta_b$ bounds teacher error. The result assumes global support selection and a true family in the candidate set. It needs calibrated error bounds for deployment.
+Here $d_b$ is the family's best noiseless block error and $\eta_b$ bounds teacher error. Shared coefficients can increase joint separation beyond these separate block errors. The guarantee requires calibrated bounds, a represented true family and global support selection.
 \item \textbf{Search, refit and validate.} Generate compositions from elementary operators, select a small support, refit coefficients and select on separate teacher queries. Benchmark the complete deployed expression.
-\item \textbf{Measure success and failure.} With noisy degree-24 teachers, 24-value search achieved a median \textbf{4.34$\times$ speedup} and improved target error in 35/40 cases. Slope guidance increased median error by \textbf{1.89$\times$} versus the matched value control. Smoothing reduced that penalty.
+\item \textbf{Measure success and failure.} With noisy degree-24 teachers, 24-value search achieved a median \textbf{4.34$\times$ speedup} and improved target error in 35/40 cases. The median per-case error ratio for slope guidance was \textbf{1.89} relative to the value control with equal fitting-row count. Smoothing reduced that penalty.
 \item \textbf{Check a measured application.} Paired queries improved 64-term magnetic-map fidelity on all three sensors. A separate 384-to-128-term study achieved \textbf{2.4--3.0$\times$ batch speedups}. Better fidelity could worsen sensor accuracy.
 \end{itemize}
 

@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#e2cfa9">
-  <meta name="description" content="Research artifacts on learning field equations from measurements, tracing their predictions, and testing equivalent descriptions of light.">
+  <meta name="description" content="Research artifacts on learning field equations, tracing measurement influence, testing equivalent descriptions, and compressing learned functions into faster expressions.">
   <title>From data to analytic equations · J. R. Landers</title>
   <link rel="preload" href="assets/site/fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/site/folio.css?v=arc-spacing-20261125">
+  <link rel="stylesheet" href="assets/site/folio.css?v=compression-20261130">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to the research</a>
@@ -26,7 +26,7 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
           <h1 id="hero-title">From data<br>to <em>equations.</em></h1>
-          <p class="hero-description">What can a textbook equation learn from a robot crossing a room—and vice versa? We compare models learned from a robot’s magnetic readings with fitted textbook fields to see which best predicts new measurements. Controlled simulations test whether data can recover an analytic equation, while exact measurement weights reveal how individual readings shape a fitted field. We then explore equivalent descriptions of light and test why satisfying Maxwell’s equations does not guarantee the best prediction.</p>
+          <p class="hero-description">What can a textbook equation learn from a robot crossing a room—and vice versa? We compare models learned from a robot’s magnetic readings with fitted textbook fields to see which best predicts new measurements. Controlled simulations test whether data can recover an analytic equation, while exact measurement weights reveal how individual readings shape a fitted field. We then explore equivalent descriptions of light and test why satisfying Maxwell’s equations does not guarantee the best prediction. The latest work compresses learned functions into faster expressions and asks when derivative information helps preserve useful accuracy.</p>
           <a class="ink-link" href="#story">The research arc <span aria-hidden="true">↓</span></a>
         </div>
 
@@ -81,13 +81,14 @@
 
       <section class="premise" id="story" aria-labelledby="premise-title">
         <h2 id="premise-title">The research arc</h2>
-        <ol class="project-aims" aria-label="The research arc from measurements to equivalent descriptions">
+        <ol class="project-aims" aria-label="The research arc from measurements to equations, equivalent descriptions, and model compression">
           <li><span class="step-number" aria-hidden="true">01</span><h3>Compare field models</h3><p>Map a room from 500 robot readings. Compare Gaussian maps, fitted dipoles, forests, and stumps on held-out routes. In these tests, the physical form supplies most of the predictive gain.</p></li>
           <li><span class="step-number" aria-hidden="true">02</span><h3>Recover analytic equations</h3><p>Recover a differential law from synthetic samples and a wire-field formula from simulated measurements. Compare direct fitting with kernel smoothing, and examine how the available observations shape what can be inferred.</p></li>
           <li><span class="step-number" aria-hidden="true">03</span><h3>Trace each reading</h3><p>Write the fitted dipole field as an exact weighted sum of measurements. Show how smoothing changes each reading's influence, even when prediction errors remain similar.</p></li>
           <li><span class="step-number" aria-hidden="true">04</span><h3>Test equivalent descriptions</h3><p>Derive equivalent Maxwell formulations and represent traveling waves with decision stumps as exact weak solutions. Test the distinction between satisfying the field equations and learning an accurate waveform.</p></li>
+          <li><span class="step-number" aria-hidden="true">05</span><h3>Compress learned functions</h3><p>Replace a costly feature sum with a shorter expression. Derive when derivative constraints can distinguish formulas despite teacher error, then test evaluation speed, agreement with the original model, and accuracy against measurements.</p></li>
         </ol>
-        <p class="workflow-footnote"><a href="#unified-paper">Read the experimental synthesis.</a> <a href="papers/05-equivalent-descriptions/equivalent_descriptions.pdf">Explore equivalent field descriptions.</a></p>
+        <p class="workflow-footnote"><a href="#compression-paper">Read the compression study.</a> <a href="#unified-paper">Read the experimental synthesis.</a> <a href="papers/05-equivalent-descriptions/equivalent_descriptions.pdf">Explore equivalent field descriptions.</a></p>
       </section>
 
       <section class="chapter papers" id="papers" aria-labelledby="papers-title">
@@ -95,6 +96,13 @@
           <h2 id="papers-title">Research Artifacts</h2>
         </header>
         <ul class="paper-list">
+          <li id="compression-paper">
+            <div class="paper-description">
+              <h3>Compressing Feature-Sum Models with Paired Queries</h3>
+              <p>This study replaces trained feature sums with smaller executable expressions fitted to nearby predictions or derivatives. A conditional recovery threshold and a coefficient-compatibility identity explain when derivative constraints help distinguish formulas. Six hundred scalar fits and measured magnetic maps test speed, fidelity to the original model, and accuracy against observations.</p>
+            </div>
+            <div class="paper-actions"><a href="papers/06-compressing-field-maps/compressing_field_maps.pdf">PDF &middot; 16 pages</a><a href="papers/06-compressing-field-maps/onepager.pdf">One-page brief</a><a href="papers/06-compressing-field-maps/compressing_field_maps.tex">LaTeX source</a><a href="papers/06-compressing-field-maps/README.md">Experiments &amp; build</a></div>
+          </li>
           <li id="unified-paper">
             <div class="paper-description">
               <p class="eyebrow">Unified arXiv draft</p>
